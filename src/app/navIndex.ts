@@ -2,6 +2,7 @@ import { activities, artifacts, deities, eras, foods, glyphs, notes, placesByReg
 import { dayRoles } from '../pages/dayData';
 import { foodCategories, noteCollections } from '../data/schema';
 import { allPhrases, phraseGroups } from '../pages/arabicData';
+import { games } from '../pages/games/gamesData';
 
 export interface NavItem {
   id: string;
@@ -154,6 +155,21 @@ export function buildNavIndex(): NavGroup[] {
             icon: c.icon,
           })),
         ],
+      },
+    ],
+  });
+  groups.push({
+    title: '遊戲',
+    sections: [
+      {
+        items: games.map((g) => ({
+          id: `game:${g.id}`,
+          to: `/games/${g.id}`,
+          label: g.name,
+          sub: g.tag,
+          terms: ['game', '遊戲', '離線', '飛機', ...g.terms],
+          icon: g.icon,
+        })),
       },
     ],
   });

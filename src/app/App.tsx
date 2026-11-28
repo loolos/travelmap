@@ -21,6 +21,7 @@ import styles from './App.module.css';
 
 // Interactions are the bulk of the JS; load them only when one is opened (the service worker precaches the chunk for offline).
 const ActivityPage = lazy(() => import('../pages/ActivityPage').then((m) => ({ default: m.ActivityPage })));
+const GamesPage = lazy(() => import('../pages/games/GamesPage').then((m) => ({ default: m.GamesPage })));
 
 export function App() {
   const navigate = useNavigate();
@@ -155,6 +156,16 @@ export function App() {
             element={
               <Sheet title="古埃及人的一天">
                 <DayPage />
+              </Sheet>
+            }
+          />
+          <Route
+            path="/games/:gameId?"
+            element={
+              <Sheet title="小遊戲">
+                <Suspense fallback={null}>
+                  <GamesPage />
+                </Suspense>
               </Sheet>
             }
           />

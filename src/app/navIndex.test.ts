@@ -11,6 +11,7 @@ describe('nav index', () => {
     for (const n of notes)
       expect(items.some((i) => i.id === `notes:${n.regionId}` || i.id === `knowledge:${n.regionId}`)).toBe(true);
     expect(items.some((i) => i.to === '/deities')).toBe(true);
+    for (const g of ['memory', 'maat', 'senet']) expect(items.some((i) => i.to === `/games/${g}`)).toBe(true);
   });
   it('searches Chinese, English and aliases', () => {
     const find = (q: string) => items.filter((i) => matches(i, q)).map((i) => i.id);
