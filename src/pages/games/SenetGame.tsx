@@ -19,6 +19,7 @@ import {
   winner,
   type Move,
   type SenetState,
+  type Side,
 } from '../../games/senet';
 import pages from '../Pages.module.css';
 import { GameHead } from './GameHead';
@@ -50,6 +51,20 @@ const drawOrder = Array.from({ length: SQUARES }, (_, i) => i).sort((a, b) => {
 
 const DELAY = 750;
 
+type Mode = 'cpu' | 'duo';
+const MODE_KEY = 'travelmap-senet-mode';
+const NAMES_BY_MODE: Record<Mode, Record<Side, string>> = {
+  cpu: { me: '你', cpu: '電腦' },
+  duo: { me: '金方', cpu: '藍方' },
+};
+function readMode(): Mode {
+  try {
+    return localStorage.getItem(MODE_KEY) === 'duo' ? 'duo' : 'cpu';
+  } catch {
+    return 'cpu';
+  }
+}
+
 function describe(m: Move, who: string): string {
   if (m.land === 30) return `${who}有一顆棋子離開棋盤！`;
   if (m.water) return `${who}掉進水之屋，回到第 ${m.land + 1} 格`;
@@ -58,6 +73,7 @@ function describe(m: Move, who: string): string {
 }
 
 export function SenetGame() {
+  const [mode, setMode] = useState<Mode>(readMode);
   const [s, setS] = useState<SenetState>(initialState);
   const [sticks, setSticks] = useState<boolean[] | null>(null);
   const [roll, setRoll] = useState<number | null>(null);
@@ -65,7 +81,9 @@ export function SenetGame() {
   const [last, setLast] = useState<number | null>(null);
   const [pick, setPick] = useState<number | null>(null);
   const win = winner(s);
-  const moves = roll !== null && s.turn === 'me' ? legalMoves(s, roll) : [];
+  const name = NAMES_BY_MODE[mode];
+  const human = mode === 'duo' || s.turn === 'me';
+  const moves = roll !== null && human ? legalMoves(s, roll) : [];
   const movable = new Set(moves.map((m) => m.from));
 
   const endTurn = (state: SenetState, r: number) => {
@@ -88,14 +106,14 @@ export function SenetGame() {
     setSticks(st);
     setRoll(r);
     if (!legalMoves(s, r).length) {
-      setMsg(`擲出 ${r}，沒有棋子能走`);
+      setMsg(`${name[s.turn]}擲出 ${r}，沒有棋子能走`);
       setTimeout(() => endTurn(s, r), DELAY);
     } else setMsg(extraTurn(r) ? `擲出 ${r}，走完可以再擲` : '');
   };
 
   // Computer turn: throw, pause, move, repeat while it earns extra throws.
   useEffect(() => {
-    if (win || s.turn !== 'cpu') return;
+    if (win || mode !== 'cpu' || s.turn !== 'cpu') return;
     if (roll === null) {
       const t = setTimeout(() => {
         const st = randomSticks();
@@ -115,13 +133,24 @@ export function SenetGame() {
     return () => clearTimeout(t);
     // play/endTurn are recreated each render but only read the current state.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [s, roll, win]);
+  }, [s, roll, win, mode]);
 
   const tapSquare = (i: number) => {
-    if (s.turn !== 'me' || roll === null) return;
+    if (!human || roll === null) return;
     if (!movable.has(i)) return setPick(null);
     const m = moveFor(s, i, roll)!;
-    play(m, roll, '你');
+    play(m, roll, name[s.turn]);
+  };
+
+  const switchMode = (m: Mode) => {
+    if (m === mode) return;
+    setMode(m);
+    try {
+      localStorage.setItem(MODE_KEY, m);
+    } catch {
+      /* private mode */
+    }
+    restart();
   };
 
   const restart = () => {
@@ -134,17 +163,19 @@ export function SenetGame() {
   };
 
   const status = win
-    ? win === 'me'
-      ? '🎉 你贏了！'
-      : '電腦贏了'
-    : s.turn === 'cpu'
+    ? mode === 'cpu' && win === 'cpu'
+      ? '電腦贏了'
+      : `🎉 ${name[win]}贏了！`
+    : !human
       ? roll === null
         ? '電腦擲棒中…'
         : `電腦擲出 ${roll}`
       : roll === null
-        ? '輪到你'
+        ? `輪到${name[s.turn]}`
         : movable.size
-          ? '點一顆發亮的棋子'
+          ? mode === 'duo'
+            ? `${name[s.turn]}：點發亮的棋子`
+            : '點一顆發亮的棋子'
           : '';
   const target = pick !== null && roll !== null ? moveFor(s, pick, roll)?.land : undefined;
 
@@ -152,13 +183,27 @@ export function SenetGame() {
     <div>
       <GameHead id="senet" />
 
+      <div className={styles.modes} role="group" aria-label="對手">
+        {(['cpu', 'duo'] as const).map((m) => (
+          <button
+            key={m}
+            type="button"
+            className={`${styles.mode} ${mode === m ? styles.modeOn : ''}`}
+            aria-pressed={mode === m}
+            onClick={() => switchMode(m)}
+          >
+            {m === 'cpu' ? '🤖 對電腦' : '👥 兩人'}
+          </button>
+        ))}
+      </div>
+
       <div className={styles.tally}>
-        <span>
-          <span className={`${styles.piece} ${styles.pieceMe} ${styles.tallyPiece}`} />你 已離開 {s.off.me}/{PIECES}
-        </span>
-        <span>
-          <span className={`${styles.piece} ${styles.pieceCpu} ${styles.tallyPiece}`} />電腦 {s.off.cpu}/{PIECES}
-        </span>
+        {(['me', 'cpu'] as const).map((side) => (
+          <span key={side} className={!win && s.turn === side ? styles.tallyOn : ''}>
+            <span className={`${styles.piece} ${side === 'me' ? styles.pieceMe : styles.pieceCpu} ${styles.tallyPiece}`} />
+            {name[side]} 已離開 {s.off[side]}/{PIECES}
+          </span>
+        ))}
       </div>
 
       <div className={styles.board} role="grid" aria-label="塞尼特棋盤">
@@ -170,7 +215,7 @@ export function SenetGame() {
               key={i}
               type="button"
               className={`${styles.sq} ${MARKS[i] ? styles.sqSpecial : ''} ${can ? styles.can : ''} ${target === i ? styles.target : ''} ${last === i && !can ? styles.last : ''}`}
-              aria-label={`第 ${i + 1} 格${NAMES[i] ? ` ${NAMES[i]}` : ''}${who ? (who === 'me' ? '，你的棋' : '，電腦的棋') : ''}`}
+              aria-label={`第 ${i + 1} 格${NAMES[i] ? ` ${NAMES[i]}` : ''}${who ? `，${name[who]}的棋` : ''}`}
               disabled={!can}
               onPointerEnter={() => can && setPick(i)}
               onClick={() => tapSquare(i)}
@@ -203,7 +248,7 @@ export function SenetGame() {
             再下一盤
           </button>
         ) : (
-          <button type="button" className={pages.primary} disabled={s.turn !== 'me' || roll !== null} onClick={throwSticks}>
+          <button type="button" className={pages.primary} disabled={!human || roll !== null} onClick={throwSticks}>
             擲棒
           </button>
         )}
@@ -221,6 +266,7 @@ export function SenetGame() {
           <li>🌊 第 27 格是「水之屋」：掉進去會被沖回第 15 格。</li>
           <li>離開棋盤要剛好走出第 30 格：從 26 格要擲 5，Ⅲ 要 3、Ⅱ 要 2、Ⅰ 要 1。</li>
           <li>沒有棋子能走時，這一擲就作廢。</li>
+          <li>「👥 兩人」模式：兩個人用同一支手機輪流擲棒、走棋。</li>
           <li className={pages.small}>
             塞尼特的原始規則早已失傳，這裡用的是現代學者（Kendall、Bell）重建的玩法簡化版。圖坦卡門墓裡也出土過棋盤：
             <Link to="/collection/tut-senet">🏛️ 塞尼特棋盤</Link>
