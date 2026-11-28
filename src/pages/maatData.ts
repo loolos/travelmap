@@ -1,0 +1,251 @@
+import type { DayLink } from './dayData';
+
+export interface MaatQuestion {
+  q: string;
+  options: string[];
+  /** Index of the right option. */
+  answer: number;
+  /** One short line shown after answering. */
+  why: string;
+  link?: DayLink;
+}
+
+/** Question bank for 心臟秤羽毛. Options are shuffled at play time. */
+export const maatQuestions: MaatQuestion[] = [
+  {
+    q: '做木乃伊時，哪個器官會留在身體裡？',
+    options: ['心臟', '腦', '肝', '肺'],
+    answer: 0,
+    why: '古埃及人認為心是思想和良心所在，死後要拿去秤重。',
+    link: { kind: 'activity', id: 'mummy-order' },
+  },
+  {
+    q: '審判時，心臟要和什麼放在天秤兩邊比重？',
+    options: ['瑪亞特的羽毛', '一塊黃金', '聖甲蟲', '一朵蓮花'],
+    answer: 0,
+    why: '羽毛代表瑪亞特（真理與秩序）。心比羽毛重，就會被阿米特吃掉。',
+    link: { kind: 'activity', id: 'weighing-heart' },
+  },
+  {
+    q: '胡狼頭、負責做木乃伊和守護墓地的神是？',
+    options: ['阿努比斯', '荷魯斯', '索貝克', '克努姆'],
+    answer: 0,
+    why: '胡狼常在墓地出沒，埃及人就請胡狼神來守護死者。',
+    link: { kind: 'deity', id: 'anubis' },
+  },
+  {
+    q: '鱷魚頭的神是誰？',
+    options: ['索貝克', '賽特', '阿蒙', '歐西里斯'],
+    answer: 0,
+    why: '索貝克是尼羅河的鱷魚神，孔翁波神殿就供奉祂。',
+    link: { kind: 'deity', id: 'sobek' },
+  },
+  {
+    q: '孔翁波神殿特別在哪裡？',
+    options: ['左右兩半各供奉一位神', '整座蓋在水上', '是全埃及最高的神殿', '用紅磚蓋成'],
+    answer: 0,
+    why: '左邊給鷹神荷魯斯、右邊給鱷魚神索貝克，入口和聖殿都是兩套。',
+    link: { kind: 'place', id: 'kom-ombo' },
+  },
+  {
+    q: '阿布辛貝神殿是哪位法老蓋的？',
+    options: ['拉美西斯二世', '圖坦卡門', '胡夫', '克麗奧佩脫拉'],
+    answer: 0,
+    why: '門口四尊二十公尺高的坐像都是拉美西斯二世本人。',
+    link: { kind: 'place', id: 'abu-simbel' },
+  },
+  {
+    q: '1960 年代阿布辛貝神殿為什麼要搬家？',
+    options: ['新水壩的水庫會淹沒它', '發生大地震', '被沙漠掩埋', '要搬去博物館展出'],
+    answer: 0,
+    why: '亞斯文高壩蓋好後納瑟湖水位上升，神殿被切成上千塊搬到高處。',
+    link: { kind: 'activity', id: 'abu-simbel-move' },
+  },
+  {
+    q: '圖坦卡門的墓是哪一年被發現的？',
+    options: ['1922 年', '1822 年', '1952 年', '1799 年'],
+    answer: 0,
+    why: '霍華德·卡特在帝王谷找到這座幾乎沒被盜過的墓。',
+    link: { kind: 'activity', id: 'tut-dig' },
+  },
+  {
+    q: '羅塞塔石碑刻了幾種文字，讓人破解了象形文字？',
+    options: ['三種', '一種', '兩種', '五種'],
+    answer: 0,
+    why: '象形文字、世俗體和希臘文寫同一段內容，學者靠希臘文對照破解。',
+  },
+  {
+    q: '圍住法老名字的橢圓形框叫做？',
+    options: ['王名圈', '聖甲蟲', '方尖碑', '權杖'],
+    answer: 0,
+    why: '王名圈像一條繩子圈住名字，象徵法老統治太陽照到的一切。',
+    link: { kind: 'glyph', id: 'cartouche' },
+  },
+  {
+    q: '☥ 安卡代表什麼？',
+    options: ['生命', '死亡', '戰爭', '財富'],
+    answer: 0,
+    why: '神祇常把安卡拿在手上，或遞到法老鼻前，送上「生命的氣息」。',
+    link: { kind: 'glyph', id: 'ankh' },
+  },
+  {
+    q: '聖甲蟲（糞金龜）為什麼神聖？',
+    options: ['像推著太陽，讓它每天重生', '會帶來雨水', '能治百病', '是法老的寵物'],
+    answer: 0,
+    why: '糞金龜推著糞球，埃及人聯想到有一隻巨大的甲蟲推著太陽升起。',
+    link: { kind: 'glyph', id: 'scarab' },
+  },
+  {
+    q: '尼羅河往哪個方向流？',
+    options: ['由南往北', '由北往南', '由東往西', '由西往東'],
+    answer: 0,
+    why: '源頭在南邊的非洲高地，一路往北流進地中海。',
+    link: { kind: 'place', id: 'nile' },
+  },
+  {
+    q: '「上埃及」在埃及的哪一邊？',
+    options: ['南部', '北部', '西部', '東部'],
+    answer: 0,
+    why: '「上」指尼羅河上游，所以在南邊；下埃及是北邊的三角洲。',
+    link: { kind: 'place', id: 'nile' },
+  },
+  {
+    q: '古埃及一年分成三季，是根據什麼？',
+    options: ['尼羅河的氾濫、播種和收成', '月亮的圓缺', '下雨的多寡', '法老的生日'],
+    answer: 0,
+    why: '氾濫季、生長季、收穫季，各約四個月。',
+    link: { kind: 'activity', id: 'nile-year' },
+  },
+  {
+    q: '白沙漠裡的白色蘑菇石是什麼岩石？',
+    options: ['白堊（石灰岩）', '鹽', '大理石', '石膏像'],
+    answer: 0,
+    why: '那裡曾是古海洋，海底微生物的殼堆積成白堊，再被風沙雕成蘑菇。',
+    link: { kind: 'activity', id: 'white-desert-story' },
+  },
+  {
+    q: '黑沙漠表面的黑石頭主要是？',
+    options: ['火山岩碎塊', '煤炭', '燒焦的木頭', '隕石'],
+    answer: 0,
+    why: '山頭蓋著深色的火山岩，風化後碎石散落滿地，看起來像黑色沙漠。',
+    link: { kind: 'activity', id: 'black-desert-rocks' },
+  },
+  {
+    q: '人面獅身像的身體是什麼動物？',
+    options: ['獅子', '牛', '胡狼', '老鷹'],
+    answer: 0,
+    why: '獅身代表力量，人頭一般認為是法老卡夫拉。',
+    link: { kind: 'place', id: 'giza-sphinx' },
+  },
+  {
+    q: '卡納克神殿主要供奉哪位神？',
+    options: ['阿蒙', '索貝克', '賽特', '哈托爾'],
+    answer: 0,
+    why: '阿蒙是底比斯（今路克索）的大神，歷代法老都在這裡加蓋。',
+    link: { kind: 'place', id: 'karnak' },
+  },
+  {
+    q: '曼儂巨像其實是哪位法老？',
+    options: ['阿蒙霍特普三世', '拉美西斯二世', '胡夫', '圖坦卡門'],
+    answer: 0,
+    why: '希臘人把它和特洛伊英雄曼儂連在一起，名字就這樣留下來。',
+    link: { kind: 'place', id: 'colossi-of-memnon' },
+  },
+  {
+    q: '帝王谷在尼羅河的哪一岸？',
+    options: ['西岸', '東岸', '河中的島上', '河的出海口'],
+    answer: 0,
+    why: '太陽在西邊落下，西岸被當成死者之地，墓都蓋在這一邊。',
+    link: { kind: 'place', id: 'valley-of-the-kings' },
+  },
+  {
+    q: '古埃及人每天最主要的食物是？',
+    options: ['麵包和啤酒', '米飯', '玉米', '馬鈴薯'],
+    answer: 0,
+    why: '工人的薪水常常就是麵包和啤酒。',
+    link: { kind: 'role', id: 'artisan' },
+  },
+  {
+    q: '荷魯斯之眼代表什麼？',
+    options: ['保護與健康', '財富', '戰爭', '下雨'],
+    answer: 0,
+    why: '荷魯斯的眼睛被賽特弄傷後治好了，所以象徵痊癒和保護。',
+    link: { kind: 'glyph', id: 'wedjat' },
+  },
+  {
+    q: '荷魯斯和誰爭奪埃及的王位？',
+    options: ['賽特', '阿努比斯', '拉', '克努姆'],
+    answer: 0,
+    why: '賽特害死了哥哥歐西里斯，歐西里斯的兒子荷魯斯為父報仇。',
+    link: { kind: 'activity', id: 'horus-set-comic' },
+  },
+  {
+    q: '用陶輪捏出人類的公羊頭神是？',
+    options: ['克努姆', '阿蒙', '索貝克', '荷魯斯'],
+    answer: 0,
+    why: '克努姆也被認為掌管尼羅河的源頭，伊斯納神殿就是祂的。',
+    link: { kind: 'deity', id: 'khnum' },
+  },
+  {
+    q: '哈特謝普蘇特是誰？',
+    options: ['女法老', '法老的廚師', '一位女神', '一座金字塔'],
+    answer: 0,
+    why: '她以法老的身分統治了約二十年，雕像上還戴著法老的假鬍子。',
+    link: { kind: 'artifact', id: 'hatshepsut-statue' },
+  },
+  {
+    q: '圖坦卡門墓裡出土的「塞尼特」是什麼？',
+    options: ['棋盤遊戲', '樂器', '武器', '化妝品'],
+    answer: 0,
+    why: '塞尼特是古埃及最受歡迎的棋，人們相信下棋也和來世的旅程有關。',
+    link: { kind: 'artifact', id: 'tut-senet' },
+  },
+  {
+    q: '古埃及人寫字用的「紙」是用什麼做的？',
+    options: ['紙莎草', '竹子', '羊皮', '樹皮'],
+    answer: 0,
+    why: '把紙莎草的莖切成薄片，交叉疊好壓乾，就成了紙。英文 paper 就來自 papyrus。',
+  },
+  {
+    q: '吉薩的金字塔原本是做什麼用的？',
+    options: ['法老的陵墓', '糧倉', '天文台', '王宮'],
+    answer: 0,
+    why: '金字塔是法老的墓，旁邊還有神殿、船坑和貴族的墓。',
+    link: { kind: 'activity', id: 'pyramid-build' },
+  },
+  {
+    q: '胡夫的「太陽船」是怎麼被找到的？',
+    options: ['拆成零件埋在金字塔旁的坑裡', '沉在尼羅河底', '放在金字塔頂端', '藏在人面獅身像肚子裡'],
+    answer: 0,
+    why: '1954 年在胡夫金字塔南邊的坑裡發現上千塊木頭零件，重新組回一艘大船。',
+    link: { kind: 'artifact', id: 'khufu-boat' },
+  },
+  {
+    q: '亞斯文高壩擋出來的大湖叫什麼？',
+    options: ['納瑟湖', '維多利亞湖', '死海', '苦湖'],
+    answer: 0,
+    why: '以當時的總統納瑟命名，是世界最大的人工湖之一。',
+    link: { kind: 'place', id: 'aswan-high-dam' },
+  },
+  {
+    q: '帆船要往南（逆流）航行，靠的是什麼？',
+    options: ['從北方吹來的風', '划槳', '馬達', '水流'],
+    answer: 0,
+    why: '埃及常吹北風，往南揚帆、往北順流，尼羅河就成了雙向高速公路。',
+    link: { kind: 'activity', id: 'felucca-wind' },
+  },
+  {
+    q: '紅海是怎麼形成的？',
+    options: ['非洲和阿拉伯板塊裂開', '隕石撞擊', '冰河挖出來', '人工開鑿'],
+    answer: 0,
+    why: '兩塊大陸慢慢分開，中間灌進海水，紅海到今天還在變寬。',
+    link: { kind: 'place', id: 'redsea' },
+  },
+  {
+    q: '胡夫金字塔原本大約多高？',
+    options: ['約 146 公尺', '約 46 公尺', '約 300 公尺', '約 800 公尺'],
+    answer: 0,
+    why: '它當了三千八百多年世界最高的人造建築，現在頂端少了約 8 公尺。',
+    link: { kind: 'place', id: 'giza-khufu' },
+  },
+];

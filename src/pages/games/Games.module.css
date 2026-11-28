@@ -1,0 +1,375 @@
+.lead {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+.hubGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.hubTile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 76px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  color: var(--ink);
+  text-decoration: none;
+}
+.hubIcon {
+  font-size: 38px;
+  line-height: 1;
+}
+.hubName {
+  font-size: 17px;
+  font-weight: 700;
+}
+.tag {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 400;
+}
+.head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.back {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1;
+}
+.title {
+  margin: 0;
+  font-size: 18px;
+  flex: 1;
+}
+.score {
+  font-size: 14px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.score strong {
+  color: var(--lapis);
+  font-size: 18px;
+}
+.row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 10px 0;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  text-decoration: none;
+  color: var(--ink);
+}
+.note {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--panel-2);
+  font-size: 14px;
+}
+.result {
+  text-align: center;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 14px;
+  background: var(--panel-2);
+}
+.result p {
+  margin: 4px 0;
+}
+.big {
+  font-size: 44px;
+  line-height: 1.2;
+}
+.rules {
+  margin-top: 14px;
+  font-size: 14px;
+}
+.rules summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: var(--muted);
+}
+.rules ul {
+  margin: 0;
+  padding-left: 20px;
+}
+.rules li {
+  margin: 4px 0;
+}
+
+/* ---------- 翻牌 ---------- */
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  max-width: 520px;
+  margin-inline: auto;
+}
+.card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  padding: 0;
+  border: 0;
+  background: none;
+  perspective: 600px;
+}
+.inner {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.35s ease;
+  transform-style: preserve-3d;
+}
+.flipped .inner {
+  transform: rotateY(180deg);
+}
+.side {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+.backSide {
+  background: var(--lapis);
+  background-image: repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.08) 0 6px, transparent 6px 12px);
+  color: var(--gold);
+  font-size: 34px;
+  border: 2px solid var(--gold);
+}
+.faceSide {
+  transform: rotateY(180deg);
+  background: #fff;
+  border: 2px solid var(--line);
+  color: var(--ink);
+}
+.matched .faceSide {
+  border-color: #3c8a5f;
+  box-shadow: 0 0 0 2px #3c8a5f inset;
+}
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--panel-2);
+}
+.cardIcon {
+  font-size: 26px;
+}
+.cardName {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* ---------- 秤心 ---------- */
+.scale {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+}
+.beam {
+  transition: transform 0.6s ease;
+}
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 6px 0 10px;
+  padding: 0;
+  list-style: none;
+}
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 6px;
+  background: var(--line);
+}
+.dotOk {
+  background: #3c8a5f;
+}
+.dotBad {
+  background: #a33b2f;
+}
+.dotNow {
+  background: var(--lapis);
+}
+.question {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 6px 0 10px;
+}
+.options {
+  display: grid;
+  gap: 8px;
+}
+.option {
+  min-height: 48px;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 16px;
+  text-align: left;
+}
+.optionOk {
+  background: #dcefe3;
+  border-color: #3c8a5f;
+}
+.optionBad {
+  background: #f6dcd8;
+  border-color: #a33b2f;
+}
+
+/* ---------- 塞尼特 ---------- */
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 3px;
+  padding: 5px;
+  border-radius: 10px;
+  background: #8a5a2b;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.sq {
+  position: relative;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: #e9d3a6;
+  color: var(--ink);
+}
+.sqSpecial {
+  background: #f3e2bd;
+}
+.mark {
+  position: absolute;
+  top: 1px;
+  left: 3px;
+  font-size: 11px;
+  color: #8a5a2b;
+  line-height: 1.1;
+  pointer-events: none;
+}
+.piece {
+  width: 70%;
+  height: 70%;
+  border-radius: 50%;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.35);
+}
+.pieceMe {
+  background: radial-gradient(circle at 35% 30%, #fff6dc, #d2a24c 70%);
+  border: 2px solid #8c6420;
+}
+.pieceCpu {
+  width: 62%;
+  height: 72%;
+  border-radius: 30% 30% 45% 45%;
+  background: radial-gradient(circle at 35% 30%, #6f8fbf, #1d3a62 75%);
+  border: 2px solid #0f2340;
+}
+.can {
+  box-shadow: 0 0 0 3px #3c8a5f inset;
+  animation: pulse 1s ease-in-out infinite alternate;
+}
+.target {
+  box-shadow: 0 0 0 3px var(--gold) inset;
+}
+.last {
+  box-shadow: 0 0 0 2px var(--lapis) inset;
+}
+@keyframes pulse {
+  from {
+    background: #e9d3a6;
+  }
+  to {
+    background: #cfe6d5;
+  }
+}
+.sticks {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.stick {
+  width: 12px;
+  height: 46px;
+  border-radius: 6px;
+  border: 1px solid #5d4321;
+  transition: background 0.2s;
+}
+.stickLight {
+  background: #f8ecd1;
+}
+.stickDark {
+  background: #3b2a16;
+}
+.roll {
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--lapis);
+  min-width: 26px;
+  text-align: center;
+}
+.status {
+  flex: 1;
+  min-width: 140px;
+  font-size: 15px;
+}
+.tally {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--muted);
+  margin: 6px 2px;
+  max-width: 560px;
+  margin-inline: auto;
+}
+.tallyPiece {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  vertical-align: -2px;
+  margin-right: 4px;
+}
