@@ -373,3 +373,28 @@
   vertical-align: -2px;
   margin-right: 4px;
 }
+
+.modes {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  margin: 0 0 8px;
+}
+.mode {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 14px;
+}
+.modeOn {
+  background: var(--lapis);
+  border-color: var(--lapis);
+  color: #fff;
+}
+.tallyOn {
+  color: var(--ink);
+  font-weight: 700;
+}
