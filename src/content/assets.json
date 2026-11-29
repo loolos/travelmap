@@ -2116,16 +2116,6 @@
     "essential": true
   },
   {
-    "id": "market-papyrus-img",
-    "path": "media/market/papyrus.webp",
-    "alt": "莎草紙畫",
-    "credit": "Keith Schengili-Roberts",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:GuideToTheAfterlife-CustodianForGoddessAmun-AltesMuseum-Berlin.png",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "market-spice-img",
     "path": "media/market/spice.webp",
     "alt": "香料攤",
@@ -2142,16 +2132,6 @@
     "credit": "David Dennis from Scotts Valley, CA, USA",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_DavidDennisPhotos.com_-_Alabaster_Salesman_in_Luxor.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "market-cartouche-img",
-    "path": "media/market/cartouche.webp",
-    "alt": "王名圈墜子",
-    "credit": "Vassil",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_Jewellery_11042019_Pendant_Harp_player_Enamelled_gold_with_rubies_and_pearls_2981.jpg",
     "kind": "photo",
     "essential": true
   },

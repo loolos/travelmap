@@ -1422,28 +1422,28 @@
     },
     {
       "assetId": "market-papyrus-img",
-      "search": "papyrus painting shop Egypt",
+      "search": "papyrus painting souvenir",
       "dest": "media/market/papyrus.webp",
       "alt": "莎草紙畫",
       "width": 800
     },
     {
       "assetId": "market-scarab-img",
-      "search": "scarab souvenirs Egypt market",
+      "search": "Khan el-Khalili scarabs",
       "dest": "media/market/scarab.webp",
       "alt": "聖甲蟲石雕",
       "width": 800
     },
     {
       "assetId": "market-scarf-img",
-      "search": "scarves Khan el-Khalili",
+      "search": "scarves shop Cairo",
       "dest": "media/market/scarf.webp",
       "alt": "棉質圍巾",
       "width": 800
     },
     {
       "assetId": "market-galabeya-img",
-      "search": "galabeya shop Egypt",
+      "search": "galabiya",
       "dest": "media/market/galabeya.webp",
       "alt": "加拉比亞長袍",
       "width": 800
@@ -1457,14 +1457,14 @@
     },
     {
       "assetId": "market-perfume-img",
-      "search": "perfume oils shop Cairo",
+      "search": "perfume shop Khan el-Khalili",
       "dest": "media/market/perfume.webp",
       "alt": "精油店",
       "width": 800
     },
     {
       "assetId": "market-bottle-img",
-      "search": "glass perfume bottles Khan el-Khalili",
+      "search": "Egyptian perfume bottles",
       "dest": "media/market/bottle.webp",
       "alt": "玻璃香水瓶",
       "width": 800
@@ -1478,7 +1478,7 @@
     },
     {
       "assetId": "market-cartouche-img",
-      "search": "cartouche pendant silver",
+      "search": "cartouche necklace",
       "dest": "media/market/cartouche.webp",
       "alt": "王名圈墜子",
       "width": 800
@@ -1492,7 +1492,7 @@
     },
     {
       "assetId": "market-shisha-img",
-      "search": "shisha pipes shop Egypt",
+      "search": "hookah shop Cairo",
       "dest": "media/market/shisha.webp",
       "alt": "水煙壺",
       "width": 800
