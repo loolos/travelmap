@@ -8,8 +8,9 @@ import p from './Pyramid.module.css';
 /**
  * 建造大金字塔：一步步重現工序。有爭議的做法都標「學說」。
  * 1 定方位 → 2 整平地基 → 3 挖地下墓室 → 4 堆石塊（人力瓶頸）→ 5 坡道 → 6 外層石與頂石
+ * → 7 風化：四千多年後怎麼變成今天的樣子
  */
-const STAGES = ['定方位', '整平地基', '地下墓室', '堆石塊', '坡道', '外層石'] as const;
+const STAGES = ['定方位', '整平地基', '地下墓室', '堆石塊', '坡道', '外層石', '風化'] as const;
 
 const SAND = '#e9cf9c';
 const ROCK = '#c7a874';
@@ -51,6 +52,7 @@ export function PyramidBuild({ activityId }: { activityId: string }) {
       {stage === 3 && <Stack onDone={() => complete(3)} done={done[3]} />}
       {stage === 4 && <Ramps onDone={() => complete(4)} done={done[4]} />}
       {stage === 5 && <Casing onDone={() => complete(5)} done={done[5]} />}
+      {stage === 6 && <Weather onDone={() => complete(6)} done={done[6]} />}
 
       <div className={styles.actions}>
         {!last && (
@@ -403,8 +405,108 @@ function Casing({ onDone, done }: { onDone: () => void; done: boolean }) {
       </div>
       {n >= 1 && (
         <Note>
-          外層是對岸圖拉採來的細白石灰岩，打磨得很光滑，在陽光下閃閃發亮。後來大多被拆去蓋開羅的建築，今天只剩底部幾塊。
-          {n >= 2 && ' 胡夫的頂石沒有留下來；是否包金也只是推測。'}
+          外層是對岸圖拉採來的細白石灰岩，打磨得很光滑，在陽光下閃閃發亮。
+          {n >= 2 && ' 頂石是否包金只是推測。'}
+        </Note>
+      )}
+    </>
+  );
+}
+
+/* ---------- 7. 風化 ---------- */
+const ERAS = [
+  { year: '前 2560 年', caption: '剛完工：白亮光滑' },
+  { year: '820 年', caption: '頂石不見，北面被打洞' },
+  { year: '1303 年', caption: '大地震，外層石鬆動' },
+  { year: '1356 年起', caption: '外層石被拆去蓋開羅' },
+  { year: '今天', caption: '露出一階階的石芯' },
+] as const;
+
+const CORE = '#c9a56e';
+const CORE_OLD = '#b8956a';
+
+function Weather({ onDone, done }: { onDone: () => void; done: boolean }) {
+  const [e, setE] = useState(done ? ERAS.length - 1 : 0);
+  const today = e === ERAS.length - 1;
+  // Core steps: 13 courses of 10 units from the base (y=160) to the apex (y=30); today the top course is gone.
+  const courses = today ? 12 : 13;
+  const core = Array.from({ length: courses }, (_, i) => {
+    const y = 160 - i * 10;
+    const half = 95 * (1 - (i * 10) / 130) - 3;
+    return `M${160 - half},${y} h${half * 2} v-10 h${-half * 2} Z`;
+  }).join(' ');
+  // How high the white casing still reaches.
+  const casingTop = e <= 2 ? 30 : e === 3 ? 146 : 154;
+  const fallen = e === 2 ? [40, 54, 262, 276] : e === 3 ? [30, 280] : [];
+  return (
+    <>
+      <p className={styles.how}>金字塔蓋好之後，又過了四千五百年。拖動時間軸，看它怎麼變成今天的樣子。</p>
+      <svg className={styles.chart} viewBox="0 0 320 190" role="img" aria-label={`${ERAS[e].year}：${ERAS[e].caption}`}>
+        <defs>
+          <clipPath id="pb-casing">
+            <rect x={0} y={casingTop} width={320} height={190} />
+          </clipPath>
+        </defs>
+        <rect width={320} height={190} fill={today ? '#e6dcc6' : '#cfe7f2'} />
+        <rect y={160} width={320} height={30} fill={SAND} />
+        {e >= 3 && <path d={core} fill={today ? CORE_OLD : CORE} stroke="#8f6e44" />}
+        <polygon points="65,160 160,30 255,160" fill={CASING} stroke="#c8bfae" clipPath="url(#pb-casing)" />
+        {e === 0 && <polygon points="150,44 160,30 170,44" fill="#e7c24a" stroke="#b8922a" />}
+        {e === 2 && (
+          <polyline points="120,70 132,86 124,100 138,118 130,134" fill="none" stroke="#9c8a6a" strokeWidth={1.5} />
+        )}
+        {e === 2 && <polyline points="196,92 186,108 198,124" fill="none" stroke="#9c8a6a" strokeWidth={1.5} />}
+        {e >= 1 && e <= 2 && <ellipse cx={112} cy={148} rx={5} ry={6} fill="#3a2c1c" />}
+        {e >= 3 && <rect x={107} y={142} width={10} height={12} fill="#3a2c1c" />}
+        {fallen.map((x) => (
+          <rect key={x} x={x} y={152} width={10} height={8} fill={CASING} stroke="#c8bfae" />
+        ))}
+        {e === 3 && (
+          <text x={312} y={180} fontSize={11} textAnchor="end" fill="#5a4630">
+            運往開羅 →
+          </text>
+        )}
+        {today && (
+          <>
+            <polygon points="65,160 160,30 255,160" fill="none" stroke="#7a6a52" strokeDasharray="4 4" />
+            {[
+              [20, 60],
+              [36, 92],
+              [14, 124],
+            ].map(([x, y]) => (
+              <path key={y} d={`M${x},${y} q14,-6 28,0 t28,0`} fill="none" stroke="#a8885a" strokeWidth={1.5} opacity={0.7} />
+            ))}
+            <text x={172} y={34} fontSize={10} fill="#5a4630">
+              原本的頂端
+            </text>
+          </>
+        )}
+        <text x={8} y={18} fontSize={12} fill="#1f4e79">
+          {ERAS[e].caption}
+        </text>
+      </svg>
+      <label className={styles.slider}>
+        <span>年代</span>
+        <input
+          type="range"
+          min={0}
+          max={ERAS.length - 1}
+          step={1}
+          value={e}
+          aria-label="時間軸"
+          onChange={(ev) => {
+            const v = +ev.target.value;
+            setE(v);
+            if (v === ERAS.length - 1 && !done) onDone();
+          }}
+        />
+        <output>{ERAS[e].year}</output>
+      </label>
+      {today && (
+        <Note>
+          頂石何時消失沒有紀錄。<span className={styles.tag}>相傳</span>西元 820 年前後哈里發馬蒙派人在北面鑿洞找寶藏，今天遊客走的入口就是這條盜洞。
+          1303 年大地震震鬆外層石，1356 年起被大量運去蓋開羅的清真寺和城堡。少了白色外殼，較粗的石芯被風沙慢慢磨蝕，頂端也少了約 8 公尺：原高約 146 公尺，現在約 138.5 公尺。
+          現場比對：<Link to="/place/giza-khafre">卡夫拉金字塔</Link>頂端還留著一段外層石，胡夫北面底部也還看得到幾塊。
         </Note>
       )}
     </>
