@@ -50,7 +50,7 @@ export const CASES: UsurpCase[] = [
     id: 'restoration',
     photoId: 'usurp-restoration',
     scene: 'stela',
-    where: '圖坦卡門的復興碑（今在開羅埃及博物館）',
+    where: '圖坦卡門的復興碑（今在大埃及博物館）',
     look: '石碑上的王名圈，看起來比周圍的牆面低一層。',
     clue: '王名圈被磨低後重刻，底下還隱約留著舊名字的筆畫。',
     question: '圖坦卡門的碑，誰把名字換成自己的？',
