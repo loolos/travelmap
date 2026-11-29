@@ -398,3 +398,9 @@
   color: var(--ink);
   font-weight: 700;
 }
+
+.sub {
+  margin: 18px 0 8px;
+  font-size: 15px;
+  color: var(--muted);
+}

@@ -1,10 +1,13 @@
 import { Link, useParams } from 'react-router-dom';
-import { games } from './gamesData';
+import { gameActivityIds, games } from './gamesData';
+import { activities, placeById } from '../../data/content';
 import type { ReactNode } from 'react';
 import { MemoryGame } from './MemoryGame';
 import { MaatGame } from './MaatGame';
 import { SenetGame } from './SenetGame';
 import styles from './Games.module.css';
+
+const gameActivities = gameActivityIds.flatMap((id) => activities.filter((a) => a.id === id));
 
 const views: Record<string, () => ReactNode> = {
   memory: () => <MemoryGame />,
@@ -29,6 +32,22 @@ export function GamesPage() {
                 <span className={styles.hubName}>
                   {g.name}
                   <span className={styles.tag}>{g.tag}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <h3 className={styles.sub}>在景點裡玩</h3>
+        <ul className={styles.hubGrid}>
+          {gameActivities.map((a) => (
+            <li key={a.id}>
+              <Link to={`/place/${a.placeId}/${a.id}`} className={styles.hubTile}>
+                <span className={styles.hubIcon} aria-hidden="true">
+                  {a.icon}
+                </span>
+                <span className={styles.hubName}>
+                  {a.title}
+                  <span className={styles.tag}>📍 {placeById.get(a.placeId)?.nameZh}</span>
                 </span>
               </Link>
             </li>
