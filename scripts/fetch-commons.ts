@@ -2,6 +2,8 @@
  * Downloads the lead image of each listed Wikipedia article from Wikimedia Commons,
  * converts it to WebP (≤1280px, ~200 KB) and records author/licence in src/content/assets.json.
  * Needs internet access to *.wikipedia.org / *.wikimedia.org (runs in GitHub Actions).
+ * Only images not downloaded yet are fetched (re-fetching all of them trips the API rate limit
+ * and can swap reviewed picks); set FETCH_ALL=1 to refresh everything.
  */
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -30,17 +32,16 @@ const api = async (host: string, params: Record<string, string>) => {
 const strip = (html = '') => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution|no restrictions|copyrighted free use)/i;
 
-// Only fetch images that are new (no file or no credit yet), so a later change to an
-// article's lead image never silently swaps a picture that was already reviewed.
-// To re-pick one, delete its file under public/ (or run with REFETCH=1 to redo all).
-const refetch = process.env.REFETCH === '1';
+// A downloaded image has a source URL (a map may be re-labelled kind 'illustration').
+// To re-pick one, delete its file under public/.
+const fetchAll = process.env.FETCH_ALL === '1';
 const have = (e: Entry) =>
   existsSync(join('public', e.dest)) && assets.some((a) => a.id === e.assetId && a.path === e.dest && a.sourceUrl);
 
 let failures = 0;
 let skipped = 0;
 for (const e of cfg.images) {
-  if (!refetch && have(e)) {
+  if (!fetchAll && have(e)) {
     skipped++;
     continue;
   }
