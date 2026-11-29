@@ -41,6 +41,7 @@
       "more-alexandria"
     ],
     "readIds": [
+      "wr-rosetta",
       "hist-ptolemy"
     ],
     "builtYear": -331,
@@ -156,6 +157,7 @@
       "more-sinai"
     ],
     "readIds": [
+      "wr-sinai",
       "cu-sinai-bedouin",
       "hist-rome",
       "redsea-rift"

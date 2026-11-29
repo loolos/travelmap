@@ -4,6 +4,14 @@ import { noteCollections, type Note } from '../data/schema';
 import { PriceLine } from '../places/Price';
 import styles from './Pages.module.css';
 
+/** A few related pages shown under a collection's heading. */
+const related: Record<string, { to: string; label: string }[]> = {
+  writing: [
+    { to: '/glyphs', label: '☥ 象形文字小字典' },
+    { to: '/place/luxor/cartouche', label: '👑 寫自己的王名圈' },
+  ],
+};
+
 /** Splits a collection by its optional `area` sub-heading, keeping first-seen order. */
 function byArea(list: Note[]): [string, Note[]][] {
   const m = new Map<string, Note[]>();
@@ -31,6 +39,16 @@ export function NotesPage({ kind = 'tips' }: { kind?: 'tips' | 'knowledge' }) {
       {groups.map((g) => (
         <section key={g.id}>
           <h2 className={styles.h2}>{g.title}</h2>
+          {related[g.id] && (
+            <p>
+              {related[g.id].map((r, i) => (
+                <span key={r.to}>
+                  {i > 0 && ' · '}
+                  <Link to={r.to}>{r.label}</Link>
+                </span>
+              ))}
+            </p>
+          )}
           {byArea(g.notes).map(([area, list]) => (
             <div key={area || '-'}>
               {area && <h3 className={styles.h3}>{area}</h3>}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import type { Place } from '../data/schema';
+import { noteCollections, type Place } from '../data/schema';
 import { activityById, artifacts, assetById, eras, noteById, sourceById } from '../data/content';
 import { eraForYear } from '../data/eras';
 import { foundCount, isLit, markOpened, toggleVisited, useProgress } from '../progress/store';
@@ -189,6 +189,7 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
                               <span aria-hidden="true">{note.icon}</span> {note.title}
                             </summary>
                             <p>{note.body}</p>
+                            <MoreLink regionId={note.regionId} />
                           </details>
                         )
                       );
@@ -282,5 +283,19 @@ function TabBtn({
       <span aria-hidden="true">{icon}</span> {label}
       {badge && <span className={styles.tabBadge}>{badge}</span>}
     </button>
+  );
+}
+
+/** Inside an opened knowledge card: one link to the whole collection page (e.g. 古埃及文字). */
+function MoreLink({ regionId }: { regionId: string }) {
+  const c = noteCollections.find((x) => x.id === regionId && x.kind === 'knowledge');
+  return (
+    c && (
+      <p className={styles.more}>
+        <Link to={`/knowledge/${c.id}`}>
+          {c.icon} 看全部「{c.title}」→
+        </Link>
+      </p>
+    )
   );
 }

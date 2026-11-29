@@ -68,6 +68,8 @@
       "wiki-gem"
     ],
     "readIds": [
+      "wr-how-many",
+      "wr-hieratic",
       "giza-today",
       "sahara-glass"
     ],
@@ -178,6 +180,7 @@
       }
     ],
     "readIds": [
+      "wr-khufu",
       "sahara-kemet",
       "redsea-jarf"
     ]
@@ -384,6 +387,7 @@
       "sphinx-evidence"
     ],
     "readIds": [
+      "wr-sphinx",
       "sahara-wind"
     ]
   }
