@@ -2174,5 +2174,112 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Cairo,_Khan_al-Khalili_1999_04.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "market-papyrus-img",
+    "path": "media/market/papyrus.webp",
+    "alt": "莎草紙畫店",
+    "credit": "Peter van der Sluijs",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_in_Egypt_that_the_papyrus_make_for_doing_in_a_shop.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-cartouche-img",
+    "path": "media/market/cartouche.webp",
+    "alt": "古埃及的王名圈飾品（紀念品墜子就是仿這種造型）",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aten_cartouche_for_jewelry_MET_1971.272.8.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-scarf-img",
+    "path": "media/market/scarf.webp",
+    "alt": "亞斯文市集掛滿圍巾和布料（原照片裁切）",
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market,_Shopping_street,_Aswan,_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-scarab-img",
+    "path": "media/market/scarab.webp",
+    "alt": "古代聖甲蟲印章的底部（紀念品仿的就是這種造型）",
+    "credit": "Canaanite (?) Egyptian (?)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canaanite_-_Scarab_with_Cartouche_of_King_Sheshi_-_Walters_4217_-_Bottom_(2).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-statue-img",
+    "path": "media/market/statue.webp",
+    "alt": "娜芙蒂蒂胸像複製品",
+    "credit": "Pinakpani",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nefertiti_Bust_in_the_sea_Cruise_ships_Nefertitti_01.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-magnet-img",
+    "path": "media/market/magnet.webp",
+    "alt": "冰箱磁鐵",
+    "credit": "Mervat Salman",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fridge_magnets_board.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-dates-img",
+    "path": "media/market/dates.webp",
+    "alt": "在錫瓦沙漠野餐，碗裡是椰棗",
+    "credit": "Ahmed khalil Hassan Mohamed",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%B1%D8%AD%D9%84%D8%A9_%D8%B3%D9%81%D8%A7%D8%B1%D9%89_%D9%81%D9%89_%D8%B3%D9%8A%D9%88%D8%A9_%D9%88%D9%82%D8%AA_%D8%BA%D8%B1%D9%88%D8%A8_%D8%B4%D9%85%D8%B3_%D9%81%D9%89_%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1_%D8%B3%D9%8A%D9%88%D8%A9.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-slippers-img",
+    "path": "media/market/slippers.webp",
+    "alt": "傳統尖頭皮拖鞋（balgha）",
+    "credit": "Waran18",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balgha_Oran_mus%C3%A9e_du_Quai_Branly.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-backgammon-img",
+    "path": "media/market/backgammon.webp",
+    "alt": "雙陸棋盤示意圖",
+    "credit": "Egypt Explorer 示意圖",
+    "license": "CC0",
+    "kind": "illustration",
+    "essential": true
+  },
+  {
+    "id": "market-inlay-box-img",
+    "path": "media/market/inlay-box.webp",
+    "alt": "珠母貝鑲嵌盒示意圖",
+    "credit": "Egypt Explorer 示意圖",
+    "license": "CC0",
+    "kind": "illustration",
+    "essential": true
+  },
+  {
+    "id": "market-tshirt-img",
+    "path": "media/market/tshirt.webp",
+    "alt": "T 恤示意圖",
+    "credit": "Egypt Explorer 示意圖",
+    "license": "CC0",
+    "kind": "illustration",
+    "essential": true
   }
 ]

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#f4ebd9"/>
+  <rect x="60" y="60" width="680" height="440" rx="18" fill="#6b4423"/>
+  <rect x="80" y="80" width="300" height="400" fill="#e8d6b1"/>
+  <rect x="420" y="80" width="300" height="400" fill="#e8d6b1"/>
+  <rect x="384" y="70" width="32" height="420" fill="#4a2e16"/>
+  <g id="tri">
+    <polygon points="80,80 130,80 105,250" fill="#8c3b2a"/><polygon points="130,80 180,80 155,250" fill="#3b2a16"/>
+    <polygon points="180,80 230,80 205,250" fill="#8c3b2a"/><polygon points="230,80 280,80 255,250" fill="#3b2a16"/>
+    <polygon points="280,80 330,80 305,250" fill="#8c3b2a"/><polygon points="330,80 380,80 355,250" fill="#3b2a16"/>
+  </g>
+  <use href="#tri" x="340"/>
+  <polygon points="80,480 130,480 105,310" fill="#3b2a16"/><polygon points="130,480 180,480 155,310" fill="#8c3b2a"/><polygon points="180,480 230,480 205,310" fill="#3b2a16"/><polygon points="230,480 280,480 255,310" fill="#8c3b2a"/><polygon points="280,480 330,480 305,310" fill="#3b2a16"/><polygon points="330,480 380,480 355,310" fill="#8c3b2a"/><polygon points="420,480 470,480 445,310" fill="#3b2a16"/><polygon points="470,480 520,480 495,310" fill="#8c3b2a"/><polygon points="520,480 570,480 545,310" fill="#3b2a16"/><polygon points="570,480 620,480 595,310" fill="#8c3b2a"/><polygon points="620,480 670,480 645,310" fill="#3b2a16"/><polygon points="670,480 720,480 695,310" fill="#8c3b2a"/>
+  <g stroke="#b88b43" stroke-width="3" fill="none">
+    <rect x="66" y="66" width="668" height="428" rx="14" stroke-dasharray="6 6"/>
+  </g>
+  <g>
+    <circle cx="105" cy="105" r="20" fill="#fffaf0" stroke="#999" stroke-width="2"/><circle cx="105" cy="145" r="20" fill="#fffaf0" stroke="#999" stroke-width="2"/>
+    <circle cx="105" cy="185" r="20" fill="#fffaf0" stroke="#999" stroke-width="2"/><circle cx="555" cy="455" r="20" fill="#292720"/>
+    <circle cx="555" cy="415" r="20" fill="#292720"/><circle cx="655" cy="455" r="20" fill="#292720"/>
+    <circle cx="455" cy="105" r="20" fill="#292720"/><circle cx="255" cy="455" r="20" fill="#fffaf0" stroke="#999" stroke-width="2"/>
+  </g>
+  <rect x="560" y="250" width="44" height="44" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+  <circle cx="572" cy="262" r="4"/><circle cx="592" cy="282" r="4"/><circle cx="582" cy="272" r="4"/>
+  <rect x="616" y="262" width="44" height="44" rx="8" fill="#fff" stroke="#555" stroke-width="2"/>
+  <circle cx="628" cy="274" r="4"/><circle cx="648" cy="294" r="4"/>
+  <text x="400" y="540" font-size="22" text-anchor="middle" fill="#6e6656" font-family="sans-serif">示意圖</text>
+</svg>

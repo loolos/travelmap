@@ -1461,6 +1461,55 @@
       "dest": "media/market/shisha.webp",
       "alt": "水煙壺",
       "width": 800
+    },
+    {
+      "assetId": "market-papyrus-img",
+      "file": "Woman_in_Egypt_that_the_papyrus_make_for_doing_in_a_shop.jpg",
+      "dest": "media/market/papyrus.webp",
+      "alt": "莎草紙畫店",
+      "width": 800
+    },
+    {
+      "assetId": "market-cartouche-img",
+      "file": "Aten_cartouche_for_jewelry_MET_1971.272.8.jpg",
+      "dest": "media/market/cartouche.webp",
+      "alt": "古埃及的王名圈飾品（紀念品墜子就是仿這種造型）",
+      "width": 800
+    },
+    {
+      "assetId": "market-scarab-img",
+      "dest": "media/market/scarab.webp",
+      "alt": "古代聖甲蟲印章的底部（紀念品仿的就是這種造型）",
+      "width": 800,
+      "search": "Walters scarab Top"
+    },
+    {
+      "assetId": "market-statue-img",
+      "search": "Nefertiti bust replica",
+      "dest": "media/market/statue.webp",
+      "alt": "娜芙蒂蒂胸像複製品",
+      "width": 800
+    },
+    {
+      "assetId": "market-magnet-img",
+      "search": "fridge magnets souvenirs",
+      "dest": "media/market/magnet.webp",
+      "alt": "冰箱磁鐵",
+      "width": 800
+    },
+    {
+      "assetId": "market-dates-img",
+      "search": "Siwa dates",
+      "dest": "media/market/dates.webp",
+      "alt": "在錫瓦沙漠野餐，碗裡是椰棗",
+      "width": 800
+    },
+    {
+      "assetId": "market-slippers-img",
+      "search": "balgha slippers",
+      "dest": "media/market/slippers.webp",
+      "alt": "傳統尖頭皮拖鞋（balgha）",
+      "width": 800
     }
   ]
 }
