@@ -1099,13 +1099,6 @@
       "width": 900
     },
     {
-      "assetId": "redsea-merer-img",
-      "dest": "media/photos/merer.webp",
-      "alt": "瓦迪賈爾夫出土的梅雷爾日記莎草紙",
-      "width": 900,
-      "search": "Wadi al-Jarf papyrus"
-    },
-    {
       "assetId": "redsea-canal-img",
       "article": "Canal of the Pharaohs",
       "dest": "media/photos/pharaohs-canal.webp",
@@ -1216,13 +1209,6 @@
       "dest": "media/photos/khan-el-khalili.webp",
       "alt": "開羅的哈利利市集",
       "width": 900
-    },
-    {
-      "assetId": "hl-as-head",
-      "dest": "media/highlights/as-head.webp",
-      "alt": "阿布辛貝掉在地上的巨像頭部",
-      "width": 720,
-      "search": "Abu Simbel broken colossus head"
     },
     {
       "assetId": "hl-as-kadesh",
@@ -1363,14 +1349,6 @@
       "dest": "media/aswan-nile/crocodile.webp",
       "alt": "鱷魚木乃伊",
       "match": "[Cc]rocodile.*[Mm]umm|[Mm]umm.*[Cc]rocodile"
-    },
-    {
-      "assetId": "lt-obelisk-photo",
-      "article": "Luxor Temple",
-      "match": "obelisk",
-      "dest": "media/photos/lt-obelisk.webp",
-      "alt": "路克索神殿塔門前的方尖碑",
-      "width": 720
     },
     {
       "assetId": "usurp-hatshepsut",
