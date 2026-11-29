@@ -1506,8 +1506,8 @@
     "essential": true
   },
   {
-    "id": "tut-photo-steps",
-    "path": "media/photos/tut-photo-steps.webp",
+    "id": "tut-photo-chariots",
+    "path": "media/photos/tut-photo-chariots.webp",
     "alt": "1922 年，圖坦卡門墓的入口石階",
     "credit": "Harry Burton (1879-1940)",
     "license": "Public domain",
@@ -1542,26 +1542,6 @@
     "credit": "Andy Altmann is the creator of the stamp, UK Crown is the author of the QEII silhouette(published prior to 1966); underlying photo File:Tuts Tomb Opened.JPG taken by Harry Burton and published 1925",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Examining_the_innermost_coffin_2022_stamp.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "tut-cand-carter",
-    "path": "media/photos/tut-cand-carter.webp",
-    "alt": "候選",
-    "credit": "Howard Carter",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22King_Tut_as_I_know_him%22_by_Howard_Carter_1926.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "tut-cand-kv62",
-    "path": "media/photos/tut-cand-kv62.webp",
-    "alt": "候選",
-    "credit": "Harry Burton",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anubis-shrine_(cropped).jpg",
     "kind": "photo",
     "essential": true
   }

@@ -1025,53 +1025,51 @@
       "match": "^File:(?!.*\\.svg).*(Punt|Hatshepsut|Deir)"
     },
     {
-      "assetId": "tut-photo-steps",
-      "search": "Tutankhamun tomb entrance 1922 Burton",
-      "dest": "media/photos/tut-photo-steps.webp",
-      "alt": "1922 年，圖坦卡門墓的入口石階",
+      "assetId": "tut-photo-chariots",
+      "file": "Tutankhamun_tomb_photographs_2_011.jpg",
+      "dest": "media/photos/tut-photo-chariots.webp",
+      "alt": "1922 年的前室：拆開的戰車和動物頭金床",
       "width": 900
     },
     {
       "assetId": "tut-photo-ante",
-      "search": "Tutankhamun antechamber Burton 1922",
+      "file": "Tutankhamun_tomb_photographs_2_020.jpg",
       "dest": "media/photos/tut-photo-ante.webp",
-      "alt": "1922 年拍下的前室：動物頭金床與箱子",
+      "alt": "前室堆滿箱子、椅子和金床，號碼牌是卡特團隊放的",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-shrine",
+      "file": "The_Moment_Carter_Opens_the_Shrine.jpg",
+      "dest": "media/photos/tut-photo-shrine.webp",
+      "alt": "卡特打開鍍金木龕的門",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-coffin",
+      "file": "Tuts Tomb Opened.JPG",
+      "dest": "media/photos/tut-photo-coffin.webp",
+      "alt": "卡特清理最內層的純金棺",
       "width": 900
     },
     {
       "assetId": "tut-photo-guardians",
-      "search": "Tutankhamun guardian statues sealed doorway burial chamber",
+      "search": "Harry Burton guardian statues Tutankhamun",
       "dest": "media/photos/tut-photo-guardians.webp",
       "alt": "前室北牆：兩尊守門雕像與封住的牆",
       "width": 900
     },
     {
-      "assetId": "tut-photo-shrine",
-      "search": "Burton Tutankhamun shrine doors opened",
-      "dest": "media/photos/tut-photo-shrine.webp",
-      "alt": "打開的鍍金木龕",
-      "width": 900
-    },
-    {
-      "assetId": "tut-photo-coffin",
-      "search": "Howard Carter examining Tutankhamun coffin",
-      "dest": "media/photos/tut-photo-coffin.webp",
-      "alt": "卡特在清理圖坦卡門的純金棺",
-      "width": 900
-    },
-    {
-      "assetId": "tut-cand-carter",
-      "article": "Howard Carter",
-      "match": "Tut|coffin|sarcoph|shrine|tomb",
-      "dest": "media/photos/tut-cand-carter.webp",
+      "assetId": "tut-cand-guard2",
+      "search": "Tutankhamun antechamber north wall sentinel statues 1922",
+      "dest": "media/photos/tut-cand-guard2.webp",
       "alt": "候選",
       "width": 900
     },
     {
-      "assetId": "tut-cand-kv62",
-      "article": "KV62",
-      "match": "ante|guard|burton|1922|1923|shrine|sarcoph",
-      "dest": "media/photos/tut-cand-kv62.webp",
+      "assetId": "tut-cand-entrance",
+      "search": "Tutankhamun tomb entrance excavation 1922",
+      "dest": "media/photos/tut-cand-entrance.webp",
       "alt": "候選",
       "width": 900
     }
