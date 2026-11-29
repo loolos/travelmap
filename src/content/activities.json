@@ -79,6 +79,23 @@
     ]
   },
   {
+    "id": "name-erase",
+    "placeId": "karnak",
+    "component": "EvidenceReveal",
+    "title": "誰改了名字？",
+    "label": "抹名偵探",
+    "icon": "🎮",
+    "question": "法老的名字為什麼被鑿掉、改刻？",
+    "durationMin": 3,
+    "sourceIds": [
+      "wiki-hatshepsut",
+      "wiki-akhenaten",
+      "wiki-restoration-stela",
+      "wiki-talatat"
+    ],
+    "photoIds": []
+  },
+  {
     "id": "cartouche",
     "placeId": "luxor",
     "component": "CartoucheMaker",
