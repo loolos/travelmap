@@ -2164,5 +2164,45 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khan_el-Khalili_souk,_Cairo_-_Egypt_1988_62.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "market-scarab-img",
+    "path": "media/market/scarab.webp",
+    "alt": "聖甲蟲石雕",
+    "credit": "Miguel Discart &amp; Kiri Karma (Photos Vrac)",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025-04-12_11-41-32_ILCE-7C_DSC17746_Kiri_DxO.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-perfume-img",
+    "path": "media/market/perfume.webp",
+    "alt": "精油店",
+    "credit": "Internet Archive Book Images",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breeder_and_sportsman_(1902)_(20409896075).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-bottle-img",
+    "path": "media/market/bottle.webp",
+    "alt": "玻璃香水瓶",
+    "credit": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Cairo,_Khan_al-Khalili_1999_04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-cartouche-img",
+    "path": "media/market/cartouche.webp",
+    "alt": "王名圈墜子",
+    "credit": "Vassil",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Victoria_and_Albert_Museum_Jewellery_11042019_Pendant_Harp_player_Enamelled_gold_with_rubies_and_pearls_2981.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
