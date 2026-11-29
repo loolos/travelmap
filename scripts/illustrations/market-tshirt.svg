@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+  <rect width="800" height="560" fill="#f4ebd9"/>
+  <path d="M290 70 L230 90 L120 160 L170 250 L235 215 L235 490 L565 490 L565 215 L630 250 L680 160 L570 90 L510 70 Q400 140 290 70 Z" fill="#fffaf0" stroke="#c9b991" stroke-width="4"/>
+  <path d="M290 70 Q400 140 510 70" fill="none" stroke="#c9b991" stroke-width="6"/>
+  <g transform="translate(400 300)">
+    <polygon points="-110,90 0,-80 110,90" fill="#e2b664" stroke="#b88b43" stroke-width="4"/>
+    <polygon points="0,-80 110,90 40,90" fill="#c99a48"/>
+    <circle cx="70" cy="-70" r="24" fill="#d65a31"/>
+    <text y="130" font-size="34" text-anchor="middle" fill="#244c79" font-family="sans-serif" font-weight="700">EGYPT</text>
+  </g>
+  <text x="400" y="540" font-size="22" text-anchor="middle" fill="#6e6656" font-family="sans-serif">示意圖</text>
+</svg>

@@ -58,6 +58,7 @@ export interface Good {
 export const goods: Good[] = [
   {
     id: 'papyrus',
+    assetId: 'market-papyrus-img',
     icon: '📜',
     name: '莎草紙畫',
     unit: '張',
@@ -84,6 +85,7 @@ export const goods: Good[] = [
   },
   {
     id: 'scarab',
+    assetId: 'market-scarab-img',
     icon: '🪲',
     name: '聖甲蟲石雕',
     unit: '個',
@@ -111,6 +113,7 @@ export const goods: Good[] = [
   },
   {
     id: 'scarf',
+    assetId: 'market-scarf-img',
     icon: '🧣',
     name: '棉質圍巾',
     unit: '條',
@@ -274,6 +277,7 @@ export const goods: Good[] = [
   },
   {
     id: 'cartouche',
+    assetId: 'market-cartouche-img',
     icon: '🔱',
     name: '銀王名圈墜子',
     unit: '個',
@@ -522,6 +526,7 @@ export const goods: Good[] = [
   },
   {
     id: 'tshirt',
+    assetId: 'market-tshirt-img',
     icon: '👕',
     name: '埃及棉 T 恤',
     unit: '件',

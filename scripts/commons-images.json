@@ -1484,20 +1484,6 @@
       "search": "Walters scarab Top"
     },
     {
-      "assetId": "market-inlay-box-img",
-      "search": "mother of pearl inlay Cairo",
-      "dest": "media/market/inlay-box.webp",
-      "alt": "珠母貝鑲嵌盒",
-      "width": 800
-    },
-    {
-      "assetId": "market-backgammon-img",
-      "search": "tawla",
-      "dest": "media/market/backgammon.webp",
-      "alt": "雙陸棋盤",
-      "width": 800
-    },
-    {
       "assetId": "market-statue-img",
       "search": "Nefertiti bust replica",
       "dest": "media/market/statue.webp",
@@ -1515,14 +1501,14 @@
       "assetId": "market-dates-img",
       "search": "Siwa dates",
       "dest": "media/market/dates.webp",
-      "alt": "椰棗",
+      "alt": "在錫瓦沙漠野餐，碗裡是椰棗",
       "width": 800
     },
     {
       "assetId": "market-slippers-img",
       "search": "balgha slippers",
       "dest": "media/market/slippers.webp",
-      "alt": "皮拖鞋",
+      "alt": "傳統尖頭皮拖鞋（balgha）",
       "width": 800
     }
   ]

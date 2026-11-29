@@ -82,7 +82,7 @@ function Haggle({
           <img src={src} alt={asset?.alt ?? good.name} style={{ display: 'block', width: '100%', maxHeight: 200, objectFit: 'cover', borderRadius: 12 }} />
           {asset?.credit && (
             <figcaption style={{ fontSize: 11, color: 'var(--muted)', marginTop: 2 }}>
-              📷 {asset.credit}（{asset.license}）
+              {asset.kind === 'illustration' ? '示意圖' : `📷 ${asset.credit}（${asset.license}）`}
             </figcaption>
           )}
         </figure>
