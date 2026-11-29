@@ -7,7 +7,7 @@ import styles from './Hotspot.module.css';
 import tiles from '../pages/CollectionPage.module.css';
 
 const GRADE = ['沒買成', '多付了', '還不錯', '高手！'];
-const photo = (g: Good) => (assetById.get(g.assetId) ? assetUrl(g.assetId) : undefined);
+const photo = (g: Good) => (g.assetId && assetById.get(g.assetId) ? assetUrl(g.assetId) : undefined);
 
 /** Khan el-Khalili haggling: pick something to buy, then pick what to say and see how it ends. */
 export function BargainLab({ activityId }: { activityId: string }) {
@@ -71,7 +71,7 @@ function Haggle({
   };
   const end = !n.choices?.length;
   const src = photo(good);
-  const asset = assetById.get(good.assetId);
+  const asset = good.assetId ? assetById.get(good.assetId) : undefined;
   return (
     <div className={lab.lab}>
       <p className={lab.question}>

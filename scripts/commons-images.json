@@ -1421,27 +1421,6 @@
       "width": 900
     },
     {
-      "assetId": "market-papyrus-img",
-      "search": "papyrus Khan el-Khalili",
-      "dest": "media/market/papyrus.webp",
-      "alt": "莎草紙畫",
-      "width": 800
-    },
-    {
-      "assetId": "market-scarab-img",
-      "search": "scarab souvenir",
-      "dest": "media/market/scarab.webp",
-      "alt": "聖甲蟲石雕",
-      "width": 800
-    },
-    {
-      "assetId": "market-scarf-img",
-      "search": "Khan el-Khalili textiles",
-      "dest": "media/market/scarf.webp",
-      "alt": "棉質圍巾",
-      "width": 800
-    },
-    {
       "assetId": "market-galabeya-img",
       "search": "galabiya",
       "dest": "media/market/galabeya.webp",
@@ -1456,13 +1435,6 @@
       "width": 800
     },
     {
-      "assetId": "market-perfume-img",
-      "search": "essential oil shop Egypt",
-      "dest": "media/market/perfume.webp",
-      "alt": "精油店",
-      "width": 800
-    },
-    {
       "assetId": "market-bottle-img",
       "dest": "media/market/bottle.webp",
       "alt": "玻璃香水瓶",
@@ -1474,13 +1446,6 @@
       "search": "alabaster vases Luxor",
       "dest": "media/market/alabaster.webp",
       "alt": "雪花石膏花瓶",
-      "width": 800
-    },
-    {
-      "assetId": "market-cartouche-img",
-      "search": "silver cartouche pendant",
-      "dest": "media/market/cartouche.webp",
-      "alt": "王名圈墜子",
       "width": 800
     },
     {

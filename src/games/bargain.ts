@@ -51,8 +51,8 @@ export interface Good {
   tip: string;
   /** True when the guides give no figure and the range is our own rough estimate. */
   estimate?: boolean;
-  /** Photo asset (Wikimedia Commons). */
-  assetId: string;
+  /** Photo asset (Wikimedia Commons), when a fitting free photo was found. */
+  assetId?: string;
 }
 
 export const goods: Good[] = [
@@ -81,7 +81,6 @@ export const goods: Good[] = [
       },
     ],
     tip: '真的莎草紙對光看得到交錯的纖維，揉一下不會碎。很便宜的常是香蕉葉做的。',
-    assetId: 'market-papyrus-img',
   },
   {
     id: 'scarab',
@@ -109,7 +108,6 @@ export const goods: Good[] = [
     ],
     tip: '小紀念品一次買幾個一起談最划算。石頭的拿在手上涼涼、比較重。',
     estimate: true,
-    assetId: 'market-scarab-img',
   },
   {
     id: 'scarf',
@@ -136,7 +134,6 @@ export const goods: Good[] = [
       },
     ],
     tip: '純棉摸起來不滑、不太會產生靜電。「埃及棉」很多其實是混紡，價格要跟著打折。',
-    assetId: 'market-scarf-img',
   },
   {
     id: 'galabeya',
@@ -217,7 +214,7 @@ export const goods: Good[] = [
       },
     ],
     tip: '比較兩三家再買。純精油抹開不會很快乾掉；香水店常會順便推銷玻璃瓶，要分開談。',
-    assetId: 'market-perfume-img',
+    assetId: 'market-bottle-img',
   },
   {
     id: 'bottle',
@@ -300,7 +297,6 @@ export const goods: Good[] = [
       },
     ],
     tip: '金銀飾是「重量 × 當天金屬價 + 工錢」，能談的只有工錢。要看銀的印記、要收據。',
-    assetId: 'market-cartouche-img',
   },
   {
     id: 'lantern',
