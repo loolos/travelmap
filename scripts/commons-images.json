@@ -1023,6 +1023,57 @@
       "alt": "哈特謝普蘇特神殿前，據說從蓬特帶回的乳香樹殘株",
       "width": 900,
       "match": "^File:(?!.*\\.svg).*(Punt|Hatshepsut|Deir)"
+    },
+    {
+      "assetId": "tut-photo-steps",
+      "search": "Tutankhamun tomb entrance 1922 Burton",
+      "dest": "media/photos/tut-photo-steps.webp",
+      "alt": "1922 年，圖坦卡門墓的入口石階",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-ante",
+      "search": "Tutankhamun antechamber Burton 1922",
+      "dest": "media/photos/tut-photo-ante.webp",
+      "alt": "1922 年拍下的前室：動物頭金床與箱子",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-guardians",
+      "search": "Tutankhamun guardian statues sealed doorway burial chamber",
+      "dest": "media/photos/tut-photo-guardians.webp",
+      "alt": "前室北牆：兩尊守門雕像與封住的牆",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-shrine",
+      "search": "Burton Tutankhamun shrine doors opened",
+      "dest": "media/photos/tut-photo-shrine.webp",
+      "alt": "打開的鍍金木龕",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-coffin",
+      "search": "Howard Carter examining Tutankhamun coffin",
+      "dest": "media/photos/tut-photo-coffin.webp",
+      "alt": "卡特在清理圖坦卡門的純金棺",
+      "width": 900
+    },
+    {
+      "assetId": "tut-cand-carter",
+      "article": "Howard Carter",
+      "match": "Tut|coffin|sarcoph|shrine|tomb",
+      "dest": "media/photos/tut-cand-carter.webp",
+      "alt": "候選",
+      "width": 900
+    },
+    {
+      "assetId": "tut-cand-kv62",
+      "article": "KV62",
+      "match": "ante|guard|burton|1922|1923|shrine|sarcoph",
+      "dest": "media/photos/tut-cand-kv62.webp",
+      "alt": "候選",
+      "width": 900
     }
   ]
 }
