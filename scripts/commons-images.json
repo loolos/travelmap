@@ -1463,144 +1463,46 @@
       "width": 800
     },
     {
-      "assetId": "cand-papyrus-0",
-      "search": "papyrus shop",
-      "dest": "media/cand/papyrus-0.webp",
-      "alt": "cand",
-      "width": 500
+      "assetId": "market-papyrus-img",
+      "file": "Woman_in_Egypt_that_the_papyrus_make_for_doing_in_a_shop.jpg",
+      "dest": "media/market/papyrus.webp",
+      "alt": "莎草紙畫店",
+      "width": 800
     },
     {
-      "assetId": "cand-papyrus-1",
-      "search": "papyrus paintings",
-      "dest": "media/cand/papyrus-1.webp",
-      "alt": "cand",
-      "width": 500
+      "assetId": "market-cartouche-img",
+      "file": "Aten_cartouche_for_jewelry_MET_1971.272.8.jpg",
+      "dest": "media/market/cartouche.webp",
+      "alt": "古埃及的王名圈飾品（紀念品墜子就是仿這種造型）",
+      "width": 800
     },
     {
-      "assetId": "cand-papyrus-2",
-      "search": "papyrus art Egypt",
-      "dest": "media/cand/papyrus-2.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-papyrus-3",
-      "search": "Papyrus souvenir",
-      "dest": "media/cand/papyrus-3.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-papyrus-4",
-      "search": "papyrus institute Cairo",
-      "dest": "media/cand/papyrus-4.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarab-0",
-      "search": "scarab beetle carving",
-      "dest": "media/cand/scarab-0.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarab-1",
-      "search": "scarabs for sale",
-      "dest": "media/cand/scarab-1.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarab-2",
-      "search": "souvenir scarabs Luxor",
-      "dest": "media/cand/scarab-2.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarab-3",
-      "search": "alabaster scarab",
-      "dest": "media/cand/scarab-3.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarab-4",
-      "search": "stone scarab souvenir",
-      "dest": "media/cand/scarab-4.webp",
-      "alt": "cand",
-      "width": 500
+      "assetId": "market-scarab-img",
+      "file": "Egyptian_-_Scarab_-_Walters_42364_-_Right.jpg",
+      "dest": "media/market/scarab.webp",
+      "alt": "石雕聖甲蟲（紀念品仿的就是這種造型）",
+      "width": 800
     },
     {
       "assetId": "cand-scarf-0",
-      "search": "scarves Cairo market",
+      "file": "Touristenbazar_in_Luxor_(1995,_880x625).jpg",
       "dest": "media/cand/scarf-0.webp",
       "alt": "cand",
-      "width": 500
+      "width": 1280
     },
     {
       "assetId": "cand-scarf-1",
-      "search": "scarf shop Egypt",
+      "file": "Market,_Shopping_street,_Aswan,_Egypt.jpg",
       "dest": "media/cand/scarf-1.webp",
       "alt": "cand",
-      "width": 500
+      "width": 1280
     },
     {
       "assetId": "cand-scarf-2",
-      "search": "Egyptian cotton scarves",
+      "file": "Shopping_in_the_spotlight_(Cairo).jpg",
       "dest": "media/cand/scarf-2.webp",
       "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarf-3",
-      "search": "textile shop Khan el-Khalili",
-      "dest": "media/cand/scarf-3.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-scarf-4",
-      "search": "Aswan market scarves",
-      "dest": "media/cand/scarf-4.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-cartouche-0",
-      "search": "cartouche jewelry",
-      "dest": "media/cand/cartouche-0.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-cartouche-1",
-      "search": "cartouche necklace silver",
-      "dest": "media/cand/cartouche-1.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-cartouche-2",
-      "search": "gold cartouche pendant",
-      "dest": "media/cand/cartouche-2.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-cartouche-3",
-      "search": "personalized cartouche",
-      "dest": "media/cand/cartouche-3.webp",
-      "alt": "cand",
-      "width": 500
-    },
-    {
-      "assetId": "cand-cartouche-4",
-      "search": "cartouche ring",
-      "dest": "media/cand/cartouche-4.webp",
-      "alt": "cand",
-      "width": 500
+      "width": 1280
     }
   ]
 }
