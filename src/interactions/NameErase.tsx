@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { assetById, assetUrl } from '../data/content';
 import { markActivityDone } from '../progress/store';
 import { CASES, isDone, isLast, light, next, pick, startUsurp, type Scene } from '../games/usurp';
 import lab from './Lab.module.css';
@@ -21,6 +22,34 @@ function withGlyphs(text: string): ReactNode[] {
     ) : (
       part
     ),
+  );
+}
+
+/** The real thing, shown once the case is answered. */
+function Photo({ id }: { id: string }) {
+  const a = assetById.get(id);
+  const src = assetUrl(id);
+  if (!a || !src) return null;
+  return (
+    <figure style={{ margin: '8px 0 0' }}>
+      <img
+        src={src}
+        alt={a.alt}
+        loading="lazy"
+        style={{ width: '100%', maxHeight: 260, objectFit: 'contain', background: 'var(--panel-2)', borderRadius: 12, display: 'block' }}
+      />
+      <figcaption style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
+        📷 {a.alt} · {a.credit} · {a.license}
+        {a.sourceUrl && (
+          <>
+            {' · '}
+            <a href={a.sourceUrl} target="_blank" rel="noreferrer">
+              出處
+            </a>
+          </>
+        )}
+      </figcaption>
+    </figure>
   );
 }
 
@@ -246,6 +275,7 @@ export function NameErase({ activityId }: { activityId: string }) {
           <p>
             <b>{s.picked === c.answer ? '答對了！' : `答案是「${c.options[c.answer]}」。`}</b> {c.explain}
           </p>
+          <Photo id={c.photoId} />
         </div>
       )}
       <div className={lab.actions}>
