@@ -16,6 +16,8 @@ export function GlyphsPage() {
     <div>
       <p className={styles.count}>
         點符號看意思。在牆上看到了就打勾：<strong>{seen}</strong> / {glyphs.length}
+        <br />
+        <Link to="/knowledge/writing">古埃及有幾種文字？→</Link>
       </p>
       <ul className={styles.grid}>
         {glyphs.map((g) => (

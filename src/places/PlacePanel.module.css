@@ -385,6 +385,10 @@
 .reads {
   margin-top: 12px;
 }
+.more {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
 .reads h2 {
   margin: 0 0 6px;
   font-size: 14px;

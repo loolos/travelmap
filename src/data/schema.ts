@@ -115,6 +115,7 @@ export const noteCollections = [
   { id: 'general', title: '全站共用', icon: '🧳', kind: 'tips' },
   { id: 'souvenirs', title: '紀念品圖鑑', icon: '🎁', kind: 'tips' },
   { id: 'history', title: '歷史小卡', icon: '📜', kind: 'knowledge' },
+  { id: 'writing', title: '古埃及文字', icon: '✍️', kind: 'knowledge' },
   { id: 'culture', title: '城市與文化', icon: '🏙️', kind: 'knowledge' },
   { id: 'country', title: '埃及現況', icon: '🇪🇬', kind: 'knowledge' },
   { id: 'nile', title: '尼羅河', icon: '🌊', kind: 'knowledge' },

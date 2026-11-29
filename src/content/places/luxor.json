@@ -173,6 +173,10 @@
         "icon": "⬇️",
         "text": "典型的墓是一條往山裡斜斜向下的長廊，經過幾道門和豎井，最後到墓室。牆上畫的是太陽夜裡穿越冥界的經文。"
       }
+    ],
+    "readIds": [
+      "wr-valley",
+      "wr-hieratic"
     ]
   },
   {
@@ -251,7 +255,10 @@
     "sourceIds": [
       "wiki-kv62"
     ],
-    "heroAssetId": "tut-hero"
+    "heroAssetId": "tut-hero",
+    "readIds": [
+      "wr-read"
+    ]
   },
   {
     "id": "colossi-of-memnon",
@@ -319,7 +326,10 @@
     "sourceIds": [
       "wiki-memnon"
     ],
-    "heroAssetId": "memnon-hero"
+    "heroAssetId": "memnon-hero",
+    "readIds": [
+      "wr-memnon"
+    ]
   },
   {
     "id": "luxor-temple",
@@ -455,6 +465,10 @@
         "icon": "👑",
         "text": "深處的聖船殿由亞歷山大大帝（約西元前 330 年）重建，浮雕把這位馬其頓國王刻成埃及法老，向阿蒙獻禮。"
       }
+    ],
+    "readIds": [
+      "wr-luxor",
+      "wr-temple"
     ]
   },
   {
@@ -599,6 +613,11 @@
         "text": "神殿西北角的區域（通常另外購票），重新組裝了中王國辛努塞爾特一世的「白色小禮拜堂」，以及哈特謝普蘇特用紅色石英岩蓋的「紅色小禮拜堂」。",
         "assetId": "hl-red-chapel"
       }
+    ],
+    "readIds": [
+      "wr-karnak",
+      "wr-temple",
+      "wr-read"
     ]
   }
 ]

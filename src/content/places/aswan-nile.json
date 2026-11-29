@@ -66,6 +66,7 @@
       "nubia-flood"
     ],
     "readIds": [
+      "wr-philae",
       "cu-nubian-house",
       "cu-nubian-language",
       "cu-nubian-home",
@@ -286,6 +287,10 @@
         "text": "奈菲爾塔利的神殿正面有六尊立像，四尊國王、兩尊王后，而且王后和國王一樣高，在古埃及很少見。",
         "assetId": "hl-as-nefertari"
       }
+    ],
+    "readIds": [
+      "wr-abu-simbel",
+      "wr-read"
     ]
   },
   {
@@ -362,6 +367,10 @@
     ],
     "activityIds": [
       "kom-ombo-plan"
+    ],
+    "readIds": [
+      "wr-kom-ombo",
+      "wr-temple"
     ]
   },
   {
@@ -537,6 +546,10 @@
         "icon": "👶",
         "text": "正門前的小神殿，慶祝荷魯斯之子誕生，柱頂刻著守護分娩的侏儒神貝斯。"
       }
+    ],
+    "readIds": [
+      "wr-edfu",
+      "wr-temple"
     ]
   },
   {
