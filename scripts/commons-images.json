@@ -1419,6 +1419,48 @@
       "dest": "media/photos/tut-photo-entrance.webp",
       "alt": "1922 年在墓口：卡納馮勳爵、女兒伊芙琳與卡特",
       "width": 900
+    },
+    {
+      "assetId": "market-galabeya-img",
+      "search": "galabiya",
+      "dest": "media/market/galabeya.webp",
+      "alt": "加拉比亞長袍",
+      "width": 800
+    },
+    {
+      "assetId": "market-spice-img",
+      "search": "spices Khan el-Khalili",
+      "dest": "media/market/spice.webp",
+      "alt": "香料攤",
+      "width": 800
+    },
+    {
+      "assetId": "market-bottle-img",
+      "dest": "media/market/bottle.webp",
+      "alt": "玻璃香水瓶",
+      "width": 800,
+      "file": "El_Cairo,_Khan_al-Khalili_1999_04.jpg"
+    },
+    {
+      "assetId": "market-alabaster-img",
+      "search": "alabaster vases Luxor",
+      "dest": "media/market/alabaster.webp",
+      "alt": "雪花石膏花瓶",
+      "width": 800
+    },
+    {
+      "assetId": "market-lantern-img",
+      "search": "lanterns Khan el-Khalili",
+      "dest": "media/market/lantern.webp",
+      "alt": "黃銅燈籠",
+      "width": 800
+    },
+    {
+      "assetId": "market-shisha-img",
+      "search": "hookah shop Cairo",
+      "dest": "media/market/shisha.webp",
+      "alt": "水煙壺",
+      "width": 800
     }
   ]
 }

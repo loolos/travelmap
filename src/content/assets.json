@@ -2114,5 +2114,65 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Howard_Carter,_Lord_Carnarvon_and_Lady_Evelyn_Herbert_at_Tutankhamen%27s_tomb_(cropped).jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "market-spice-img",
+    "path": "media/market/spice.webp",
+    "alt": "香料攤",
+    "credit": "Jon Gudorf Photography",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_-_Khan_al-Khalili_spice_market_1994.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-alabaster-img",
+    "path": "media/market/alabaster.webp",
+    "alt": "雪花石膏花瓶",
+    "credit": "David Dennis from Scotts Valley, CA, USA",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_DavidDennisPhotos.com_-_Alabaster_Salesman_in_Luxor.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-lantern-img",
+    "path": "media/market/lantern.webp",
+    "alt": "黃銅燈籠",
+    "credit": "Haddara",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khan_elkhaleely_haddara.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-galabeya-img",
+    "path": "media/market/galabeya.webp",
+    "alt": "加拉比亞長袍",
+    "credit": "Maureen Lunn",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jellabiya_Sudan2008.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-shisha-img",
+    "path": "media/market/shisha.webp",
+    "alt": "水煙壺",
+    "credit": "Nicola",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khan_el-Khalili_souk,_Cairo_-_Egypt_1988_62.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-bottle-img",
+    "path": "media/market/bottle.webp",
+    "alt": "玻璃香水瓶",
+    "credit": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Cairo,_Khan_al-Khalili_1999_04.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
