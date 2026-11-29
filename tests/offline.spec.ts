@@ -113,6 +113,13 @@ test('pyramid-build flagship replays the construction step by step', async ({ pa
   // 6. casing and capstone
   await page.getByRole('button', { name: /鋪上白色外層石/ }).click();
   await page.getByRole('button', { name: /放上頂石/ }).click();
+  await next.click();
+  // 7. weathering to today's look
+  const era = page.getByRole('slider', { name: '時間軸' });
+  await era.focus();
+  for (let i = 0; i < 4; i++) await era.press('ArrowRight');
+  await expect(page.getByText('露出一階階的石芯')).toBeVisible();
+  await expect(page.getByText('138.5 公尺', { exact: false })).toBeVisible();
   await page.getByRole('button', { name: '看完整解釋' }).click();
   await expect(page.getByText('證據等級')).toBeVisible();
 });
