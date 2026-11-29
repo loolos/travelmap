@@ -1504,5 +1504,55 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatshepsut-tree.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "usurp-hatshepsut",
+    "path": "media/photos/usurp-hatshepsut.webp",
+    "alt": "哈特謝普蘇特祭殿：荷魯斯與賽特為她祝福，她的身影卻被鑿掉",
+    "credit": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erased_relief_of_Seth_and_Horus_blessing_Hatshepsut_in_the_Anubis_Chapel_of_the_Mortuary_Temple_of_Hatshepsut.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "usurp-amun",
+    "path": "media/photos/usurp-amun.webp",
+    "alt": "阿蒙霍特普三世雕像背柱：「阿蒙」被鑿掉兩處，後來補刻在較低的平面上（大英博物館）",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hieroglyphs_on_the_backpillar_of_Amenhotep_III%27s_statue._There_are_2_places_where_Akhenaten%27s_agents_erased_the_name_Amun,_later_restored_on_a_deeper_surface._The_British_Museum,_London.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "usurp-restoration",
+    "path": "media/photos/usurp-restoration.webp",
+    "alt": "圖坦卡門的復興碑",
+    "credit": "Nate Loper",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Restoration_Stela_Weathered_Round-Topped_Stone_Monument_at_the_Grand_Egyptian_Museum_(55579191527).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "usurp-ramesses",
+    "path": "media/photos/usurp-ramesses.webp",
+    "alt": "路克索神殿裡的拉美西斯二世像",
+    "credit": "Ad Meskens",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramses_Ii_at_Luxor_temple.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "usurp-talatat",
+    "path": "media/photos/usurp-talatat.webp",
+    "alt": "卡納克阿頓神殿的塔拉塔特小石塊，上面是王后娜芙蒂蒂",
+    "credit": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talatat_block_with_relief_showing_Nefertiti_from_the_temple_of_Aton_at_Karnak.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]

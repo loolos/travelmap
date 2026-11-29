@@ -2,8 +2,10 @@
  * Downloads the lead image of each listed Wikipedia article from Wikimedia Commons,
  * converts it to WebP (≤1280px, ~200 KB) and records author/licence in src/content/assets.json.
  * Needs internet access to *.wikipedia.org / *.wikimedia.org (runs in GitHub Actions).
+ * Only images not downloaded yet are fetched (re-fetching all of them trips the API rate limit
+ * and can swap reviewed picks); set FETCH_ALL=1 to refresh everything.
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 
@@ -23,8 +25,12 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const strip = (html = '') => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution)/i;
 
+const fetchAll = process.env.FETCH_ALL === '1';
+const have = (e: Entry) => assets.some((a) => a.id === e.assetId && a.path === e.dest && a.kind === 'photo') && existsSync(join('public', e.dest));
+
 let failures = 0;
 for (const e of cfg.images) {
+  if (!fetchAll && have(e)) continue;
   try {
     await sleep(250); // stay under the Wikimedia API rate limit
     let file: string | undefined = e.file?.replace(/^File:/, '');
