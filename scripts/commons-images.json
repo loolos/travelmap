@@ -1088,23 +1088,23 @@
       "width": 900
     },
     {
-      "assetId": "tut-photo-guardians",
-      "search": "Harry Burton guardian statues Tutankhamun",
-      "dest": "media/photos/tut-photo-guardians.webp",
-      "alt": "前室北牆：兩尊守門雕像與封住的牆",
-      "width": 900
-    },
-    {
-      "assetId": "tut-cand-guard2",
-      "search": "Tutankhamun antechamber north wall sentinel statues 1922",
-      "dest": "media/photos/tut-cand-guard2.webp",
+      "assetId": "tut-cand-g1",
+      "search": "Tutankhamun tomb photographs statue sealed doorway",
+      "dest": "media/photos/tut-cand-g1.webp",
       "alt": "候選",
       "width": 900
     },
     {
-      "assetId": "tut-cand-entrance",
-      "search": "Tutankhamun tomb entrance excavation 1922",
-      "dest": "media/photos/tut-cand-entrance.webp",
+      "assetId": "tut-cand-g2",
+      "search": "Tutankhamun ka statue guardian antechamber 1922",
+      "dest": "media/photos/tut-cand-g2.webp",
+      "alt": "候選",
+      "width": 900
+    },
+    {
+      "assetId": "tut-cand-e1",
+      "search": "Carter Carnarvon tomb Tutankhamun steps 1922",
+      "dest": "media/photos/tut-cand-e1.webp",
       "alt": "候選",
       "width": 900
     }

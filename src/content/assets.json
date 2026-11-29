@@ -1594,15 +1594,5 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuts_Tomb_Opened.JPG",
     "kind": "photo",
     "essential": true
-  },
-  {
-    "id": "tut-cand-entrance",
-    "path": "media/photos/tut-cand-entrance.webp",
-    "alt": "候選",
-    "credit": "Harry Burton (1879-1940)",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
-    "kind": "photo",
-    "essential": true
   }
 ]
