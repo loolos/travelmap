@@ -2174,5 +2174,65 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Cairo,_Khan_al-Khalili_1999_04.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "market-papyrus-img",
+    "path": "media/market/papyrus.webp",
+    "alt": "莎草紙畫店",
+    "credit": "Peter van der Sluijs",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Woman_in_Egypt_that_the_papyrus_make_for_doing_in_a_shop.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-cartouche-img",
+    "path": "media/market/cartouche.webp",
+    "alt": "古埃及的王名圈飾品（紀念品墜子就是仿這種造型）",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aten_cartouche_for_jewelry_MET_1971.272.8.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-scarab-img",
+    "path": "media/market/scarab.webp",
+    "alt": "石雕聖甲蟲（紀念品仿的就是這種造型）",
+    "credit": "Anonymous (Egypt)Unknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Scarab_-_Walters_42364_-_Right.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cand-scarf-0",
+    "path": "media/cand/scarf-0.webp",
+    "alt": "cand",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Touristenbazar_in_Luxor_(1995,_880x625).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cand-scarf-1",
+    "path": "media/cand/scarf-1.webp",
+    "alt": "cand",
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market,_Shopping_street,_Aswan,_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cand-scarf-2",
+    "path": "media/cand/scarf-2.webp",
+    "alt": "cand",
+    "credit": "Frank Schulenburg",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shopping_in_the_spotlight_(Cairo).jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
