@@ -2204,5 +2204,75 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market,_Shopping_street,_Aswan,_Egypt.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "market-scarab-img",
+    "path": "media/market/scarab.webp",
+    "alt": "石雕聖甲蟲（紀念品仿的就是這種造型）",
+    "credit": "Canaanite (?) Egyptian (?)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canaanite_-_Scarab_with_Cartouche_of_King_Sheshi_-_Walters_4217_-_Bottom_(2).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-inlay-box-img",
+    "path": "media/market/inlay-box.webp",
+    "alt": "珠母貝鑲嵌盒",
+    "credit": "Imperial Japanese Commission to the Panama-Pacific International Exposition",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tsurugaoka_Hachimangu_Lacquer_Ink_Box_(474).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-backgammon-img",
+    "path": "media/market/backgammon.webp",
+    "alt": "雙陸棋盤",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Backgammon_board_in_Moravian_Gallery.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-statue-img",
+    "path": "media/market/statue.webp",
+    "alt": "法老雕像複製品",
+    "credit": "Pinakpani",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nefertiti_Bust_in_the_sea_Cruise_ships_Nefertitti_01.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-magnet-img",
+    "path": "media/market/magnet.webp",
+    "alt": "冰箱磁鐵",
+    "credit": "Mervat Salman",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fridge_magnets_board.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-dates-img",
+    "path": "media/market/dates.webp",
+    "alt": "椰棗",
+    "credit": "Mason, Silas C. (Silas Cheever), b. 1857",
+    "license": "No restrictions",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dates_of_Egypt_and_the_Sudan_(1915)_(14763504361).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "market-slippers-img",
+    "path": "media/market/slippers.webp",
+    "alt": "皮拖鞋",
+    "credit": "TanvirSdq",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Footwear_shop_counter_stacked_with_leather_sandals_and_slippers_Khulna.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
