@@ -68,6 +68,7 @@
     ],
     "heroAssetId": "luxor-hero",
     "readIds": [
+      "wr-hatshepsut",
       "cu-saidi",
       "cu-tahtib",
       "cu-sugarcane",
@@ -257,7 +258,8 @@
     ],
     "heroAssetId": "tut-hero",
     "readIds": [
-      "wr-read"
+      "wr-read",
+      "wr-forgotten"
     ]
   },
   {
@@ -424,7 +426,7 @@
         "id": "lt-colossi",
         "name": "拉美西斯巨像",
         "icon": "🗿",
-        "text": "塔門前原本有六尊拉美西斯二世像（兩坐四立），入口兩側的坐像約 15 公尺高。走進拉美西斯庭院，柱子之間還站著他的立像，腳邊是王后奈菲爾塔利。",
+        "text": "塔門前原本有六尊拉美西斯二世像（兩坐四立），入口兩側的坐像約 15 公尺高。拉美西斯庭院柱間的立像，有些原屬阿蒙霍特普三世，被他改刻上自己的名字。",
         "assetId": "hl-lt-colossus"
       },
       {
@@ -468,6 +470,7 @@
     ],
     "readIds": [
       "wr-luxor",
+      "wr-usurp",
       "wr-temple"
     ]
   },
@@ -541,11 +544,13 @@
     ],
     "sourceIds": [
       "wiki-karnak",
-      "unesco-thebes"
+      "unesco-thebes",
+      "wiki-hatshepsut"
     ],
     "heroAssetId": "karnak-hero",
     "activityIds": [
-      "karnak-timeline"
+      "karnak-timeline",
+      "name-erase"
     ],
     "highlights": [
       {
@@ -616,6 +621,9 @@
     ],
     "readIds": [
       "wr-karnak",
+      "wr-hatshepsut",
+      "wr-amun-erased",
+      "wr-ren",
       "wr-temple",
       "wr-read"
     ]

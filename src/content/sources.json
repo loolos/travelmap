@@ -638,5 +638,30 @@
     "id": "wiki-myos-hormos",
     "title": "Wikipedia: Myos Hormos",
     "url": "https://en.wikipedia.org/wiki/Myos_Hormos"
+  },
+  {
+    "id": "wiki-hatshepsut",
+    "title": "Wikipedia：Hatshepsut",
+    "url": "https://en.wikipedia.org/wiki/Hatshepsut"
+  },
+  {
+    "id": "wiki-akhenaten",
+    "title": "Wikipedia：Akhenaten",
+    "url": "https://en.wikipedia.org/wiki/Akhenaten"
+  },
+  {
+    "id": "wiki-restoration-stela",
+    "title": "Wikipedia：Restoration Stela",
+    "url": "https://en.wikipedia.org/wiki/Restoration_Stela"
+  },
+  {
+    "id": "wiki-talatat",
+    "title": "Wikipedia：Talatat",
+    "url": "https://en.wikipedia.org/wiki/Talatat"
+  },
+  {
+    "id": "wiki-abydos-king-list",
+    "title": "Wikipedia：Abydos King List",
+    "url": "https://en.wikipedia.org/wiki/Abydos_King_List"
   }
 ]

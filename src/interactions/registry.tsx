@@ -21,6 +21,7 @@ import { MummyOrder } from './MummyOrder';
 import { HorusSetComic } from './HorusSetComic';
 import { GizaScale } from './GizaScale';
 import { MemnonLab } from './MemnonLab';
+import { NameErase } from './NameErase';
 
 /** Activity id -> component. Content JSON only names the id; behaviour lives in code. */
 export const activityComponents: Record<string, ComponentType<{ activityId: string }>> = {
@@ -56,4 +57,5 @@ export const activityComponents: Record<string, ComponentType<{ activityId: stri
   'opet-festival': HotspotDiagram,
   'giza-scale': GizaScale,
   'memnon-song': MemnonLab,
+  'name-erase': NameErase,
 };
