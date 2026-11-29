@@ -438,7 +438,7 @@
     "title": "市集議價",
     "label": "議價",
     "icon": "🛍️",
-    "question": "在市集看中一張莎草紙畫，要怎麼談價？",
+    "question": "在市集看中喜歡的東西，要怎麼談價？",
     "durationMin": 2,
     "sourceIds": [
       "wikivoyage-egypt"
