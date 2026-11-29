@@ -1584,5 +1584,25 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Moment_Carter_Opens_the_Shrine.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "tut-photo-coffin",
+    "path": "media/photos/tut-photo-coffin.webp",
+    "alt": "卡特清理最內層的純金棺",
+    "credit": "Exclusive to The Times",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuts_Tomb_Opened.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-cand-entrance",
+    "path": "media/photos/tut-cand-entrance.webp",
+    "alt": "候選",
+    "credit": "Harry Burton (1879-1940)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
