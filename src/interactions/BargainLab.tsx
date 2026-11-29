@@ -1,32 +1,66 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { markActivityDone } from '../progress/store';
+import { assetById, assetUrl } from '../data/content';
 import { goods, scene, START, type Good } from '../games/bargain';
 import lab from './Lab.module.css';
 import styles from './Hotspot.module.css';
+import tiles from '../pages/CollectionPage.module.css';
 
 const GRADE = ['沒買成', '多付了', '還不錯', '高手！'];
+const photo = (g: Good) => (assetById.get(g.assetId) ? assetUrl(g.assetId) : undefined);
 
 /** Khan el-Khalili haggling: pick something to buy, then pick what to say and see how it ends. */
 export function BargainLab({ activityId }: { activityId: string }) {
   const [good, setGood] = useState<Good | null>(null);
+  const [round, setRound] = useState(0);
   return good ? (
-    <Haggle key={good.id} good={good} activityId={activityId} onPick={() => setGood(null)} />
+    <Haggle
+      key={`${good.id}:${round}`}
+      good={good}
+      activityId={activityId}
+      onAgain={() => setRound((r) => r + 1)}
+      onPick={() => setGood(null)}
+    />
   ) : (
     <div className={lab.lab}>
       <p className={lab.question}>在市集想買什麼？</p>
-      <div className={styles.cards}>
-        {goods.map((g) => (
-          <button key={g.id} type="button" className={styles.evidence} onClick={() => setGood(g)}>
-            {g.icon} {g.name}
-          </button>
-        ))}
-      </div>
+      <ul className={tiles.grid}>
+        {goods.map((g) => {
+          const src = photo(g);
+          return (
+            <li key={g.id}>
+              <button type="button" className={tiles.tile} onClick={() => setGood(g)}>
+                {src ? (
+                  <img className={tiles.thumb} src={src} alt="" loading="lazy" />
+                ) : (
+                  <span className={tiles.icon} aria-hidden="true">
+                    {g.icon}
+                  </span>
+                )}
+                <span className={tiles.name}>{g.name}</span>
+              </button>
+            </li>
+          );
+        })}
+      </ul>
     </div>
   );
 }
 
-function Haggle({ good, activityId, onPick }: { good: Good; activityId: string; onPick: () => void }) {
-  const nodes = useMemo(() => scene(good), [good]);
+function Haggle({
+  good,
+  activityId,
+  onAgain,
+  onPick,
+}: {
+  good: Good;
+  activityId: string;
+  onAgain: () => void;
+  onPick: () => void;
+}) {
+  // A new random game (price, seller, question, wording) each time this mounts.
+  const [game] = useState(() => scene(good));
+  const { nodes, prices: p, persona } = game;
   const [id, setId] = useState(START);
   const [log, setLog] = useState<string[]>([]);
   const n = nodes[id];
@@ -36,14 +70,27 @@ function Haggle({ good, activityId, onPick }: { good: Good; activityId: string; 
     if (!nodes[next].choices?.length) markActivityDone(activityId);
   };
   const end = !n.choices?.length;
+  const src = photo(good);
+  const asset = assetById.get(good.assetId);
   return (
     <div className={lab.lab}>
       <p className={lab.question}>
-        {good.icon} {good.name}，要怎麼談價？
+        {good.icon} {good.name}
       </p>
+      {src && (
+        <figure style={{ margin: '0 0 8px' }}>
+          <img src={src} alt={asset?.alt ?? good.name} style={{ display: 'block', width: '100%', maxHeight: 200, objectFit: 'cover', borderRadius: 12 }} />
+          {asset?.credit && (
+            <figcaption style={{ fontSize: 11, color: 'var(--muted)', marginTop: 2 }}>
+              📷 {asset.credit}（{asset.license}）
+            </figcaption>
+          )}
+        </figure>
+      )}
       <div className={styles.card} aria-live="polite">
         {log.length > 0 && <p style={{ color: 'var(--muted)', fontSize: 13, marginBottom: 6 }}>你：{log[log.length - 1]}</p>}
         <p>🧔 {n.say}</p>
+        {n.info && <p style={{ marginTop: 6, fontSize: 14, color: 'var(--muted)' }}>ℹ️ {n.info}</p>}
         {n.ask && !end && (
           <p style={{ marginTop: 6 }}>
             目前開價：<b>${n.ask}</b>
@@ -67,14 +114,17 @@ function Haggle({ good, activityId, onPick }: { good: Good; activityId: string; 
               <span>結果</span>
             </div>
             <div>
-              <strong>
-                ${good.fair[0]}–{good.fair[1]}
-              </strong>
-              <span>大約行情{good.estimate ? '（粗估）' : ''}</span>
+              <strong>${p.value}</strong>
+              <span>真實價值（開價 ${p.open}）</span>
             </div>
           </div>
           <div className={lab.explain}>
             <p>{n.lesson}</p>
+            <p>
+              這次遇到<strong>{persona.label}</strong>，開價是真實價值的 {Math.round(p.open / p.value)} 倍左右。
+              {good.name}大約行情 ${good.fair[0]}–{good.fair[1]}
+              {good.estimate ? '（粗估）' : ''}。
+            </p>
             <p>💡 {good.tip}</p>
             <p>議價小抄：先逛再買、準備小鈔、微笑說「La, shukran（不用，謝謝）」。談好價錢就要買，反悔很失禮。</p>
             <p style={{ fontSize: 13, color: 'var(--muted)' }}>
@@ -82,14 +132,8 @@ function Haggle({ good, activityId, onPick }: { good: Good; activityId: string; 
             </p>
           </div>
           <div className={lab.actions}>
-            <button
-              type="button"
-              onClick={() => {
-                setId(START);
-                setLog([]);
-              }}
-            >
-              再試一次
+            <button type="button" onClick={onAgain}>
+              再談一次
             </button>
             <button type="button" className={lab.primary} onClick={onPick}>
               換一樣
