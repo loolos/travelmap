@@ -150,11 +150,10 @@
   {
     "id": "crocodile-hero",
     "path": "media/aswan-nile/crocodile.webp",
-    "alt": "鱷魚木乃伊",
-    "credit": "Ijanderson977",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mummified_Croodile_977.PNG",
-    "kind": "photo",
+    "alt": "鱷魚木乃伊（示意）",
+    "credit": "Egypt Explorer 示意圖",
+    "license": "CC0",
+    "kind": "illustration",
     "essential": true
   },
   {
@@ -1507,16 +1506,6 @@
     "essential": true
   },
   {
-    "id": "hl-as-family",
-    "path": "media/highlights/as-family.webp",
-    "alt": "巨像腳邊的王后與王子雕像",
-    "credit": "Aidan McRae Thomson",
-    "license": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asiatic_Prisoners,_Abu_Simbel.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "hl-as-kadesh",
     "path": "media/highlights/as-kadesh.webp",
     "alt": "阿布辛貝的卡迭石戰役浮雕",
@@ -1577,16 +1566,6 @@
     "essential": true
   },
   {
-    "id": "hl-karnak-rams",
-    "path": "media/highlights/karnak-rams.webp",
-    "alt": "卡納克的公羊頭人面獅身像",
-    "credit": "Félix Teynard",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Teynard_-_Sphinxes_with_a_Human_Head_and_with_a_Ram_Head_at_Point_Y._Karnak_(Thebes)_-_1992.331_-_Cleveland_Museum_of_Art.tif",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "citadel-nasir-photo",
     "path": "media/photos/nasir-mosque.webp",
     "alt": "城堡裡的納西爾清真寺",
@@ -1613,26 +1592,6 @@
     "credit": "Marie Thérèse Hébert &amp; Jean Robert Thibault from Québec, Canada",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Vall%C3%A9e_des_Rois,_N%C3%A9cropole_th%C3%A9baine,_El-Qurn_(la_Corne)_montagne_pyramidale_dominant_la_vall%C3%A9e_(49834286528).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "food-bessara-img",
-    "path": "media/food/bessara.webp",
-    "alt": "蠶豆綠泥",
-    "credit": "Ruby Josephine Smith",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bissara_Moroccan_split_pea_and_fava_bean_soup.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "food-fatta-img",
-    "path": "media/food/fatta.webp",
-    "alt": "法塔",
-    "credit": "Eaeeae",
-    "license": "CC BY 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D9%81%D8%AA%D9%91%D8%A9_%D8%A8%D8%A7%D9%84%D9%84%D9%88%D8%B2_%D9%88_%D8%A7%D9%84%D8%B3%D9%91%D9%85%D9%86.jpg",
     "kind": "photo",
     "essential": true
   },
@@ -1747,16 +1706,6 @@
     "essential": true
   },
   {
-    "id": "wr-edfu-img",
-    "path": "media/writing/edfu-wall.webp",
-    "alt": "艾德夫神殿牆上密密麻麻的文字",
-    "credit": "Scan by NYPL",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ptolemaeer._Ptol._XI._Alexander_I._Edfu_(Idf%C3%BB)._Aeussere_Ostseite_der_Ringmauer_(NYPL_b14291191-44063).tiff",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "wr-kom-ombo-img",
     "path": "media/writing/kom-ombo-calendar.webp",
     "alt": "孔翁波神殿牆上的祭典曆",
@@ -1797,16 +1746,6 @@
     "essential": true
   },
   {
-    "id": "giza-today-img",
-    "path": "media/egypt/giza-city.webp",
-    "alt": "城市邊上的吉薩金字塔",
-    "credit": "Arian Zwegers from Brussels, Belgium",
-    "license": "CC BY 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cholula,_Great_Pyramid,_Building_5_(20498609518).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "redsea-bloom-img",
     "path": "media/photos/trichodesmium.webp",
     "alt": "會讓海面變紅的藍綠藻 Trichodesmium",
@@ -1823,7 +1762,7 @@
     "credit": "Razashah1",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATJ_map_(color).jpg",
-    "kind": "photo",
+    "kind": "illustration",
     "essential": true
   },
   {
@@ -1833,7 +1772,7 @@
     "credit": "annie brocolie (original)",
     "license": "CC BY-SA 2.5",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_of_the_Pharaohs_Map-en.svg",
-    "kind": "photo",
+    "kind": "illustration",
     "essential": true
   },
   {
@@ -1853,16 +1792,6 @@
     "credit": "Dennis G. Jarvis",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-13A-061.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "cu-umm-kulthum-img",
-    "path": "media/customs/umm-kulthum.webp",
-    "alt": "烏姆·庫勒蘇姆",
-    "credit": "Production company",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Umm_Kulthum_as_Fatimah.jpg",
     "kind": "photo",
     "essential": true
   },
@@ -1957,26 +1886,6 @@
     "essential": true
   },
   {
-    "id": "esna-lock-photo",
-    "path": "media/photos/esna-lock.webp",
-    "alt": "伊斯納船閘裡的遊輪",
-    "credit": "Dennis G. Jarvis",
-    "license": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-4C-043.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "edfu-myth-photo",
-    "path": "media/photos/edfu-myth.webp",
-    "alt": "艾德夫神殿：荷魯斯用魚叉刺河馬（賽特）",
-    "credit": "Rémih",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edfu35.JPG",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "khan-photo",
     "path": "media/photos/khan-el-khalili.webp",
     "alt": "開羅的哈利利市集",
@@ -2017,16 +1926,6 @@
     "essential": true
   },
   {
-    "id": "hl-karnak-akhmenu",
-    "path": "media/highlights/karnak-akhmenu.webp",
-    "alt": "圖特摩斯三世的節慶殿",
-    "credit": "Antonio Beato",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Theban_region,_Temple_Complex_of_Amon_in_Karnak,_19th_century_pictures,_photo_72_of_91_-_Archivio_fotografico_Museo_Egizio,_Turin_Album2_067.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "hl-karnak-scarab",
     "path": "media/highlights/karnak-scarab.webp",
     "alt": "卡納克聖湖邊的聖甲蟲像",
@@ -2043,16 +1942,6 @@
     "credit": "Jorge Láscar from Melbourne, Australia",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_monument_of_Arab-Soviet_Friendship_(Lotus_Flower)_and_Aswan_High_Dam_(14284214847).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "aswan-granite-photo",
-    "path": "media/photos/aswan-granite.webp",
-    "alt": "尼羅河裡又黑又圓的花崗岩",
-    "credit": "Internet Archive Book Images",
-    "license": "No restrictions",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Up_the_Nile,_and_home_again._A_handbook_for_travellers_and_a_travel-book_for_the_library._(1862)_(14577376990).jpg",
     "kind": "photo",
     "essential": true
   },
@@ -2083,16 +1972,6 @@
     "credit": "Shivangisj",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "food-tamr-hindi-img",
-    "path": "media/food/tamr-hindi.webp",
-    "alt": "羅望子汁",
-    "credit": "Gunawan Kartapranata",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Es_Asem_Jawa_(Javanese_Tamarind_Juice).jpg",
     "kind": "photo",
     "essential": true
   }

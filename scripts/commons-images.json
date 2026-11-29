@@ -80,12 +80,6 @@
       "alt": "孔翁波神殿"
     },
     {
-      "assetId": "crocodile-hero",
-      "dest": "media/aswan-nile/crocodile.webp",
-      "alt": "鱷魚木乃伊",
-      "search": "crocodile mummy Kom Ombo museum"
-    },
-    {
       "assetId": "edfu-hero",
       "article": "Temple of Edfu",
       "dest": "media/aswan-nile/edfu.webp",
@@ -1036,10 +1030,10 @@
     },
     {
       "assetId": "wr-demotic-img",
-      "article": "Demotic (Egyptian)",
       "dest": "media/writing/demotic.webp",
       "alt": "世俗體文字",
-      "width": 900
+      "width": 900,
+      "search": "Demotic papyrus"
     },
     {
       "assetId": "wr-coptic-img",
@@ -1063,13 +1057,6 @@
       "width": 900
     },
     {
-      "assetId": "wr-edfu-img",
-      "search": "Edfu temple hieroglyphs wall inscriptions",
-      "dest": "media/writing/edfu-wall.webp",
-      "alt": "艾德夫神殿牆上密密麻麻的文字",
-      "width": 900
-    },
-    {
       "assetId": "wr-kom-ombo-img",
       "search": "Kom Ombo temple calendar",
       "dest": "media/writing/kom-ombo-calendar.webp",
@@ -1077,31 +1064,17 @@
       "width": 900
     },
     {
-      "assetId": "wr-abu-simbel-img",
-      "search": "Abu Simbel Greek graffiti Psammetichus",
-      "dest": "media/writing/abu-simbel-graffiti.webp",
-      "alt": "阿布辛貝巨像腿上的希臘文塗鴉",
-      "width": 900
-    },
-    {
       "assetId": "wr-memnon-img",
-      "search": "Colossi of Memnon inscriptions Greek leg",
       "dest": "media/writing/memnon-graffiti.webp",
       "alt": "曼儂巨像腿上的古希臘、羅馬留言",
-      "width": 900
+      "width": 900,
+      "search": "Colossi of Memnon graffiti"
     },
     {
       "assetId": "wr-philae-img",
       "article": "Graffito of Esmet-Akhom",
       "dest": "media/writing/esmet-akhom.webp",
       "alt": "菲萊神廟裡最後的象形文字",
-      "width": 900
-    },
-    {
-      "assetId": "wr-khufu-img",
-      "search": "Khufu cartouche relieving chamber",
-      "dest": "media/writing/khufu-gang.webp",
-      "alt": "胡夫金字塔減壓室裡的工人紅字",
       "width": 900
     },
     {
@@ -1116,13 +1089,6 @@
       "article": "New Administrative Capital",
       "dest": "media/egypt/new-capital.webp",
       "alt": "新行政首都",
-      "width": 900
-    },
-    {
-      "assetId": "giza-today-img",
-      "search": "Giza pyramids view from city buildings",
-      "dest": "media/egypt/giza-city.webp",
-      "alt": "城市邊上的吉薩金字塔",
       "width": 900
     },
     {
@@ -1141,10 +1107,10 @@
     },
     {
       "assetId": "redsea-merer-img",
-      "article": "Diary of Merer",
       "dest": "media/photos/merer.webp",
       "alt": "瓦迪賈爾夫出土的梅雷爾日記莎草紙",
-      "width": 900
+      "width": 900,
+      "search": "Wadi al-Jarf papyrus"
     },
     {
       "assetId": "redsea-canal-img",
@@ -1168,27 +1134,6 @@
       "width": 900
     },
     {
-      "assetId": "cu-tea-img",
-      "search": "Egyptian tea glass shai",
-      "dest": "media/customs/tea.webp",
-      "alt": "玻璃杯裝的埃及紅茶",
-      "width": 900
-    },
-    {
-      "assetId": "cu-zaffa-img",
-      "article": "Zaffa",
-      "dest": "media/customs/zaffa.webp",
-      "alt": "婚禮遊行 Zaffa",
-      "width": 900
-    },
-    {
-      "assetId": "cu-umm-kulthum-img",
-      "article": "Umm Kulthum",
-      "dest": "media/customs/umm-kulthum.webp",
-      "alt": "烏姆·庫勒蘇姆",
-      "width": 900
-    },
-    {
       "assetId": "cu-football-img",
       "article": "Cairo International Stadium",
       "dest": "media/customs/cairo-stadium.webp",
@@ -1197,10 +1142,10 @@
     },
     {
       "assetId": "cu-galabeya-img",
-      "search": "galabeya Egypt men",
       "dest": "media/customs/galabeya.webp",
       "alt": "穿長袍的埃及男人",
-      "width": 900
+      "width": 900,
+      "search": "galabiya"
     },
     {
       "assetId": "cu-cat-img",
@@ -1218,10 +1163,10 @@
     },
     {
       "assetId": "cu-sugarcane-img",
-      "search": "sugarcane field Luxor",
       "dest": "media/customs/sugarcane.webp",
       "alt": "路克索的甘蔗田",
-      "width": 900
+      "width": 900,
+      "search": "sugar cane field Egypt"
     },
     {
       "assetId": "cu-lake-nasser-img",
@@ -1253,10 +1198,10 @@
     },
     {
       "assetId": "cu-shali-img",
-      "article": "Shali (Siwa)",
       "dest": "media/customs/shali.webp",
       "alt": "錫瓦的泥磚古城沙利",
-      "width": 900
+      "width": 900,
+      "search": "Shali fortress Siwa"
     },
     {
       "assetId": "cu-gouna-img",
@@ -1273,25 +1218,18 @@
       "width": 900
     },
     {
-      "assetId": "cu-saidi-img",
-      "search": "Upper Egypt village men galabeya",
-      "dest": "media/customs/saidi.webp",
-      "alt": "上埃及村莊",
-      "width": 900
-    },
-    {
       "assetId": "esna-lock-photo",
-      "search": "Esna lock Nile cruise",
       "dest": "media/photos/esna-lock.webp",
       "alt": "伊斯納船閘裡的遊輪",
-      "width": 900
+      "width": 900,
+      "search": "Esna lock"
     },
     {
       "assetId": "edfu-myth-photo",
-      "search": "Edfu Horus harpoon Seth hippopotamus relief",
       "dest": "media/photos/edfu-myth.webp",
       "alt": "艾德夫神殿：荷魯斯用魚叉刺河馬（賽特）",
-      "width": 900
+      "width": 900,
+      "search": "Edfu temple Horus harpoon"
     },
     {
       "assetId": "khan-photo",
@@ -1302,17 +1240,10 @@
     },
     {
       "assetId": "hl-as-head",
-      "search": "Abu Simbel fallen head colossus",
       "dest": "media/highlights/as-head.webp",
       "alt": "阿布辛貝掉在地上的巨像頭部",
-      "width": 720
-    },
-    {
-      "assetId": "hl-as-family",
-      "search": "Abu Simbel Nefertari statue legs Ramesses",
-      "dest": "media/highlights/as-family.webp",
-      "alt": "巨像腳邊的王后與王子雕像",
-      "width": 720
+      "width": 720,
+      "search": "Abu Simbel broken colossus head"
     },
     {
       "assetId": "hl-as-kadesh",
@@ -1365,10 +1296,10 @@
     },
     {
       "assetId": "hl-karnak-rams",
-      "search": "Karnak ram-headed sphinxes",
       "dest": "media/highlights/karnak-rams.webp",
       "alt": "卡納克的公羊頭人面獅身像",
-      "width": 720
+      "width": 720,
+      "search": "Karnak rams avenue"
     },
     {
       "assetId": "hl-karnak-colossus",
@@ -1389,7 +1320,7 @@
       "dest": "media/highlights/karnak-akhmenu.webp",
       "alt": "圖特摩斯三世的節慶殿",
       "width": 720,
-      "search": "Akhmenu Karnak"
+      "search": "Festival Hall Thutmose III Karnak"
     },
     {
       "assetId": "hl-karnak-scarab",
@@ -1427,13 +1358,6 @@
       "width": 900
     },
     {
-      "assetId": "aswan-granite-photo",
-      "search": "Aswan granite boulders Nile Elephantine",
-      "dest": "media/photos/aswan-granite.webp",
-      "alt": "尼羅河裡又黑又圓的花崗岩",
-      "width": 900
-    },
-    {
       "assetId": "khufu-casing-photo",
       "search": "Great Pyramid casing stones base",
       "dest": "media/photos/khufu-casing.webp",
@@ -1445,20 +1369,6 @@
       "article": "Anubis Shrine",
       "dest": "media/gem/anubis-shrine.webp",
       "alt": "圖坦卡門墓的阿努比斯神龕",
-      "width": 900
-    },
-    {
-      "assetId": "food-bessara-img",
-      "article": "Bessara",
-      "dest": "media/food/bessara.webp",
-      "alt": "蠶豆綠泥",
-      "width": 900
-    },
-    {
-      "assetId": "food-fatta-img",
-      "article": "Fatteh",
-      "dest": "media/food/fatta.webp",
-      "alt": "法塔",
       "width": 900
     },
     {
@@ -1474,13 +1384,6 @@
       "dest": "media/food/shai.webp",
       "alt": "埃及紅茶",
       "width": 900
-    },
-    {
-      "assetId": "food-tamr-hindi-img",
-      "dest": "media/food/tamr-hindi.webp",
-      "alt": "羅望子汁",
-      "width": 900,
-      "search": "tamarind juice"
     },
     {
       "assetId": "food-samak-img",

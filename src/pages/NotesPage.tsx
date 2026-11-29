@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
-import { assetUrl, notes, regions } from '../data/content';
+import { notes, regions } from '../data/content';
 import { noteCollections, type Note } from '../data/schema';
 import { PriceLine } from '../places/Price';
+import { NotePhoto } from '../places/NotePhoto';
 import styles from './Pages.module.css';
 
 /** A few related pages shown under a collection's heading. */
@@ -57,7 +58,7 @@ export function NotesPage({ kind = 'tips' }: { kind?: 'tips' | 'knowledge' }) {
                   <summary>
                     <span aria-hidden="true">{n.icon}</span> {n.title}
                   </summary>
-                  {n.assetId && <img className={styles.notePic} src={assetUrl(n.assetId)} alt={n.title} loading="lazy" />}
+                  <NotePhoto assetId={n.assetId} fallbackAlt={n.title} />
                   <p>{n.body}</p>
                   {n.price && <PriceLine price={n.price} />}
                 </details>

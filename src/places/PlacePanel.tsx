@@ -7,6 +7,7 @@ import { foundCount, isLit, markOpened, toggleVisited, useProgress } from '../pr
 import { Hero } from './Img';
 import { InlineText } from './InlineText';
 import { PriceLine } from './Price';
+import { NotePhoto } from './NotePhoto';
 import { FindList } from './FindList';
 import { Aspects } from './Aspects';
 import { Highlights } from './Highlights';
@@ -188,6 +189,7 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
                             <summary>
                               <span aria-hidden="true">{note.icon}</span> {note.title}
                             </summary>
+                            <NotePhoto assetId={note.assetId} fallbackAlt={note.title} />
                             <p>{note.body}</p>
                             <MoreLink regionId={note.regionId} />
                           </details>
@@ -248,6 +250,7 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
                         <summary>
                           <span aria-hidden="true">{note.icon}</span> {note.title}
                         </summary>
+                        <NotePhoto assetId={note.assetId} fallbackAlt={note.title} />
                         <p>{note.body}</p>
                         {note.price && <PriceLine price={note.price} />}
                       </details>
