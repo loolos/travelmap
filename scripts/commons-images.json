@@ -1479,20 +1479,20 @@
     {
       "assetId": "market-scarab-img",
       "dest": "media/market/scarab.webp",
-      "alt": "石雕聖甲蟲（紀念品仿的就是這種造型）",
+      "alt": "古代聖甲蟲印章的底部（紀念品仿的就是這種造型）",
       "width": 800,
       "search": "Walters scarab Top"
     },
     {
       "assetId": "market-inlay-box-img",
-      "search": "mother of pearl inlay box",
+      "search": "mother of pearl inlay Cairo",
       "dest": "media/market/inlay-box.webp",
       "alt": "珠母貝鑲嵌盒",
       "width": 800
     },
     {
       "assetId": "market-backgammon-img",
-      "search": "backgammon board inlay",
+      "search": "tawla",
       "dest": "media/market/backgammon.webp",
       "alt": "雙陸棋盤",
       "width": 800
@@ -1501,7 +1501,7 @@
       "assetId": "market-statue-img",
       "search": "Nefertiti bust replica",
       "dest": "media/market/statue.webp",
-      "alt": "法老雕像複製品",
+      "alt": "娜芙蒂蒂胸像複製品",
       "width": 800
     },
     {
@@ -1513,14 +1513,14 @@
     },
     {
       "assetId": "market-dates-img",
-      "search": "dates market Egypt",
+      "search": "Siwa dates",
       "dest": "media/market/dates.webp",
       "alt": "椰棗",
       "width": 800
     },
     {
       "assetId": "market-slippers-img",
-      "search": "leather slippers market",
+      "search": "balgha slippers",
       "dest": "media/market/slippers.webp",
       "alt": "皮拖鞋",
       "width": 800
