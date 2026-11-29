@@ -689,7 +689,7 @@
     "id": "floodplain-photo",
     "path": "media/photos/floodplain.webp",
     "alt": "從熱氣球俯瞰路克索西岸的農田：甘蔗、麥田和剛翻過的黑土",
-    "credit": "Marie Thérèse Hébert & Jean Robert Thibault from Québec, Canada",
+    "credit": "Marie Thérèse Hébert &amp; Jean Robert Thibault from Québec, Canada",
     "license": "CC BY-SA 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Zone_cultiv%C3%A9e_entre_le_Nil_et_la_zone_d%C3%A9sertique_de_la_Vall%C3%A9e_des_Rois_(49992696386).jpg",
     "kind": "photo",
@@ -1309,9 +1309,9 @@
     "id": "food-roz-shareya-img",
     "path": "media/food/roz-shareya.webp",
     "alt": "細麵米飯",
-    "credit": "El Mono Español",
+    "credit": "Loaizedan8",
     "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arabic_rice.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Preparing_Traditional_Egyptian_Rice_with_Vermicelli.jpg",
     "kind": "photo",
     "essential": true
   },
@@ -1502,6 +1502,66 @@
     "credit": "Edal Anton Lefterov",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hatshepsut-tree.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-steps",
+    "path": "media/photos/tut-photo-steps.webp",
+    "alt": "1922 年，圖坦卡門墓的入口石階",
+    "credit": "Harry Burton (1879-1940)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-ante",
+    "path": "media/photos/tut-photo-ante.webp",
+    "alt": "1922 年拍下的前室：動物頭金床與箱子",
+    "credit": "Harry Burton (1879-1940)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_020.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-shrine",
+    "path": "media/photos/tut-photo-shrine.webp",
+    "alt": "打開的鍍金木龕",
+    "credit": "Harry Burton",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Moment_Carter_Opens_the_Shrine.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-coffin",
+    "path": "media/photos/tut-photo-coffin.webp",
+    "alt": "卡特在清理圖坦卡門的純金棺",
+    "credit": "Andy Altmann is the creator of the stamp, UK Crown is the author of the QEII silhouette(published prior to 1966); underlying photo File:Tuts Tomb Opened.JPG taken by Harry Burton and published 1925",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Examining_the_innermost_coffin_2022_stamp.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-cand-carter",
+    "path": "media/photos/tut-cand-carter.webp",
+    "alt": "候選",
+    "credit": "Howard Carter",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22King_Tut_as_I_know_him%22_by_Howard_Carter_1926.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-cand-kv62",
+    "path": "media/photos/tut-cand-kv62.webp",
+    "alt": "候選",
+    "credit": "Harry Burton",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anubis-shrine_(cropped).jpg",
     "kind": "photo",
     "essential": true
   }
