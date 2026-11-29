@@ -15,11 +15,14 @@ export interface UsurpCase {
   options: string[];
   answer: number;
   explain: string;
+  /** Real photo shown with the answer (asset id). */
+  photoId: string;
 }
 
 export const CASES: UsurpCase[] = [
   {
     id: 'hatshepsut',
+    photoId: 'usurp-hatshepsut',
     scene: 'figure',
     where: '卡納克・紅色小禮拜堂',
     look: '阿蒙神面前，站著一個只剩粗糙輪廓的人形。',
@@ -32,6 +35,7 @@ export const CASES: UsurpCase[] = [
   },
   {
     id: 'amun',
+    photoId: 'usurp-amun',
     scene: 'word',
     where: '卡納克的牆和柱子',
     look: '王名圈的上半截被鑿成一塊坑坑洞洞的凹痕。',
@@ -44,6 +48,7 @@ export const CASES: UsurpCase[] = [
   },
   {
     id: 'restoration',
+    photoId: 'usurp-restoration',
     scene: 'stela',
     where: '圖坦卡門的復興碑（今在開羅埃及博物館）',
     look: '石碑上的王名圈，看起來比周圍的牆面低一層。',
@@ -56,6 +61,7 @@ export const CASES: UsurpCase[] = [
   },
   {
     id: 'ramesses',
+    photoId: 'usurp-ramesses',
     scene: 'statue',
     where: '路克索神殿・拉美西斯庭院',
     look: '巨像身上的王名圈刻得特別深、特別大。',
@@ -68,6 +74,7 @@ export const CASES: UsurpCase[] = [
   },
   {
     id: 'akhenaten',
+    photoId: 'usurp-talatat',
     scene: 'pylon',
     where: '卡納克的第二、第九、第十塔門',
     look: '塔門裡面不是實心的，而是塞滿了一樣大小的小石塊。',

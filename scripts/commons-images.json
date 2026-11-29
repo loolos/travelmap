@@ -1023,6 +1023,41 @@
       "alt": "哈特謝普蘇特神殿前，據說從蓬特帶回的乳香樹殘株",
       "width": 900,
       "match": "^File:(?!.*\\.svg).*(Punt|Hatshepsut|Deir)"
+    },
+    {
+      "assetId": "usurp-hatshepsut",
+      "file": "Erased relief of Seth and Horus blessing Hatshepsut in the Anubis Chapel of the Mortuary Temple of Hatshepsut.jpg",
+      "dest": "media/photos/usurp-hatshepsut.webp",
+      "alt": "哈特謝普蘇特祭殿：荷魯斯與賽特為她祝福，她的身影卻被鑿掉",
+      "width": 900
+    },
+    {
+      "assetId": "usurp-amun",
+      "file": "Hieroglyphs on the backpillar of Amenhotep III's statue. There are 2 places where Akhenaten's agents erased the name Amun, later restored on a deeper surface. The British Museum, London.jpg",
+      "dest": "media/photos/usurp-amun.webp",
+      "alt": "阿蒙霍特普三世雕像背柱：「阿蒙」被鑿掉兩處，後來補刻在較低的平面上（大英博物館）",
+      "width": 900
+    },
+    {
+      "assetId": "usurp-restoration",
+      "article": "Restoration Stela",
+      "dest": "media/photos/usurp-restoration.webp",
+      "alt": "圖坦卡門的復興碑",
+      "width": 900
+    },
+    {
+      "assetId": "usurp-ramesses",
+      "file": "Ramses Ii at Luxor temple.JPG",
+      "dest": "media/photos/usurp-ramesses.webp",
+      "alt": "路克索神殿裡的拉美西斯二世像",
+      "width": 900
+    },
+    {
+      "assetId": "usurp-talatat",
+      "file": "Gempaaten talatats.jpg",
+      "dest": "media/photos/usurp-talatat.webp",
+      "alt": "阿肯那頓阿頓神殿的塔拉塔特小石塊",
+      "width": 900
     }
   ]
 }
