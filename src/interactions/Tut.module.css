@@ -1,0 +1,166 @@
+.scene {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.dark {
+  background: #120d08;
+  touch-action: none;
+  cursor: crosshair;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 24px;
+}
+.date {
+  padding: 2px 10px;
+  border-radius: 10px;
+  background: #2b2418;
+  color: #f0c95a;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+.lamps {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.lamps i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 4px #f0c95a;
+}
+.lamps i.spent {
+  background: var(--line);
+  box-shadow: none;
+}
+.spot {
+  cursor: pointer;
+  outline: none;
+}
+.spot:focus-visible circle.ring {
+  stroke: var(--lapis);
+  stroke-width: 3;
+}
+.pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: pulse 1.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.3;
+    transform: scale(1.5);
+  }
+}
+.flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: flicker 0.35s ease-in-out infinite alternate;
+}
+@keyframes flicker {
+  from {
+    transform: scale(1, 1);
+  }
+  to {
+    transform: scale(0.9, 1.12);
+  }
+}
+.reveal {
+  animation: reveal 0.6s ease-out;
+}
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: scale(1.06);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.reveal,
+.pop {
+  transform-box: view-box;
+  transform-origin: 160px 100px;
+}
+.pop {
+  animation: pop 0.45s ease-out;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.depth {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+.depth span {
+  width: 18px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.depth span.past {
+  background: var(--gold);
+}
+.depth span.now {
+  background: var(--lapis);
+}
+.quote {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--gold);
+  background: var(--panel-2);
+  border-radius: 0 12px 12px 0;
+  font-size: 15px;
+}
+.more {
+  font-size: 14px;
+}
+.more summary {
+  cursor: pointer;
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  color: var(--lapis);
+}
+.more p {
+  margin: 4px 0 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fbf6ea;
+  border: 1px dashed var(--gold);
+  font-family: 'Courier New', monospace;
+}
+.tap {
+  cursor: pointer;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pulse,
+  .flame,
+  .reveal,
+  .pop {
+    animation: none;
+  }
+}
