@@ -29,7 +29,8 @@
       "wiki-white-desert"
     ],
     "photoIds": [
-      "white-desert-hero"
+      "white-desert-hero",
+      "mushroom-rock-photo"
     ]
   },
   {
@@ -60,6 +61,9 @@
     "durationMin": 2,
     "sourceIds": [
       "wiki-esna"
+    ],
+    "photoIds": [
+      "esna-lock-photo"
     ]
   },
   {
@@ -75,7 +79,8 @@
       "wiki-karnak"
     ],
     "photoIds": [
-      "karnak-hero"
+      "karnak-hero",
+      "hl-karnak-akhmenu"
     ]
   },
   {
@@ -127,7 +132,8 @@
       "wiki-haroeris"
     ],
     "photoIds": [
-      "kom-ombo-hero"
+      "kom-ombo-hero",
+      "kom-tools-photo"
     ]
   },
   {
@@ -333,6 +339,9 @@
     "sourceIds": [
       "wiki-osiris-myth",
       "wiki-edfu"
+    ],
+    "photoIds": [
+      "edfu-falcon-photo"
     ]
   },
   {
@@ -436,6 +445,9 @@
     "durationMin": 2,
     "sourceIds": [
       "wikivoyage-egypt"
+    ],
+    "photoIds": [
+      "khan-photo"
     ]
   },
   {
@@ -452,7 +464,9 @@
       "wiki-big-void"
     ],
     "photoIds": [
-      "khufu-hero"
+      "khufu-hero",
+      "hl-khufu-gallery",
+      "hl-khufu-chamber"
     ]
   },
   {

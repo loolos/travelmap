@@ -474,7 +474,7 @@
     {
       "assetId": "sv-alabaster-photo",
       "dest": "media/photos/sv-alabaster.webp",
-      "alt": "雪花石膏器皿",
+      "alt": "古埃及的雪花石膏器皿",
       "width": 720,
       "search": "Egyptian alabaster vase"
     },
@@ -604,13 +604,6 @@
       "dest": "media/photos/karnak-columns.webp",
       "alt": "卡納克神殿多柱廳的柱子",
       "width": 720
-    },
-    {
-      "assetId": "lt-obelisk-photo",
-      "dest": "media/photos/lt-obelisk.webp",
-      "alt": "路克索神殿塔門前的方尖碑",
-      "width": 720,
-      "search": "Luxor Temple obelisk pylon"
     },
     {
       "assetId": "mushroom-rock-photo",
@@ -1025,7 +1018,7 @@
       "assetId": "wr-hieratic-img",
       "article": "Hieratic",
       "dest": "media/writing/hieratic.webp",
-      "alt": "用筆寫在莎草紙上的僧侶體",
+      "alt": "僧侶體文字（臨摹本）",
       "width": 900
     },
     {
@@ -1066,7 +1059,7 @@
     {
       "assetId": "wr-memnon-img",
       "dest": "media/writing/memnon-graffiti.webp",
-      "alt": "曼儂巨像腿上的古希臘、羅馬留言",
+      "alt": "曼儂巨像腳上的古希臘文留言",
       "width": 900,
       "search": "Colossi of Memnon graffiti"
     },
@@ -1123,7 +1116,7 @@
       "assetId": "redsea-berenice-img",
       "article": "Berenice Troglodytica",
       "dest": "media/photos/berenice.webp",
-      "alt": "紅海岸邊的貝勒尼基古港遺址",
+      "alt": "從太空看貝勒尼基古港所在的巴納斯角",
       "width": 900
     },
     {
@@ -1193,7 +1186,7 @@
       "assetId": "cu-bedouin-img",
       "search": "Bedouin tea desert Egypt",
       "dest": "media/customs/bedouin.webp",
-      "alt": "沙漠裡的貝都因人",
+      "alt": "白沙漠營火上煮著的茶壺",
       "width": 900
     },
     {
@@ -1211,25 +1204,11 @@
       "width": 900
     },
     {
-      "assetId": "cu-sinai-bedouin-img",
-      "search": "Sinai Bedouin",
-      "dest": "media/customs/sinai-bedouin.webp",
-      "alt": "西奈的貝都因人",
-      "width": 900
-    },
-    {
       "assetId": "esna-lock-photo",
       "dest": "media/photos/esna-lock.webp",
-      "alt": "伊斯納船閘裡的遊輪",
+      "alt": "伊斯納新船閘",
       "width": 900,
       "search": "Esna lock"
-    },
-    {
-      "assetId": "edfu-myth-photo",
-      "dest": "media/photos/edfu-myth.webp",
-      "alt": "艾德夫神殿：荷魯斯用魚叉刺河馬（賽特）",
-      "width": 900,
-      "search": "Edfu temple Horus harpoon"
     },
     {
       "assetId": "khan-photo",
@@ -1284,22 +1263,8 @@
       "assetId": "hl-lt-suncourt",
       "search": "Luxor Temple court of Amenhotep III",
       "dest": "media/highlights/lt-suncourt.webp",
-      "alt": "路克索神殿的阿蒙霍特普三世庭院",
+      "alt": "路克索神殿的阿蒙霍特普三世庭院（19 世紀老照片）",
       "width": 720
-    },
-    {
-      "assetId": "hl-lt-roman",
-      "dest": "media/highlights/lt-roman.webp",
-      "alt": "路克索神殿裡的羅馬壁畫",
-      "width": 720,
-      "search": "Luxor temple Roman paintings"
-    },
-    {
-      "assetId": "hl-karnak-rams",
-      "dest": "media/highlights/karnak-rams.webp",
-      "alt": "卡納克的公羊頭人面獅身像",
-      "width": 720,
-      "search": "Karnak rams avenue"
     },
     {
       "assetId": "hl-karnak-colossus",
@@ -1318,7 +1283,7 @@
     {
       "assetId": "hl-karnak-akhmenu",
       "dest": "media/highlights/karnak-akhmenu.webp",
-      "alt": "圖特摩斯三世的節慶殿",
+      "alt": "圖特摩斯三世節慶殿的柱子",
       "width": 720,
       "search": "Festival Hall Thutmose III Karnak"
     },

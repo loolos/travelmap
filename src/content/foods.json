@@ -355,7 +355,8 @@
     ],
     "sourceIds": [
       "wiki-egyptian-cuisine"
-    ]
+    ],
+    "assetId": "food-samak-img"
   },
   {
     "id": "sayadeya",
@@ -479,7 +480,8 @@
     "placeIds": [],
     "sourceIds": [
       "wiki-egyptian-cuisine"
-    ]
+    ],
+    "assetId": "food-roz-bel-laban-img"
   },
   {
     "id": "zalabya",
@@ -516,7 +518,8 @@
     ],
     "sourceIds": [
       "wiki-egyptian-cuisine"
-    ]
+    ],
+    "assetId": "dates-photo"
   },
   {
     "id": "shai",
@@ -533,7 +536,8 @@
     "placeIds": [],
     "sourceIds": [
       "wiki-egyptian-cuisine"
-    ]
+    ],
+    "assetId": "food-shai-img"
   },
   {
     "id": "karkadeh",

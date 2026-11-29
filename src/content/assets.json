@@ -1558,7 +1558,7 @@
   {
     "id": "hl-lt-suncourt",
     "path": "media/highlights/lt-suncourt.webp",
-    "alt": "路克索神殿的阿蒙霍特普三世庭院",
+    "alt": "路克索神殿的阿蒙霍特普三世庭院（19 世紀老照片）",
     "credit": "Francis Frith",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxor-Court_of_Amenhotep_III.jpg",
@@ -1618,7 +1618,7 @@
   {
     "id": "sv-alabaster-photo",
     "path": "media/photos/sv-alabaster.webp",
-    "alt": "雪花石膏器皿",
+    "alt": "古埃及的雪花石膏器皿",
     "credit": "Wikimedia Commons",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vase,_alabaster_-_Museo_Egizio_Turin_S_121_p02.jpg",
@@ -1632,16 +1632,6 @@
     "credit": "Olaf Tausch",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kom_Ombo_%C3%84rzterelief_03.JPG",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "lt-obelisk-photo",
-    "path": "media/photos/lt-obelisk.webp",
-    "alt": "路克索神殿塔門前的方尖碑",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Luxor,_Luxor,_Egipto,_2022-04-01,_DD_02.jpg",
     "kind": "photo",
     "essential": true
   },
@@ -1668,7 +1658,7 @@
   {
     "id": "wr-hieratic-img",
     "path": "media/writing/hieratic.webp",
-    "alt": "用筆寫在莎草紙上的僧侶體",
+    "alt": "僧侶體文字（臨摹本）",
     "credit": "Wikimedia Commons",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_page_from_the_Ebers_Papyrus,_written_circa_1500_B.C._Wellcome_M0008455.jpg",
@@ -1778,7 +1768,7 @@
   {
     "id": "redsea-berenice-img",
     "path": "media/photos/berenice.webp",
-    "alt": "紅海岸邊的貝勒尼基古港遺址",
+    "alt": "從太空看貝勒尼基古港所在的巴納斯角",
     "credit": "US Government, damit frei verfuegbar",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baranis.jpg",
@@ -1858,7 +1848,7 @@
   {
     "id": "cu-bedouin-img",
     "path": "media/customs/bedouin.webp",
-    "alt": "沙漠裡的貝都因人",
+    "alt": "白沙漠營火上煮著的茶壺",
     "credit": "Explore White Desert",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campfire_kettle_at_night,_White_Desert,_Egypt.jpg",
@@ -1876,32 +1866,12 @@
     "essential": true
   },
   {
-    "id": "cu-sinai-bedouin-img",
-    "path": "media/customs/sinai-bedouin.webp",
-    "alt": "西奈的貝都因人",
-    "credit": "Evdpnl",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Traditional_Bedouin_graves_along_a_desert_road,_Sinai,_1983.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "khan-photo",
     "path": "media/photos/khan-el-khalili.webp",
     "alt": "開羅的哈利利市集",
     "credit": "Heba otefy",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "hl-lt-roman",
-    "path": "media/highlights/lt-roman.webp",
-    "alt": "路克索神殿裡的羅馬壁畫",
-    "credit": "anagh",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christian_paintings,_Temple_of_Luxor,_3_Jan_2011_-_panoramio.jpg",
     "kind": "photo",
     "essential": true
   },
@@ -1988,7 +1958,7 @@
   {
     "id": "wr-memnon-img",
     "path": "media/writing/memnon-graffiti.webp",
-    "alt": "曼儂巨像腿上的古希臘、羅馬留言",
+    "alt": "曼儂巨像腳上的古希臘文留言",
     "credit": "Bioanthropologist1",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Greek_graffiti_(inset_image)_on_the_foot_off_the_ancient_Egyptian_Colossi_of_Memnon,_Egypt,_BCE_1350.tif",
@@ -2028,7 +1998,7 @@
   {
     "id": "esna-lock-photo",
     "path": "media/photos/esna-lock.webp",
-    "alt": "伊斯納船閘裡的遊輪",
+    "alt": "伊斯納新船閘",
     "credit": "Ovedc",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_New_Esna_lock_-_06.jpg",
@@ -2036,29 +2006,9 @@
     "essential": true
   },
   {
-    "id": "edfu-myth-photo",
-    "path": "media/photos/edfu-myth.webp",
-    "alt": "艾德夫神殿：荷魯斯用魚叉刺河馬（賽特）",
-    "credit": "Rémih",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edfu36.JPG",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "hl-karnak-rams",
-    "path": "media/highlights/karnak-rams.webp",
-    "alt": "卡納克的公羊頭人面獅身像",
-    "credit": "Underwood &amp; Underwood 1896",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Excavating_the_famous_Avenue_of_the_Rams,_S.E._of_Temple_of_Karnak,_Thebes,_Egypt_(Underwood_%26_Underwood_1896).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "hl-karnak-akhmenu",
     "path": "media/highlights/karnak-akhmenu.webp",
-    "alt": "圖特摩斯三世的節慶殿",
+    "alt": "圖特摩斯三世節慶殿的柱子",
     "credit": "turizm-art",
     "license": "CC BY 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_Hall_of_Thutmose_III_at_Karnak_-_panoramio_(1610).jpg",
