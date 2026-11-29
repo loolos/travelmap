@@ -1358,10 +1358,10 @@
     },
     {
       "assetId": "hl-lt-roman",
-      "search": "Luxor temple Roman frescoes imperial cult",
       "dest": "media/highlights/lt-roman.webp",
       "alt": "路克索神殿裡的羅馬壁畫",
-      "width": 720
+      "width": 720,
+      "search": "Luxor temple Roman paintings"
     },
     {
       "assetId": "hl-karnak-rams",
@@ -1372,38 +1372,38 @@
     },
     {
       "assetId": "hl-karnak-colossus",
-      "search": "Karnak colossus Pinedjem Ramesses court",
       "dest": "media/highlights/karnak-colossus.webp",
       "alt": "卡納克第二塔門前的巨像",
-      "width": 720
+      "width": 720,
+      "search": "Karnak Pinedjem colossus"
     },
     {
       "assetId": "hl-karnak-fallen",
-      "search": "Karnak fallen obelisk Hatshepsut top",
       "dest": "media/highlights/karnak-fallen.webp",
       "alt": "卡納克倒在地上的方尖碑頂",
-      "width": 720
+      "width": 720,
+      "search": "Karnak obelisk fallen"
     },
     {
       "assetId": "hl-karnak-akhmenu",
-      "article": "Akh-menu",
       "dest": "media/highlights/karnak-akhmenu.webp",
       "alt": "圖特摩斯三世的節慶殿",
-      "width": 720
+      "width": 720,
+      "search": "Akhmenu Karnak"
     },
     {
       "assetId": "hl-karnak-scarab",
-      "search": "Karnak giant scarab statue sacred lake",
       "dest": "media/highlights/karnak-scarab.webp",
       "alt": "卡納克聖湖邊的聖甲蟲像",
-      "width": 720
+      "width": 720,
+      "search": "Karnak scarab"
     },
     {
       "assetId": "dam-lotus-photo",
-      "article": "Soviet-Arab Friendship Monument",
       "dest": "media/photos/dam-lotus.webp",
       "alt": "高壩旁像蓮花的蘇埃友誼紀念碑",
-      "width": 900
+      "width": 900,
+      "search": "Aswan High Dam monument lotus"
     },
     {
       "assetId": "citadel-nasir-photo",
@@ -1463,10 +1463,10 @@
     },
     {
       "assetId": "food-roz-bel-laban-img",
-      "search": "roz bel laban rice pudding Egypt",
       "dest": "media/food/roz-bel-laban.webp",
       "alt": "米布丁",
-      "width": 900
+      "width": 900,
+      "article": "Rice pudding"
     },
     {
       "assetId": "food-shai-img",
@@ -1477,10 +1477,10 @@
     },
     {
       "assetId": "food-tamr-hindi-img",
-      "search": "tamarind juice drink Egypt",
       "dest": "media/food/tamr-hindi.webp",
       "alt": "羅望子汁",
-      "width": 900
+      "width": 900,
+      "search": "tamarind juice"
     },
     {
       "assetId": "food-samak-img",

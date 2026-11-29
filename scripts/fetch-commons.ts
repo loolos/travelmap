@@ -13,15 +13,22 @@ const cfg = JSON.parse(readFileSync('scripts/commons-images.json', 'utf8')) as {
 const assetsPath = 'src/content/assets.json';
 const assets = JSON.parse(readFileSync(assetsPath, 'utf8')) as Record<string, unknown>[];
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const api = async (host: string, params: Record<string, string>) => {
   const url = `https://${host}/w/api.php?` + new URLSearchParams({ format: 'json', formatversion: '2', ...params });
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
-  return res.json();
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    // Wikimedia answers 429 when several branches fetch at once: wait and retry.
+    if (res.status === 429 && attempt < 5) {
+      await sleep(5000 * (attempt + 1));
+      continue;
+    }
+    if (!res.ok) throw new Error(`${res.status} ${url}`);
+    return res.json();
+  }
 };
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const strip = (html = '') => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution)/i;
+const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution|no restrictions|copyrighted free use)/i;
 
 // Only fetch images that are new (no file or no credit yet), so a later change to an
 // article's lead image never silently swaps a picture that was already reviewed.
@@ -38,7 +45,7 @@ for (const e of cfg.images) {
     continue;
   }
   try {
-    await sleep(250); // stay under the Wikimedia API rate limit
+    await sleep(600); // stay under the Wikimedia API rate limit
     let file: string | undefined = e.file?.replace(/^File:/, '');
     if (file) {
       // exact Commons file name given
