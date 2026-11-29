@@ -1058,6 +1058,41 @@
       "dest": "media/photos/usurp-talatat.webp",
       "alt": "卡納克阿頓神殿的塔拉塔特小石塊，上面是王后娜芙蒂蒂",
       "width": 900
+    },
+    {
+      "assetId": "tut-photo-chariots",
+      "file": "Tutankhamun_tomb_photographs_2_011.jpg",
+      "dest": "media/photos/tut-photo-chariots.webp",
+      "alt": "1922 年的前室：拆開的戰車和動物頭金床",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-ante",
+      "file": "Tutankhamun_tomb_photographs_2_020.jpg",
+      "dest": "media/photos/tut-photo-ante.webp",
+      "alt": "前室堆滿箱子、椅子和金床，號碼牌是卡特團隊放的",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-shrine",
+      "file": "The_Moment_Carter_Opens_the_Shrine.jpg",
+      "dest": "media/photos/tut-photo-shrine.webp",
+      "alt": "卡特打開鍍金木龕的門",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-coffin",
+      "file": "Tuts Tomb Opened.JPG",
+      "dest": "media/photos/tut-photo-coffin.webp",
+      "alt": "卡特清理最內層的純金棺",
+      "width": 900
+    },
+    {
+      "assetId": "tut-photo-entrance",
+      "file": "Howard_Carter,_Lord_Carnarvon_and_Lady_Evelyn_Herbert_at_Tutankhamen's_tomb_(cropped).jpg",
+      "dest": "media/photos/tut-photo-entrance.webp",
+      "alt": "1922 年在墓口：卡納馮勳爵、女兒伊芙琳與卡特",
+      "width": 900
     }
   ]
 }

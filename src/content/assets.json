@@ -1554,5 +1554,55 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talatat_block_with_relief_showing_Nefertiti_from_the_temple_of_Aton_at_Karnak.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "tut-photo-chariots",
+    "path": "media/photos/tut-photo-chariots.webp",
+    "alt": "1922 年，圖坦卡門墓的入口石階",
+    "credit": "Harry Burton (1879-1940)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_011.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-ante",
+    "path": "media/photos/tut-photo-ante.webp",
+    "alt": "1922 年拍下的前室：動物頭金床與箱子",
+    "credit": "Harry Burton (1879-1940)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_tomb_photographs_2_020.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-shrine",
+    "path": "media/photos/tut-photo-shrine.webp",
+    "alt": "打開的鍍金木龕",
+    "credit": "Harry Burton",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Moment_Carter_Opens_the_Shrine.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-coffin",
+    "path": "media/photos/tut-photo-coffin.webp",
+    "alt": "卡特清理最內層的純金棺",
+    "credit": "Exclusive to The Times",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tuts_Tomb_Opened.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "tut-photo-entrance",
+    "path": "media/photos/tut-photo-entrance.webp",
+    "alt": "1922 年在墓口：卡納馮勳爵、女兒伊芙琳與卡特",
+    "credit": "Harry Burton (Photographer)",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Howard_Carter,_Lord_Carnarvon_and_Lady_Evelyn_Herbert_at_Tutankhamen%27s_tomb_(cropped).jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]

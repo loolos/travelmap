@@ -301,7 +301,13 @@
       "wiki-tut-mask"
     ],
     "photoIds": [
-      "tut-hero"
+      "tut-hero",
+      "tut-photo-entrance",
+      "tut-photo-chariots",
+      "tut-photo-ante",
+      "tut-photo-shrine",
+      "tut-photo-coffin",
+      "tut-mask-photo"
     ]
   },
   {

@@ -1,5 +1,6 @@
 import { useId, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
 import { Link } from 'react-router-dom';
+import { ActivityPhotos } from '../pages/ActivityPhotos';
 import { markActivityDone } from '../progress/store';
 import { ANTE, anteDone, dig, LAYERS, LIGHT, SEASONS, seasonsLeft, shine, SPOTS, startDig, type Layer } from '../games/tut';
 import styles from './Lab.module.css';
@@ -13,6 +14,20 @@ import t from './Tut.module.css';
  * 3 開棺：封牆 → 四層木龕 → 石棺 → 三層人形棺 → 黃金面具
  */
 const ACTS = ['挖掘', '燭光', '開棺'] as const;
+
+/** 哈利·伯頓（Harry Burton）1922–25 年在墓裡拍的照片，點開才顯示。 */
+const THEN = '當年照片';
+const ACT_PHOTOS = {
+  dig: ['tut-photo-entrance'],
+  candle: ['tut-photo-chariots', 'tut-photo-ante'],
+} as const;
+const LAYER_PHOTOS: Record<Layer['kind'], string[]> = {
+  wall: [],
+  shrine: ['tut-photo-shrine'],
+  sarcophagus: ['tut-photo-shrine'],
+  coffin: ['tut-photo-coffin'],
+  mask: ['tut-photo-coffin', 'tut-mask-photo'],
+};
 
 const GOLD = '#d9ad3e';
 const GOLD_LIGHT = '#f0c95a';
@@ -237,6 +252,7 @@ function Valley({ state, onDig }: { state: ReturnType<typeof startDig>; onDig: (
             <summary>📜 卡特發給卡納馮的電報</summary>
             <p>「終於在山谷有了驚人發現；一座宏偉的墓，封印完好；已重新蓋上，等你來。恭喜。」</p>
           </details>
+          <ActivityPhotos label={THEN} ids={[...ACT_PHOTOS.dig]} />
         </>
       ) : (
         <>
@@ -361,6 +377,7 @@ function Candle({ seen, onShine }: { seen: string[]; onShine: (x: number, y: num
         <>
           <p className={t.quote}>「看到什麼了嗎？」「看到了，好多奇妙的東西！」</p>
           <p className={p.note}>兩尊雕像中間有一道封住的牆。牆後面，還有房間！</p>
+          <ActivityPhotos label={THEN} ids={[...ACT_PHOTOS.candle]} />
         </>
       )}
     </>
@@ -474,6 +491,7 @@ function Chamber({ opened, onOpen }: { opened: number; onOpen: () => void }) {
       <p className={p.note}>
         <strong>{layer.label}</strong> {layer.text}
       </p>
+      <ActivityPhotos key={layer.kind} label={THEN} ids={LAYER_PHOTOS[layer.kind]} />
     </>
   );
 }
