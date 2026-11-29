@@ -80,13 +80,6 @@
       "alt": "孔翁波神殿"
     },
     {
-      "assetId": "crocodile-hero",
-      "article": "Sobek",
-      "dest": "media/aswan-nile/crocodile.webp",
-      "alt": "鱷魚木乃伊",
-      "match": "[Cc]rocodile.*[Mm]umm|[Mm]umm.*[Cc]rocodile"
-    },
-    {
       "assetId": "edfu-hero",
       "article": "Temple of Edfu",
       "dest": "media/aswan-nile/edfu.webp",
@@ -480,10 +473,10 @@
     },
     {
       "assetId": "sv-alabaster-photo",
-      "article": "Egyptian alabaster",
       "dest": "media/photos/sv-alabaster.webp",
-      "alt": "雪花石膏器皿",
-      "width": 720
+      "alt": "古埃及的雪花石膏器皿",
+      "width": 720,
+      "search": "Egyptian alabaster vase"
     },
     {
       "assetId": "sv-scarab-photo",
@@ -599,11 +592,10 @@
     },
     {
       "assetId": "kom-tools-photo",
-      "article": "Kom Ombo Temple",
-      "match": "instrument|surg|medic",
       "dest": "media/photos/kom-tools.webp",
       "alt": "孔翁波神殿的醫療器具浮雕",
-      "width": 720
+      "width": 720,
+      "search": "Kom Ombo surgical instruments relief"
     },
     {
       "assetId": "karnak-columns-photo",
@@ -614,20 +606,11 @@
       "width": 720
     },
     {
-      "assetId": "lt-obelisk-photo",
-      "article": "Luxor Temple",
-      "match": "obelisk",
-      "dest": "media/photos/lt-obelisk.webp",
-      "alt": "路克索神殿塔門前的方尖碑",
-      "width": 720
-    },
-    {
       "assetId": "mushroom-rock-photo",
-      "article": "White Desert",
-      "match": "mushroom|chicken",
       "dest": "media/photos/mushroom-rock.webp",
       "alt": "白沙漠的蘑菇石",
-      "width": 720
+      "width": 720,
+      "search": "White Desert Farafra mushroom rock"
     },
     {
       "assetId": "edfu-falcon-photo",
@@ -1023,6 +1006,349 @@
       "alt": "哈特謝普蘇特神殿前，據說從蓬特帶回的乳香樹殘株",
       "width": 900,
       "match": "^File:(?!.*\\.svg).*(Punt|Hatshepsut|Deir)"
+    },
+    {
+      "assetId": "wr-hieroglyphs-img",
+      "article": "Egyptian hieroglyphs",
+      "dest": "media/writing/hieroglyphs.webp",
+      "alt": "刻在石頭上的聖書體",
+      "width": 900
+    },
+    {
+      "assetId": "wr-hieratic-img",
+      "article": "Hieratic",
+      "dest": "media/writing/hieratic.webp",
+      "alt": "僧侶體文字（臨摹本）",
+      "width": 900
+    },
+    {
+      "assetId": "wr-demotic-img",
+      "dest": "media/writing/demotic.webp",
+      "alt": "世俗體文字",
+      "width": 900,
+      "search": "Demotic papyrus"
+    },
+    {
+      "assetId": "wr-coptic-img",
+      "search": "Coptic manuscript",
+      "dest": "media/writing/coptic.webp",
+      "alt": "科普特文手抄本",
+      "width": 900
+    },
+    {
+      "assetId": "wr-rosetta-img",
+      "article": "Rosetta Stone",
+      "dest": "media/writing/rosetta.webp",
+      "alt": "羅塞塔石碑",
+      "width": 900
+    },
+    {
+      "assetId": "wr-alexander-img",
+      "search": "Luxor Temple Alexander the Great sanctuary",
+      "dest": "media/writing/luxor-alexander.webp",
+      "alt": "路克索神殿的亞歷山大聖殿",
+      "width": 900
+    },
+    {
+      "assetId": "wr-kom-ombo-img",
+      "search": "Kom Ombo temple calendar",
+      "dest": "media/writing/kom-ombo-calendar.webp",
+      "alt": "孔翁波神殿牆上的祭典曆",
+      "width": 900
+    },
+    {
+      "assetId": "wr-memnon-img",
+      "dest": "media/writing/memnon-graffiti.webp",
+      "alt": "曼儂巨像腳上的古希臘文留言",
+      "width": 900,
+      "search": "Colossi of Memnon graffiti"
+    },
+    {
+      "assetId": "wr-philae-img",
+      "article": "Graffito of Esmet-Akhom",
+      "dest": "media/writing/esmet-akhom.webp",
+      "alt": "菲萊神廟裡最後的象形文字",
+      "width": 900
+    },
+    {
+      "assetId": "wr-sinai-img",
+      "article": "Proto-Sinaitic script",
+      "dest": "media/writing/proto-sinaitic.webp",
+      "alt": "原始西奈字母的刻字",
+      "width": 900
+    },
+    {
+      "assetId": "egypt-capital-img",
+      "article": "New Administrative Capital",
+      "dest": "media/egypt/new-capital.webp",
+      "alt": "新行政首都",
+      "width": 900
+    },
+    {
+      "assetId": "redsea-bloom-img",
+      "article": "Trichodesmium",
+      "dest": "media/photos/trichodesmium.webp",
+      "alt": "會讓海面變紅的藍綠藻 Trichodesmium",
+      "width": 900
+    },
+    {
+      "assetId": "redsea-rift-img",
+      "article": "Red Sea Rift",
+      "dest": "media/photos/red-sea-rift.webp",
+      "alt": "紅海裂谷",
+      "width": 900
+    },
+    {
+      "assetId": "redsea-canal-img",
+      "article": "Canal of the Pharaohs",
+      "dest": "media/photos/pharaohs-canal.webp",
+      "alt": "法老運河",
+      "width": 900
+    },
+    {
+      "assetId": "redsea-berenice-img",
+      "article": "Berenice Troglodytica",
+      "dest": "media/photos/berenice.webp",
+      "alt": "從太空看貝勒尼基古港所在的巴納斯角",
+      "width": 900
+    },
+    {
+      "assetId": "cu-minaret-img",
+      "article": "Islamic Cairo",
+      "dest": "media/customs/islamic-cairo.webp",
+      "alt": "開羅老城的宣禮塔",
+      "width": 900
+    },
+    {
+      "assetId": "cu-football-img",
+      "article": "Cairo International Stadium",
+      "dest": "media/customs/cairo-stadium.webp",
+      "alt": "開羅國際體育場",
+      "width": 900
+    },
+    {
+      "assetId": "cu-galabeya-img",
+      "dest": "media/customs/galabeya.webp",
+      "alt": "穿長袍的埃及男人",
+      "width": 900,
+      "search": "galabiya"
+    },
+    {
+      "assetId": "cu-cat-img",
+      "search": "street cat Cairo",
+      "dest": "media/customs/cairo-cat.webp",
+      "alt": "開羅街頭的貓",
+      "width": 900
+    },
+    {
+      "assetId": "cu-cairo-night-img",
+      "search": "Cairo at night Nile skyline",
+      "dest": "media/customs/cairo-night.webp",
+      "alt": "夜裡的開羅與尼羅河",
+      "width": 900
+    },
+    {
+      "assetId": "cu-sugarcane-img",
+      "dest": "media/customs/sugarcane.webp",
+      "alt": "路克索的甘蔗田",
+      "width": 900,
+      "search": "sugar cane field Egypt"
+    },
+    {
+      "assetId": "cu-lake-nasser-img",
+      "article": "Lake Nasser",
+      "dest": "media/customs/lake-nasser.webp",
+      "alt": "淹沒努比亞故鄉的納瑟湖",
+      "width": 900
+    },
+    {
+      "assetId": "cu-nubian-music-img",
+      "search": "Nubian musicians Aswan",
+      "dest": "media/customs/nubian-music.webp",
+      "alt": "亞斯文的努比亞樂手",
+      "width": 900
+    },
+    {
+      "assetId": "cu-dakhla-img",
+      "article": "Dakhla Oasis",
+      "dest": "media/customs/dakhla.webp",
+      "alt": "綠洲裡的泥磚老村",
+      "width": 900
+    },
+    {
+      "assetId": "cu-bedouin-img",
+      "search": "Bedouin tea desert Egypt",
+      "dest": "media/customs/bedouin.webp",
+      "alt": "白沙漠營火上煮著的茶壺",
+      "width": 900
+    },
+    {
+      "assetId": "cu-shali-img",
+      "dest": "media/customs/shali.webp",
+      "alt": "錫瓦的泥磚古城沙利",
+      "width": 900,
+      "search": "Shali fortress Siwa"
+    },
+    {
+      "assetId": "cu-gouna-img",
+      "article": "El Gouna",
+      "dest": "media/customs/el-gouna.webp",
+      "alt": "紅海岸的度假小鎮",
+      "width": 900
+    },
+    {
+      "assetId": "esna-lock-photo",
+      "dest": "media/photos/esna-lock.webp",
+      "alt": "伊斯納新船閘",
+      "width": 900,
+      "search": "Esna lock"
+    },
+    {
+      "assetId": "khan-photo",
+      "article": "Khan el-Khalili",
+      "dest": "media/photos/khan-el-khalili.webp",
+      "alt": "開羅的哈利利市集",
+      "width": 900
+    },
+    {
+      "assetId": "hl-as-kadesh",
+      "search": "Abu Simbel Kadesh relief",
+      "dest": "media/highlights/as-kadesh.webp",
+      "alt": "阿布辛貝的卡迭石戰役浮雕",
+      "width": 720
+    },
+    {
+      "assetId": "hl-edfu-nilometer",
+      "search": "Edfu temple nilometer",
+      "dest": "media/highlights/edfu-nilometer.webp",
+      "alt": "艾德夫神殿的水位計",
+      "width": 720
+    },
+    {
+      "assetId": "hl-edfu-mammisi",
+      "search": "Edfu mammisi birth house",
+      "dest": "media/highlights/edfu-mammisi.webp",
+      "alt": "艾德夫的誕生之屋",
+      "width": 720
+    },
+    {
+      "assetId": "hl-khufu-gallery",
+      "search": "Grand Gallery Great Pyramid Giza",
+      "dest": "media/highlights/khufu-gallery.webp",
+      "alt": "胡夫金字塔的大走廊",
+      "width": 720
+    },
+    {
+      "assetId": "hl-khufu-chamber",
+      "search": "King's Chamber Great Pyramid sarcophagus",
+      "dest": "media/highlights/khufu-chamber.webp",
+      "alt": "國王墓室與石棺",
+      "width": 720
+    },
+    {
+      "assetId": "hl-lt-suncourt",
+      "search": "Luxor Temple court of Amenhotep III",
+      "dest": "media/highlights/lt-suncourt.webp",
+      "alt": "路克索神殿的阿蒙霍特普三世庭院（19 世紀老照片）",
+      "width": 720
+    },
+    {
+      "assetId": "hl-karnak-colossus",
+      "dest": "media/highlights/karnak-colossus.webp",
+      "alt": "卡納克第二塔門前的巨像",
+      "width": 720,
+      "search": "Karnak Pinedjem colossus"
+    },
+    {
+      "assetId": "hl-karnak-fallen",
+      "dest": "media/highlights/karnak-fallen.webp",
+      "alt": "卡納克倒在地上的方尖碑頂",
+      "width": 720,
+      "search": "Karnak obelisk fallen"
+    },
+    {
+      "assetId": "hl-karnak-akhmenu",
+      "dest": "media/highlights/karnak-akhmenu.webp",
+      "alt": "圖特摩斯三世節慶殿的柱子",
+      "width": 720,
+      "search": "Festival Hall Thutmose III Karnak"
+    },
+    {
+      "assetId": "hl-karnak-scarab",
+      "dest": "media/highlights/karnak-scarab.webp",
+      "alt": "卡納克聖湖邊的聖甲蟲像",
+      "width": 720,
+      "search": "Karnak scarab"
+    },
+    {
+      "assetId": "dam-lotus-photo",
+      "dest": "media/photos/dam-lotus.webp",
+      "alt": "高壩旁像蓮花的蘇埃友誼紀念碑",
+      "width": 900,
+      "search": "Aswan High Dam monument lotus"
+    },
+    {
+      "assetId": "citadel-nasir-photo",
+      "article": "Al-Nasir Muhammad Mosque",
+      "dest": "media/photos/nasir-mosque.webp",
+      "alt": "城堡裡的納西爾清真寺",
+      "width": 900
+    },
+    {
+      "assetId": "balloons-photo",
+      "search": "hot air balloons Luxor west bank",
+      "dest": "media/photos/luxor-balloons.webp",
+      "alt": "清晨飄在路克索西岸上空的熱氣球",
+      "width": 900
+    },
+    {
+      "assetId": "qurn-photo",
+      "article": "Al-Qurn",
+      "dest": "media/photos/qurn.webp",
+      "alt": "帝王谷上方像金字塔的山峰",
+      "width": 900
+    },
+    {
+      "assetId": "khufu-casing-photo",
+      "search": "Great Pyramid casing stones base",
+      "dest": "media/photos/khufu-casing.webp",
+      "alt": "胡夫金字塔底部殘存的外層石",
+      "width": 900
+    },
+    {
+      "assetId": "art-anubis",
+      "article": "Anubis Shrine",
+      "dest": "media/gem/anubis-shrine.webp",
+      "alt": "圖坦卡門墓的阿努比斯神龕",
+      "width": 900
+    },
+    {
+      "assetId": "food-roz-bel-laban-img",
+      "dest": "media/food/roz-bel-laban.webp",
+      "alt": "米布丁",
+      "width": 900,
+      "article": "Rice pudding"
+    },
+    {
+      "assetId": "food-shai-img",
+      "search": "Egyptian tea glass",
+      "dest": "media/food/shai.webp",
+      "alt": "埃及紅茶",
+      "width": 900
+    },
+    {
+      "assetId": "food-samak-img",
+      "search": "grilled fish Egypt",
+      "dest": "media/food/samak-mashwi.webp",
+      "alt": "埃及烤魚",
+      "width": 900
+    },
+    {
+      "assetId": "crocodile-hero",
+      "article": "Sobek",
+      "dest": "media/aswan-nile/crocodile.webp",
+      "alt": "鱷魚木乃伊",
+      "match": "[Cc]rocodile.*[Mm]umm|[Mm]umm.*[Cc]rocodile"
     },
     {
       "assetId": "usurp-hatshepsut",

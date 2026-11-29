@@ -1506,6 +1506,516 @@
     "essential": true
   },
   {
+    "id": "hl-as-kadesh",
+    "path": "media/highlights/as-kadesh.webp",
+    "alt": "阿布辛貝的卡迭石戰役浮雕",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_74-76_HDR.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-edfu-nilometer",
+    "path": "media/highlights/edfu-nilometer.webp",
+    "alt": "艾德夫神殿的水位計",
+    "credit": "Warren LeMay from Cullowhee, NC, United States",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nilometer,_Temple_of_Horus_at_Edfu,_Edfu,_AG,_EGY_(48022429896).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-edfu-mammisi",
+    "path": "media/highlights/edfu-mammisi.webp",
+    "alt": "艾德夫的誕生之屋",
+    "credit": "Warren LeMay from Cullowhee, NC, United States",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Birth_House,_Temple_of_Horus_at_Edfu,_Edfu,_AG,_EGY_(48022549348).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-khufu-gallery",
+    "path": "media/highlights/khufu-gallery.webp",
+    "alt": "胡夫金字塔的大走廊",
+    "credit": "Keith Adler",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_Grand_Gallery.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-khufu-chamber",
+    "path": "media/highlights/khufu-chamber.webp",
+    "alt": "國王墓室與石棺",
+    "credit": "Andrew Currie",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Khufu_Pyramid_-_King%27s_Chamber.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-lt-suncourt",
+    "path": "media/highlights/lt-suncourt.webp",
+    "alt": "路克索神殿的阿蒙霍特普三世庭院（19 世紀老照片）",
+    "credit": "Francis Frith",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luxor-Court_of_Amenhotep_III.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "citadel-nasir-photo",
+    "path": "media/photos/nasir-mosque.webp",
+    "alt": "城堡裡的納西爾清真寺",
+    "credit": "Sailko",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_cittadella,_moschea_di_an-nasr_mohammed,_1318-1335,_01.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "balloons-photo",
+    "path": "media/photos/luxor-balloons.webp",
+    "alt": "清晨飄在路克索西岸上空的熱氣球",
+    "credit": "Balloon_over_Luxor_-_Egypt.jpg: Marcosleal derivative work: Pro2 (talk)",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balloon_over_Luxor_-_Egypt_denoised.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "qurn-photo",
+    "path": "media/photos/qurn.webp",
+    "alt": "帝王谷上方像金字塔的山峰",
+    "credit": "Marie Thérèse Hébert &amp; Jean Robert Thibault from Québec, Canada",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%89gypte,_Vall%C3%A9e_des_Rois,_N%C3%A9cropole_th%C3%A9baine,_El-Qurn_(la_Corne)_montagne_pyramidale_dominant_la_vall%C3%A9e_(49834286528).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "food-shai-img",
+    "path": "media/food/shai.webp",
+    "alt": "埃及紅茶",
+    "credit": "DawoudHusseini",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_glwaa_of_tea_on_the_Nile_in_Cairo.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "food-samak-img",
+    "path": "media/food/samak-mashwi.webp",
+    "alt": "埃及烤魚",
+    "credit": "Mohamed kamal 1984",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_Fish_2.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "sv-alabaster-photo",
+    "path": "media/photos/sv-alabaster.webp",
+    "alt": "古埃及的雪花石膏器皿",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vase,_alabaster_-_Museo_Egizio_Turin_S_121_p02.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "kom-tools-photo",
+    "path": "media/photos/kom-tools.webp",
+    "alt": "孔翁波神殿的醫療器具浮雕",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kom_Ombo_%C3%84rzterelief_03.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "mushroom-rock-photo",
+    "path": "media/photos/mushroom-rock.webp",
+    "alt": "白沙漠的蘑菇石",
+    "credit": "Explore White Desert",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mushroom_Rock_at_golden_hour,_White_Desert,_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-hieroglyphs-img",
+    "path": "media/writing/hieroglyphs.webp",
+    "alt": "刻在石頭上的聖書體",
+    "credit": "unknown Egyptian scribe",
+    "license": "Copyrighted free use",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hieroglyphs_from_the_tomb_of_Seti_I.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-hieratic-img",
+    "path": "media/writing/hieratic.webp",
+    "alt": "僧侶體文字（臨摹本）",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_page_from_the_Ebers_Papyrus,_written_circa_1500_B.C._Wellcome_M0008455.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-coptic-img",
+    "path": "media/writing/coptic.webp",
+    "alt": "科普特文手抄本",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leaves_from_a_Coptic_Manuscript_MET_sf21-148-1bs2.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-rosetta-img",
+    "path": "media/writing/rosetta.webp",
+    "alt": "羅塞塔石碑",
+    "credit": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-alexander-img",
+    "path": "media/writing/luxor-alexander.webp",
+    "alt": "路克索神殿的亞歷山大聖殿",
+    "credit": "Warren LeMay from Chicago, IL, United States",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Alexander_the_Great,_Luxor_Temple,_Luxor,_LG,_EGY_(48009582926).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-kom-ombo-img",
+    "path": "media/writing/kom-ombo-calendar.webp",
+    "alt": "孔翁波神殿牆上的祭典曆",
+    "credit": "Ad Meskens",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kom_Ombo_Temple_Calendar_2.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-philae-img",
+    "path": "media/writing/esmet-akhom.webp",
+    "alt": "菲萊神廟裡最後的象形文字",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agilkia_Esmet-Achom_02.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-sinai-img",
+    "path": "media/writing/proto-sinaitic.webp",
+    "alt": "原始西奈字母的刻字",
+    "credit": "unknown Uploaded by Kwamikagami at en.wikipedia",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ba%60alat.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "egypt-capital-img",
+    "path": "media/egypt/new-capital.webp",
+    "alt": "新行政首都",
+    "credit": "Mohamed Ouda",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iconic_Tower_Egypt(18-6-2023)(cropped).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "redsea-bloom-img",
+    "path": "media/photos/trichodesmium.webp",
+    "alt": "會讓海面變紅的藍綠藻 Trichodesmium",
+    "credit": "User:Wexcan",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichodesmium_bloom_off_Great_Barrier_Reef_2014-03-07_19-59.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "redsea-rift-img",
+    "path": "media/photos/red-sea-rift.webp",
+    "alt": "紅海裂谷",
+    "credit": "Razashah1",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ATJ_map_(color).jpg",
+    "kind": "illustration",
+    "essential": true
+  },
+  {
+    "id": "redsea-canal-img",
+    "path": "media/photos/pharaohs-canal.webp",
+    "alt": "法老運河",
+    "credit": "annie brocolie (original)",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Canal_of_the_Pharaohs_Map-en.svg",
+    "kind": "illustration",
+    "essential": true
+  },
+  {
+    "id": "redsea-berenice-img",
+    "path": "media/photos/berenice.webp",
+    "alt": "從太空看貝勒尼基古港所在的巴納斯角",
+    "credit": "US Government, damit frei verfuegbar",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baranis.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-minaret-img",
+    "path": "media/customs/islamic-cairo.webp",
+    "alt": "開羅老城的宣禮塔",
+    "credit": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Egypt-13A-061.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-football-img",
+    "path": "media/customs/cairo-stadium.webp",
+    "alt": "開羅國際體育場",
+    "credit": "w:User:Crosskimo",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorma_Cairo_Stadium.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-cat-img",
+    "path": "media/customs/cairo-cat.webp",
+    "alt": "開羅街頭的貓",
+    "credit": "Sara Adel Sayed",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Street_cat-_Cairo_-Egypt.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-cairo-night-img",
+    "path": "media/customs/cairo-night.webp",
+    "alt": "夜裡的開羅與尼羅河",
+    "credit": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egypt-2B-004_-_Cairo_at_Night_(2216557315).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-lake-nasser-img",
+    "path": "media/customs/lake-nasser.webp",
+    "alt": "淹沒努比亞故鄉的納瑟湖",
+    "credit": "Wikimedia Commons",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Nasser_Vista.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-nubian-music-img",
+    "path": "media/customs/nubian-music.webp",
+    "alt": "亞斯文的努比亞樂手",
+    "credit": "Mohammed Moussa",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nubian_Men_%CC%A0_Aswan.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-dakhla-img",
+    "path": "media/customs/dakhla.webp",
+    "alt": "綠洲裡的泥磚老村",
+    "credit": "Vyacheslav Argenberg",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dakhla_Oasis_view_(May_2007).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-bedouin-img",
+    "path": "media/customs/bedouin.webp",
+    "alt": "白沙漠營火上煮著的茶壺",
+    "credit": "Explore White Desert",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Campfire_kettle_at_night,_White_Desert,_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-gouna-img",
+    "path": "media/customs/el-gouna.webp",
+    "alt": "紅海岸的度假小鎮",
+    "credit": "Ahmed Eissa 424",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Gouna_,_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "khan-photo",
+    "path": "media/photos/khan-el-khalili.webp",
+    "alt": "開羅的哈利利市集",
+    "credit": "Heba otefy",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%A7%D9%86_%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%8A_1.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-karnak-colossus",
+    "path": "media/highlights/karnak-colossus.webp",
+    "alt": "卡納克第二塔門前的巨像",
+    "credit": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnak_Colossus_of_Pinedjem,_Pharaoh_of_XXI_Dynasty_(9794693456).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-karnak-fallen",
+    "path": "media/highlights/karnak-fallen.webp",
+    "alt": "卡納克倒在地上的方尖碑頂",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnak_Tempel_Obelisk_04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-karnak-scarab",
+    "path": "media/highlights/karnak-scarab.webp",
+    "alt": "卡納克聖湖邊的聖甲蟲像",
+    "credit": "Wouter Hagens",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karnak_temple_scarab_beetle_A.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "dam-lotus-photo",
+    "path": "media/photos/dam-lotus.webp",
+    "alt": "高壩旁像蓮花的蘇埃友誼紀念碑",
+    "credit": "Jorge Láscar from Melbourne, Australia",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_monument_of_Arab-Soviet_Friendship_(Lotus_Flower)_and_Aswan_High_Dam_(14284214847).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "khufu-casing-photo",
+    "path": "media/photos/khufu-casing.webp",
+    "alt": "胡夫金字塔底部殘存的外層石",
+    "credit": "Jon Bodsworth",
+    "license": "Copyrighted free use",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cheops_pyramid_02.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-anubis",
+    "path": "media/gem/anubis-shrine.webp",
+    "alt": "圖坦卡門墓的阿努比斯神龕",
+    "credit": "Jon Bodsworth",
+    "license": "Copyrighted free use",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tutankhamun_jackal.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "food-roz-bel-laban-img",
+    "path": "media/food/roz-bel-laban.webp",
+    "alt": "米布丁",
+    "credit": "Shivangisj",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-demotic-img",
+    "path": "media/writing/demotic.webp",
+    "alt": "世俗體文字",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demotic_papyrus_containing_two_payment_contracts_-_Museo_Egizio_Turin_S_6074_p04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-memnon-img",
+    "path": "media/writing/memnon-graffiti.webp",
+    "alt": "曼儂巨像腳上的古希臘文留言",
+    "credit": "Bioanthropologist1",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Greek_graffiti_(inset_image)_on_the_foot_off_the_ancient_Egyptian_Colossi_of_Memnon,_Egypt,_BCE_1350.tif",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-galabeya-img",
+    "path": "media/customs/galabeya.webp",
+    "alt": "穿長袍的埃及男人",
+    "credit": "Maureen Lunn",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jellabiya_Sudan2008.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-sugarcane-img",
+    "path": "media/customs/sugarcane.webp",
+    "alt": "路克索的甘蔗田",
+    "credit": "Hozyen",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvest_Sugar_Cane_5.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-shali-img",
+    "path": "media/customs/shali.webp",
+    "alt": "錫瓦的泥磚古城沙利",
+    "credit": "ولاء",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shali_Fortress002.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "esna-lock-photo",
+    "path": "media/photos/esna-lock.webp",
+    "alt": "伊斯納新船閘",
+    "credit": "Ovedc",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_New_Esna_lock_-_06.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-karnak-akhmenu",
+    "path": "media/highlights/karnak-akhmenu.webp",
+    "alt": "圖特摩斯三世節慶殿的柱子",
+    "credit": "turizm-art",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_Hall_of_Thutmose_III_at_Karnak_-_panoramio_(1610).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
     "id": "usurp-hatshepsut",
     "path": "media/photos/usurp-hatshepsut.webp",
     "alt": "哈特謝普蘇特祭殿：荷魯斯與賽特為她祝福，她的身影卻被鑿掉",

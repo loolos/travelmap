@@ -5,7 +5,7 @@
  * Only images not downloaded yet are fetched (re-fetching all of them trips the API rate limit
  * and can swap reviewed picks); set FETCH_ALL=1 to refresh everything.
  */
-import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 
@@ -15,24 +15,38 @@ const cfg = JSON.parse(readFileSync('scripts/commons-images.json', 'utf8')) as {
 const assetsPath = 'src/content/assets.json';
 const assets = JSON.parse(readFileSync(assetsPath, 'utf8')) as Record<string, unknown>[];
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const api = async (host: string, params: Record<string, string>) => {
   const url = `https://${host}/w/api.php?` + new URLSearchParams({ format: 'json', formatversion: '2', ...params });
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
-  return res.json();
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    // Wikimedia answers 429 when several branches fetch at once: wait and retry.
+    if (res.status === 429 && attempt < 5) {
+      await sleep(5000 * (attempt + 1));
+      continue;
+    }
+    if (!res.ok) throw new Error(`${res.status} ${url}`);
+    return res.json();
+  }
 };
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const strip = (html = '') => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution)/i;
+const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution|no restrictions|copyrighted free use)/i;
 
+// A downloaded image has a source URL (a map may be re-labelled kind 'illustration').
+// To re-pick one, delete its file under public/.
 const fetchAll = process.env.FETCH_ALL === '1';
-const have = (e: Entry) => assets.some((a) => a.id === e.assetId && a.path === e.dest && a.kind === 'photo') && existsSync(join('public', e.dest));
+const have = (e: Entry) =>
+  existsSync(join('public', e.dest)) && assets.some((a) => a.id === e.assetId && a.path === e.dest && a.sourceUrl);
 
 let failures = 0;
+let skipped = 0;
 for (const e of cfg.images) {
-  if (!fetchAll && have(e)) continue;
+  if (!fetchAll && have(e)) {
+    skipped++;
+    continue;
+  }
   try {
-    await sleep(250); // stay under the Wikimedia API rate limit
+    await sleep(600); // stay under the Wikimedia API rate limit
     let file: string | undefined = e.file?.replace(/^File:/, '');
     if (file) {
       // exact Commons file name given
@@ -88,4 +102,5 @@ for (const e of cfg.images) {
   }
 }
 writeFileSync(assetsPath, JSON.stringify(assets, null, 2) + '\n');
+console.log(`${skipped} image(s) already present, skipped.`);
 if (failures) console.warn(`${failures} image(s) kept their previous version.`);

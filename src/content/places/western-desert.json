@@ -257,7 +257,8 @@
       {
         "id": "camp-milkyway",
         "text": "橫跨天空的淡白色銀河",
-        "hint": "等眼睛適應黑暗 15 分鐘，關掉手電筒再抬頭看。"
+        "hint": "等眼睛適應黑暗 15 分鐘，關掉手電筒再抬頭看。",
+        "assetId": "milkyway-photo"
       }
     ],
     "noteIds": [
