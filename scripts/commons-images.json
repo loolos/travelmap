@@ -1478,31 +1478,10 @@
     },
     {
       "assetId": "market-scarab-img",
-      "file": "Egyptian_-_Scarab_-_Walters_42364_-_Right.jpg",
+      "file": "Egyptian_-_Scarab_-_Walters_42364_-_Top.jpg",
       "dest": "media/market/scarab.webp",
       "alt": "石雕聖甲蟲（紀念品仿的就是這種造型）",
       "width": 800
-    },
-    {
-      "assetId": "cand-scarf-0",
-      "file": "Touristenbazar_in_Luxor_(1995,_880x625).jpg",
-      "dest": "media/cand/scarf-0.webp",
-      "alt": "cand",
-      "width": 1280
-    },
-    {
-      "assetId": "cand-scarf-1",
-      "file": "Market,_Shopping_street,_Aswan,_Egypt.jpg",
-      "dest": "media/cand/scarf-1.webp",
-      "alt": "cand",
-      "width": 1280
-    },
-    {
-      "assetId": "cand-scarf-2",
-      "file": "Shopping_in_the_spotlight_(Cairo).jpg",
-      "dest": "media/cand/scarf-2.webp",
-      "alt": "cand",
-      "width": 1280
     }
   ]
 }

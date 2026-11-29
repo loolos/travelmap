@@ -2196,42 +2196,12 @@
     "essential": true
   },
   {
-    "id": "market-scarab-img",
-    "path": "media/market/scarab.webp",
-    "alt": "石雕聖甲蟲（紀念品仿的就是這種造型）",
-    "credit": "Anonymous (Egypt)Unknown author",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Scarab_-_Walters_42364_-_Right.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "cand-scarf-0",
-    "path": "media/cand/scarf-0.webp",
-    "alt": "cand",
-    "credit": "Wikimedia Commons",
-    "license": "CC BY-SA 2.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Touristenbazar_in_Luxor_(1995,_880x625).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "cand-scarf-1",
-    "path": "media/cand/scarf-1.webp",
-    "alt": "cand",
+    "id": "market-scarf-img",
+    "path": "media/market/scarf.webp",
+    "alt": "亞斯文市集掛滿圍巾和布料（原照片裁切）",
     "credit": "Vyacheslav Argenberg",
     "license": "CC BY 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Market,_Shopping_street,_Aswan,_Egypt.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "cand-scarf-2",
-    "path": "media/cand/scarf-2.webp",
-    "alt": "cand",
-    "credit": "Frank Schulenburg",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shopping_in_the_spotlight_(Cairo).jpg",
     "kind": "photo",
     "essential": true
   }
