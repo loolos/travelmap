@@ -1534,15 +1534,5 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Moment_Carter_Opens_the_Shrine.jpg",
     "kind": "photo",
     "essential": true
-  },
-  {
-    "id": "tut-photo-coffin",
-    "path": "media/photos/tut-photo-coffin.webp",
-    "alt": "卡特在清理圖坦卡門的純金棺",
-    "credit": "Andy Altmann is the creator of the stamp, UK Crown is the author of the QEII silhouette(published prior to 1966); underlying photo File:Tuts Tomb Opened.JPG taken by Harry Burton and published 1925",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Examining_the_innermost_coffin_2022_stamp.jpg",
-    "kind": "photo",
-    "essential": true
   }
 ]

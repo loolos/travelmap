@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { assetById, assetUrl } from '../data/content';
 
 /** 「實景照片」: real photos of what an interaction's diagram shows, behind a toggle so the diagram stays first. */
-export function ActivityPhotos({ ids }: { ids: string[] }) {
+export function ActivityPhotos({ ids, label = '實景照片' }: { ids: string[]; label?: string }) {
   const [open, setOpen] = useState(false);
   const photos = ids.map((id) => assetById.get(id)).filter((a) => a && assetUrl(a.id));
   if (!photos.length) return null;
@@ -22,7 +22,7 @@ export function ActivityPhotos({ ids }: { ids: string[] }) {
           color: 'var(--ink)',
         }}
       >
-        📷 {open ? '收起實景照片' : '實景照片'}
+        📷 {open ? `收起${label}` : label}
       </button>
       {open && (
         <div style={{ display: 'grid', gap: 10, marginTop: 10 }}>

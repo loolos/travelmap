@@ -3,7 +3,7 @@
  * converts it to WebP (≤1280px, ~200 KB) and records author/licence in src/content/assets.json.
  * Needs internet access to *.wikipedia.org / *.wikimedia.org (runs in GitHub Actions).
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 
@@ -24,7 +24,11 @@ const strip = (html = '') => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').t
 const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution)/i;
 
 let failures = 0;
+// Only fetch what is missing (set FETCH_ALL=1 to refresh everything): re-downloading the
+// whole list each run trips Wikimedia's rate limit (HTTP 429). To re-pick an image, delete its file.
+const all = process.env.FETCH_ALL === '1';
 for (const e of cfg.images) {
+  if (!all && existsSync(join('public', e.dest)) && assets.some((a) => a.id === e.assetId && a.path === e.dest)) continue;
   try {
     await sleep(250); // stay under the Wikimedia API rate limit
     let file: string | undefined = e.file?.replace(/^File:/, '');
