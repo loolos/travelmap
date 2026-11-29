@@ -1974,5 +1974,95 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "wr-demotic-img",
+    "path": "media/writing/demotic.webp",
+    "alt": "世俗體文字",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demotic_papyrus_containing_two_payment_contracts_-_Museo_Egizio_Turin_S_6074_p04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "wr-memnon-img",
+    "path": "media/writing/memnon-graffiti.webp",
+    "alt": "曼儂巨像腿上的古希臘、羅馬留言",
+    "credit": "Bioanthropologist1",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Greek_graffiti_(inset_image)_on_the_foot_off_the_ancient_Egyptian_Colossi_of_Memnon,_Egypt,_BCE_1350.tif",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-galabeya-img",
+    "path": "media/customs/galabeya.webp",
+    "alt": "穿長袍的埃及男人",
+    "credit": "Maureen Lunn",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jellabiya_Sudan2008.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-sugarcane-img",
+    "path": "media/customs/sugarcane.webp",
+    "alt": "路克索的甘蔗田",
+    "credit": "Hozyen",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvest_Sugar_Cane_5.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "cu-shali-img",
+    "path": "media/customs/shali.webp",
+    "alt": "錫瓦的泥磚古城沙利",
+    "credit": "ولاء",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shali_Fortress002.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "esna-lock-photo",
+    "path": "media/photos/esna-lock.webp",
+    "alt": "伊斯納船閘裡的遊輪",
+    "credit": "Ovedc",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_New_Esna_lock_-_06.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "edfu-myth-photo",
+    "path": "media/photos/edfu-myth.webp",
+    "alt": "艾德夫神殿：荷魯斯用魚叉刺河馬（賽特）",
+    "credit": "Rémih",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edfu36.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-karnak-rams",
+    "path": "media/highlights/karnak-rams.webp",
+    "alt": "卡納克的公羊頭人面獅身像",
+    "credit": "Underwood &amp; Underwood 1896",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Excavating_the_famous_Avenue_of_the_Rams,_S.E._of_Temple_of_Karnak,_Thebes,_Egypt_(Underwood_%26_Underwood_1896).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-karnak-akhmenu",
+    "path": "media/highlights/karnak-akhmenu.webp",
+    "alt": "圖特摩斯三世的節慶殿",
+    "credit": "turizm-art",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_Hall_of_Thutmose_III_at_Karnak_-_panoramio_(1610).jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
