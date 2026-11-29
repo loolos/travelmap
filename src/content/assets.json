@@ -1544,5 +1544,15 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ramses_Ii_at_Luxor_temple.JPG",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "usurp-talatat",
+    "path": "media/photos/usurp-talatat.webp",
+    "alt": "卡納克阿頓神殿的塔拉塔特小石塊，上面是王后娜芙蒂蒂",
+    "credit": "ArchaiOptix",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Talatat_block_with_relief_showing_Nefertiti_from_the_temple_of_Aton_at_Karnak.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
