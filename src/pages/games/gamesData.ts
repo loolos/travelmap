@@ -12,3 +12,6 @@ export const games: GameInfo[] = [
   { id: 'maat', icon: '🪶', name: '心臟秤羽毛', tag: '答錯，心就變重', terms: ['quiz', '問答', '審判', '瑪亞特', '阿米特', 'maat'] },
   { id: 'senet', icon: '🎲', name: '塞尼特棋', tag: '和電腦下一盤法老的棋', terms: ['senet', '棋', '桌遊', 'board game'] },
 ];
+
+/** Place interactions that play like games: listed under 遊戲 too (they stay under 互動). */
+export const gameActivityIds = ['market-bargain', 'mummy-order', 'name-erase', 'tut-dig', 'esna-lock-sim', 'felucca-wind'];
