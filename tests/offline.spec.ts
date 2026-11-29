@@ -292,6 +292,8 @@ test('tutankhamun dig finds the tomb, peeks in by candlelight and opens it to th
   await expect(page.getByText(/線索！/)).toBeVisible();
   await page.getByRole('button', { name: /工人小屋遺跡/ }).click();
   await expect(page.getByText(/找到了！/)).toBeVisible();
+  await page.getByRole('button', { name: '📷 當年照片' }).click();
+  await expect(page.getByRole('img', { name: /卡納馮勳爵、女兒伊芙琳與卡特/ })).toBeVisible();
   await page.getByRole('button', { name: /下一步：燭光/ }).click();
   const ante = page.getByRole('img', { name: /前室/ });
   const box = (await ante.boundingBox())!;

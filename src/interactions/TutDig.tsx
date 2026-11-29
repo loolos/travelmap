@@ -19,10 +19,10 @@ const ACTS = ['挖掘', '燭光', '開棺'] as const;
 const THEN = '當年照片';
 const ACT_PHOTOS = {
   dig: ['tut-photo-entrance'],
-  candle: ['tut-photo-chariots', 'tut-photo-ante', 'tut-photo-guardians'],
+  candle: ['tut-photo-chariots', 'tut-photo-ante'],
 } as const;
 const LAYER_PHOTOS: Record<Layer['kind'], string[]> = {
-  wall: ['tut-photo-guardians'],
+  wall: [],
   shrine: ['tut-photo-shrine'],
   sarcophagus: ['tut-photo-shrine'],
   coffin: ['tut-photo-coffin'],

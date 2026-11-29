@@ -1088,24 +1088,10 @@
       "width": 900
     },
     {
-      "assetId": "tut-cand-g1",
-      "search": "Tutankhamun tomb photographs statue sealed doorway",
-      "dest": "media/photos/tut-cand-g1.webp",
-      "alt": "候選",
-      "width": 900
-    },
-    {
-      "assetId": "tut-cand-g2",
-      "search": "Tutankhamun ka statue guardian antechamber 1922",
-      "dest": "media/photos/tut-cand-g2.webp",
-      "alt": "候選",
-      "width": 900
-    },
-    {
-      "assetId": "tut-cand-e1",
-      "search": "Carter Carnarvon tomb Tutankhamun steps 1922",
-      "dest": "media/photos/tut-cand-e1.webp",
-      "alt": "候選",
+      "assetId": "tut-photo-entrance",
+      "file": "Howard_Carter,_Lord_Carnarvon_and_Lady_Evelyn_Herbert_at_Tutankhamen's_tomb_(cropped).jpg",
+      "dest": "media/photos/tut-photo-entrance.webp",
+      "alt": "1922 年在墓口：卡納馮勳爵、女兒伊芙琳與卡特",
       "width": 900
     }
   ]
