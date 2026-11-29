@@ -3,7 +3,7 @@
  * converts it to WebP (≤1280px, ~200 KB) and records author/licence in src/content/assets.json.
  * Needs internet access to *.wikipedia.org / *.wikimedia.org (runs in GitHub Actions).
  */
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 
@@ -23,8 +23,20 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const strip = (html = '') => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const FREE = /^(cc0|cc[ -]by|public domain|pd|cc-by-sa|attribution)/i;
 
+// Only fetch images that are new (no file or no credit yet), so a later change to an
+// article's lead image never silently swaps a picture that was already reviewed.
+// To re-pick one, delete its file under public/ (or run with REFETCH=1 to redo all).
+const refetch = process.env.REFETCH === '1';
+const have = (e: Entry) =>
+  existsSync(join('public', e.dest)) && assets.some((a) => a.id === e.assetId && a.path === e.dest && a.sourceUrl);
+
 let failures = 0;
+let skipped = 0;
 for (const e of cfg.images) {
+  if (!refetch && have(e)) {
+    skipped++;
+    continue;
+  }
   try {
     await sleep(250); // stay under the Wikimedia API rate limit
     let file: string | undefined = e.file?.replace(/^File:/, '');
@@ -82,4 +94,5 @@ for (const e of cfg.images) {
   }
 }
 writeFileSync(assetsPath, JSON.stringify(assets, null, 2) + '\n');
+console.log(`${skipped} image(s) already present, skipped.`);
 if (failures) console.warn(`${failures} image(s) kept their previous version.`);
