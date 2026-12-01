@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { lives } from './livesData';
+import { lives, type Life } from './livesData';
 import { lifeLinks } from './livesIndex';
 import { resolveDayLink } from './dayLinks';
 import { eras } from '../data/content';
-import { endingFor, START, type StatKey } from '../games/lives';
+import { choose, endingFor, isOver, newLife, next, type LifeState, type StatKey } from '../games/lives';
 import { buildNavIndex, matches } from '../app/navIndex';
 
 describe('三個埃及人的一生', () => {
@@ -30,31 +30,56 @@ describe('三個埃及人的一生', () => {
     }
   });
   it('uses unique ids and has a fallback ending', () => {
-    const ids = lives.flatMap((l) => [...l.slots.flat().map((e) => e.id), ...l.endings.map((e) => e.id)]);
+    const ids = lives.flatMap((l) => [...l.slots.flat().map((e) => e.id), ...l.endings.map((e) => e.id), l.fails.food.id, l.fails.family.id]);
     expect(new Set(ids).size).toBe(ids.length);
     for (const l of lives) {
       const last = l.endings[l.endings.length - 1];
       expect(last.flag ?? last.min ?? last.max).toBeUndefined();
+      for (const ev of l.slots.flat()) for (const c of ev.choices) if (c.risk) expect(c.risk.chance).toBeLessThanOrEqual(0.5);
     }
   });
-  it('every ending can be reached by some sequence of choices', () => {
-    for (const l of lives) {
-      const reached = new Set<string>();
-      // Random walks over choices and alternatives are enough to cover these small trees.
-      let seed = 1;
-      const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-      for (let run = 0; run < 3000; run++) {
-        const stats = { ...START };
-        const flags: string[] = [];
-        for (const slot of l.slots) {
-          const ev = slot[Math.floor(rnd() * slot.length)];
-          const c = ev.choices[Math.floor(rnd() * ev.choices.length)];
-          for (const [k, v] of Object.entries(c.effects ?? {})) stats[k as StatKey] = Math.min(5, Math.max(1, stats[k as StatKey] + v));
-          if (c.flag) flags.push(c.flag);
-        }
-        reached.add(endingFor(l.endings, { stats, flags }).id);
+  it('is neither too easy nor too hard, and every ending can happen', () => {
+    let seed = 1;
+    const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    type Ev = Life['slots'][number][number];
+    const random = (_s: LifeState, ev: Ev) => Math.floor(rnd() * ev.choices.length);
+    // A careful player keeps 🍞 and ❤️ up, counting the risks.
+    const careful = (s: LifeState, ev: Ev) => {
+      const score = (k: number) => {
+        const c = ev.choices[k];
+        const st = { ...s.stats };
+        for (const eff of [ev.pressure ?? {}, c.effects ?? {}]) for (const [key, v] of Object.entries(eff)) st[key as StatKey] += v;
+        const risk = Object.values(c.risk?.effects ?? {}).reduce((a, v) => a + v * c.risk!.chance, 0);
+        return Math.min(st.food, st.family) * 10 + risk * 6 + st.wish;
+      };
+      return ev.choices.map((_, k) => k).reduce((a, b) => (score(b) > score(a) ? b : a));
+    };
+    const play = (l: Life, pick: (s: LifeState, ev: Ev) => number) => {
+      let s = newLife(l.slots.map((x) => x.length), rnd);
+      while (!isOver(s, l.slots.length)) {
+        const ev = l.slots[s.i][s.picks[s.i]];
+        const k = pick(s, ev);
+        s = next(choose(s, k, ev.choices[k], ev.pressure, rnd));
       }
-      expect([...reached].sort(), l.id).toEqual(l.endings.map((e) => e.id).sort());
+      return { failed: !!s.failed, ending: endingFor(l.endings, s, l.fails).id };
+    };
+    for (const l of lives) {
+      const N = 3000;
+      const reached = new Set<string>();
+      let fail = 0;
+      for (let r = 0; r < N; r++) {
+        const g = play(l, random);
+        reached.add(g.ending);
+        if (g.failed) fail++;
+      }
+      expect([...reached].sort(), l.id).toEqual([...l.endings, l.fails.food, l.fails.family].map((e) => e.id).sort());
+      // Picking at random fails often enough to matter…
+      expect(fail / N, `${l.id} random`).toBeGreaterThan(0.2);
+      expect(fail / N, `${l.id} random`).toBeLessThan(0.6);
+      // …but a careful player almost always makes it.
+      let carefulFail = 0;
+      for (let r = 0; r < 500; r++) if (play(l, careful).failed) carefulFail++;
+      expect(carefulFail / 500, `${l.id} careful`).toBeLessThan(0.05);
     }
   });
   it('matches the small link index and real timeline eras', () => {
