@@ -191,3 +191,39 @@
   opacity: 0.4;
   cursor: default;
 }
+
+.more {
+  font-size: 14px;
+}
+.more summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  color: var(--lapis);
+  font-weight: 600;
+}
+.more p,
+.more ol {
+  margin: 6px 0 0;
+  line-height: 1.6;
+}
+.more ol {
+  padding-left: 1.4em;
+}
+.more li + li {
+  margin-top: 4px;
+}
+.chain {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: var(--panel-2);
+  font-weight: 600;
+}
+.more summary::before {
+  content: '▸';
+  margin-right: 6px;
+}
+.more[open] summary::before {
+  content: '▾';
+}
