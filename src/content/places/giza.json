@@ -82,7 +82,7 @@
     "id": "giza-khufu",
     "nameZh": "胡夫金字塔",
     "nameEn": "Great Pyramid of Khufu",
-    "shortName": "胡夫",
+    "shortName": "胡夫金字塔",
     "major": true,
     "aliases": [
       "大金字塔",
@@ -178,7 +178,7 @@
       },
       {
         "id": "khufu-boat",
-        "name": "太陽船",
+        "name": "胡夫太陽船",
         "icon": "🚣",
         "text": "1954 年在金字塔南側的坑裡，發現一艘拆成 1,224 片的雪松木船，組裝後長約 43 公尺，現在移到大埃及博物館展示。",
         "assetId": "hl-khufu-ship"
@@ -194,7 +194,7 @@
     "id": "giza-khafre",
     "nameZh": "卡夫拉金字塔",
     "nameEn": "Pyramid of Khafre",
-    "shortName": "卡夫拉",
+    "shortName": "卡夫拉金字塔",
     "aliases": [
       "哈夫拉金字塔",
       "Chephren"
@@ -256,7 +256,7 @@
     "id": "giza-menkaure",
     "nameZh": "孟卡拉金字塔",
     "nameEn": "Pyramid of Menkaure",
-    "shortName": "孟卡拉",
+    "shortName": "孟卡拉金字塔",
     "aliases": [
       "門卡拉金字塔",
       "Mycerinus"
@@ -319,7 +319,7 @@
     "id": "giza-sphinx",
     "nameZh": "人面獅身像",
     "nameEn": "Great Sphinx of Giza",
-    "shortName": "人面獅身",
+    "shortName": "人面獅身像",
     "aliases": [
       "獅身人面像",
       "Sphinx"

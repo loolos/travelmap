@@ -79,7 +79,7 @@
     "id": "citadel",
     "nameZh": "薩拉丁城堡",
     "nameEn": "Citadel of Saladin",
-    "shortName": "城堡",
+    "shortName": "薩拉丁城堡",
     "aliases": [
       "開羅城堡"
     ],
@@ -130,7 +130,7 @@
     "id": "muhammad-ali-mosque",
     "nameZh": "穆罕默德·阿里清真寺",
     "nameEn": "Mosque of Muhammad Ali",
-    "shortName": "清真寺",
+    "shortName": "阿里清真寺",
     "aliases": [
       "雪花石膏清真寺",
       "Alabaster Mosque"

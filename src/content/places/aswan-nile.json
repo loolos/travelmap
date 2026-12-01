@@ -78,7 +78,7 @@
     "id": "aswan-high-dam",
     "nameZh": "亞斯文大水壩",
     "nameEn": "Aswan High Dam",
-    "shortName": "大水壩",
+    "shortName": "亞斯文大水壩",
     "regionId": "aswan-nile",
     "kind": "water",
     "coordinates": {
@@ -136,7 +136,7 @@
     "id": "felucca",
     "nameZh": "三角風帆船",
     "nameEn": "Felucca",
-    "shortName": "風帆船",
+    "shortName": "三角風帆船",
     "regionId": "aswan-nile",
     "kind": "water",
     "coordinates": {
@@ -179,7 +179,7 @@
     "id": "abu-simbel",
     "nameZh": "阿布辛貝神殿",
     "nameEn": "Abu Simbel",
-    "shortName": "阿布辛貝",
+    "shortName": "阿布辛貝神殿",
     "aliases": [
       "阿布辛拜勒"
     ],
@@ -285,7 +285,7 @@
       },
       {
         "id": "as-nefertari",
-        "name": "小神殿",
+        "name": "奈菲爾塔利神殿",
         "icon": "👸",
         "text": "奈菲爾塔利的神殿正面有六尊立像，四尊國王、兩尊王后，而且王后和國王一樣高，在古埃及很少見。",
         "assetId": "hl-as-nefertari"
@@ -300,7 +300,7 @@
     "id": "kom-ombo",
     "nameZh": "孔翁波神殿",
     "nameEn": "Temple of Kom Ombo",
-    "shortName": "孔翁波",
+    "shortName": "孔翁波神殿",
     "aliases": [
       "康翁波"
     ],
@@ -381,7 +381,7 @@
     "id": "crocodile-museum",
     "nameZh": "鱷魚木乃伊博物館",
     "nameEn": "Crocodile Museum",
-    "shortName": "鱷魚博物館",
+    "shortName": "鱷魚木乃伊博物館",
     "regionId": "aswan-nile",
     "kind": "museum",
     "coordinates": {
@@ -440,7 +440,7 @@
     "id": "edfu",
     "nameZh": "艾德夫神殿",
     "nameEn": "Temple of Edfu",
-    "shortName": "艾德夫",
+    "shortName": "艾德夫神殿",
     "aliases": [
       "埃德夫"
     ],
@@ -562,7 +562,7 @@
     "id": "esna-lock",
     "nameZh": "伊斯納水閘",
     "nameEn": "Esna Lock",
-    "shortName": "伊斯納",
+    "shortName": "伊斯納水閘",
     "regionId": "aswan-nile",
     "kind": "water",
     "coordinates": {
