@@ -39,6 +39,9 @@ export function DayPage() {
       <div>
         <p className={styles.lead}>選一個身分，過一天三千年前的生活</p>
         <RoleGrid />
+        <p className={styles.lead} style={{ marginTop: 14 }}>
+          想自己做選擇、過完一生？<Link to="/games/lives">🎭 三個埃及人的一生</Link>
+        </p>
       </div>
     );
   return <RoleDay key={role.id} role={role} />;

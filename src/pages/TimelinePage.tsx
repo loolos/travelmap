@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { eras, places, sourceById } from '../data/content';
 import { eraForYear, formatSpan, formatYear } from '../data/eras';
 import { EraMap } from '../timeline/EraMap';
+import { lifeByEra } from './livesIndex';
 import styles from './TimelinePage.module.css';
 
 /** 埃及歷史時間線: one row per era; tap to see rulers, capital, territory and the places built then. */
@@ -75,6 +76,13 @@ export function TimelinePage() {
                         ))}
                       </ul>
                     </>
+                  )}
+                  {lifeByEra.has(e.id) && (
+                    <p>
+                      <Link to={`/games/lives?who=${lifeByEra.get(e.id)!.id}`}>
+                        🎭 {lifeByEra.get(e.id)!.name}的一生：當時普通人怎麼過日子
+                      </Link>
+                    </p>
                   )}
                   <p className={styles.src}>
                     來源：

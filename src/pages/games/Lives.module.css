@@ -1,0 +1,131 @@
+.scene {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+  background: var(--panel-2);
+}
+.sun {
+  transition:
+    cx 0.6s ease,
+    cy 0.6s ease;
+}
+.meters {
+  list-style: none;
+  margin: 8px 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.meter {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 4px;
+  padding: 6px 4px;
+  border-radius: 10px;
+  background: var(--panel-2);
+  font-size: 14px;
+}
+.meterName {
+  font-size: 12px;
+  color: var(--muted);
+}
+.pips {
+  display: flex;
+  gap: 3px;
+  width: 100%;
+  justify-content: center;
+}
+.pip,
+.pipOn {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+}
+.pipOn {
+  background: var(--gold);
+}
+.up,
+.down {
+  position: absolute;
+  top: -6px;
+  right: 4px;
+  padding: 0 6px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #fff;
+  animation: pop 0.4s ease;
+}
+.up {
+  background: #3c8a5f;
+}
+.down {
+  background: #a33b2f;
+}
+@keyframes pop {
+  from {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+}
+.card {
+  margin-top: 6px;
+}
+.intro {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.when {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+}
+.evTitle {
+  margin: 2px 0 4px;
+  font-size: 19px;
+}
+.text {
+  margin: 0 0 10px;
+}
+.picked {
+  border-color: var(--lapis);
+  box-shadow: 0 0 0 2px var(--lapis) inset;
+}
+.fact {
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+  background: #fff;
+  font-size: 14px;
+}
+.fact p {
+  margin: 0 0 6px;
+}
+.endings {
+  list-style: none;
+  margin: 10px 0 4px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.got,
+.locked {
+  padding: 4px 10px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.locked {
+  color: var(--muted);
+}
