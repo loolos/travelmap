@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { STAT_MAX, choose, endingFor, isOver, newLife, next, type LifeState, type StatKey } from '../../games/lives';
+import { STAT_MAX, VITAL, choose, endingFor, isOver, newLife, next, type LifeState, type StatKey, type Stats } from '../../games/lives';
 import { lifeById, lives, type Backdrop, type Life } from '../livesData';
 import { resolveDayLink } from '../dayLinks';
 import pages from '../Pages.module.css';
@@ -99,7 +99,13 @@ function LifeScene({ life, icon, age, p }: { life: Life; icon: string; age: stri
   );
 }
 
+const allEndings = (l: Life) => [...l.endings, l.fails.food, l.fails.family];
+
 const STAT_ICON: Record<StatKey, string> = { food: '🍞', family: '❤️', wish: '⭐' };
+
+function fmt(p: Partial<Stats>) {
+  return (Object.keys(p) as StatKey[]).map((k) => `${STAT_ICON[k]}${p[k]! > 0 ? '+' : '−'}${Math.abs(p[k]!)}`).join(' ');
+}
 
 function Meters({ life, s }: { life: Life; s: LifeState }) {
   const names: Record<StatKey, string> = { food: '溫飽', family: '家人', wish: life.wish };
@@ -108,7 +114,7 @@ function Meters({ life, s }: { life: Life; s: LifeState }) {
       {(['food', 'family', 'wish'] as StatKey[]).map((k) => {
         const d = s.delta[k];
         return (
-          <li key={k} className={ls.meter} aria-label={`${names[k]} ${s.stats[k]} / ${STAT_MAX}`}>
+          <li key={k} className={`${ls.meter} ${VITAL.includes(k) && s.stats[k] <= 1 ? ls.danger : ''}`} aria-label={`${names[k]} ${s.stats[k]} / ${STAT_MAX}`}>
             <span aria-hidden="true">{STAT_ICON[k]}</span>
             <span className={ls.meterName}>{names[k]}</span>
             <span className={ls.pips} aria-hidden="true">
@@ -132,7 +138,8 @@ function Picker() {
       <p className={styles.lead}>選一個人，替這個人做選擇，過完一生</p>
       <ul className={styles.hubGrid}>
         {lives.map((l) => {
-          const got = l.endings.filter((e) => seen.includes(e.id)).length;
+          const all = allEndings(l);
+          const got = all.filter((e) => seen.includes(e.id)).length;
           return (
             <li key={l.id}>
               <Link to={`/games/lives?who=${l.id}`} className={styles.hubTile}>
@@ -143,7 +150,7 @@ function Picker() {
                   {l.name}
                   <span className={styles.tag}>
                     {l.tag} · {l.years}
-                    {got > 0 && ` · 結局 ${got}/${l.endings.length}`}
+                    {got > 0 && ` · 結局 ${got}/${all.length}`}
                   </span>
                 </span>
               </Link>
@@ -155,7 +162,9 @@ function Picker() {
         <summary>怎麼玩</summary>
         <ul>
           <li>每個人一生有 10 件事，每次從 2～3 個選項裡選一個。</li>
-          <li>🍞 溫飽、❤️ 家人、⭐ 心願會跟著選擇變化，最後決定結局。沒有失敗，每種一生都是一種活法。</li>
+          <li>🍞 溫飽、❤️ 家人、⭐ 心願會跟著選擇變化，最後決定結局。</li>
+          <li>⚠️ 有些年頭日子難過，不管選什麼都會扣數值。有些選項要碰運氣。</li>
+          <li>🍞 或 ❤️ 掉到 0，這一生就提早結束。⭐ 歸零不會結束，只是少了點盼頭。</li>
           <li>人物是虛構的；有 📜 史實 的地方是真實歷史，點開可看出處。</li>
           <li>有些事件每次玩會不一樣，結局也可以收集。</li>
           <li>
@@ -176,7 +185,7 @@ function Play({ life }: { life: Life }) {
   const n = life.slots.length;
   const over = isOver(s, n);
   const ev = over ? undefined : life.slots[s.i][s.picks[s.i]];
-  const ending = over ? endingFor(life.endings, s) : undefined;
+  const ending = over ? endingFor(life.endings, s, life.fails) : undefined;
 
   const restart = () => {
     setS(newLife(sizes));
@@ -187,7 +196,7 @@ function Play({ life }: { life: Life }) {
     setS(ns);
     setFact(false);
     if (isOver(ns, n)) {
-      const e = endingFor(life.endings, ns);
+      const e = endingFor(life.endings, ns, life.fails);
       if (!seen.includes(e.id)) {
         const v = [...seen, e.id];
         setSeen(v);
@@ -210,7 +219,7 @@ function Play({ life }: { life: Life }) {
         </span>
       </div>
 
-      <LifeScene life={life} icon={ev?.icon ?? ending!.icon} age={ev?.age ?? '晚年'} p={over ? 1 : s.i / (n - 1)} />
+      <LifeScene life={life} icon={ev?.icon ?? ending!.icon} age={ev?.age ?? (s.failed ? life.slots[s.i][s.picks[s.i]].age : '晚年')} p={over ? 1 : s.i / (n - 1)} />
       <Meters life={life} s={s} />
 
       {ev && (
@@ -219,6 +228,7 @@ function Play({ life }: { life: Life }) {
           <p className={ls.when}>{ev.year}</p>
           <h3 className={ls.evTitle}>{ev.title}</h3>
           <p className={ls.text}>{ev.text}</p>
+          {ev.pressure && <p className={ls.pressure}>⚠️ 這段日子不好過：{fmt(ev.pressure)}</p>}
           <div className={styles.options}>
             {ev.choices.map((c, k) => {
               const done = s.chosen !== null;
@@ -229,7 +239,7 @@ function Play({ life }: { life: Life }) {
                   className={`${styles.option} ${done && k === s.chosen ? ls.picked : ''}`}
                   disabled={done && k !== s.chosen}
                   aria-pressed={done ? k === s.chosen : undefined}
-                  onClick={() => setS(choose(s, k, c))}
+                  onClick={() => setS(choose(s, k, c, ev.pressure))}
                 >
                   {c.label}
                 </button>
@@ -239,6 +249,8 @@ function Play({ life }: { life: Life }) {
           {s.chosen !== null && (
             <>
               <p className={styles.note}>{ev.choices[s.chosen].result}</p>
+              {s.mishap && <p className={ls.mishap}>😣 {ev.choices[s.chosen].risk!.text}</p>}
+              {s.failed && <p className={ls.mishap}>{s.failed === 'food' ? '🍞 溫飽' : '❤️ 家人'}歸零了……</p>}
               {fact && ev.fact && (
                 <div className={ls.fact}>
                   <p>{ev.fact.text}</p>
@@ -277,7 +289,7 @@ function Play({ life }: { life: Life }) {
                 })}
                 <span style={{ flex: 1 }} />
                 <button type="button" className={pages.primary} onClick={advance}>
-                  {s.i + 1 >= n ? '看結局 ▶' : '下一件事 ▶'}
+                  {s.failed || s.i + 1 >= n ? '看結局 ▶' : '下一件事 ▶'}
                 </button>
               </div>
             </>
@@ -288,12 +300,13 @@ function Play({ life }: { life: Life }) {
       {ending && (
         <div className={styles.result} aria-live="polite">
           <p className={styles.big}>{ending.icon}</p>
+          {s.failed && <p className={pages.small}>這一生提早結束了</p>}
           <p>
             <strong>{ending.title}</strong>
           </p>
           <p>{ending.text}</p>
           <ul className={ls.endings} aria-label="這個人的結局">
-            {life.endings.map((e) => (
+            {allEndings(life).map((e) => (
               <li key={e.id} className={seen.includes(e.id) ? ls.got : ls.locked} title={seen.includes(e.id) ? e.title : '還沒遇到'}>
                 {seen.includes(e.id) ? `${e.icon} ${e.title}` : '❔'}
               </li>

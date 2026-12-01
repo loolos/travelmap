@@ -1,5 +1,5 @@
 /** 三個埃及人的一生: three fictional commoners living through real events. Only the real history is marked (📜 史實 + sources). */
-import type { Choice, Ending } from '../games/lives';
+import type { Choice, Ending, Stats } from '../games/lives';
 import type { DayLink } from './dayData';
 
 export interface LifeSource {
@@ -18,6 +18,8 @@ export interface LifeEvent {
   title: string;
   /** The situation (≤ 60 字). */
   text: string;
+  /** Hard times that land whatever is chosen (shown up front so the player can plan). */
+  pressure?: Partial<Stats>;
   choices: Choice[];
   /** The real history behind the event. */
   fact?: { text: string; sources: LifeSource[] };
@@ -43,6 +45,8 @@ export interface Life {
   /** Each slot is one event; a slot with several alternatives draws one at random each playthrough. */
   slots: LifeEvent[][];
   endings: Ending[];
+  /** The life ends early when 🍞 or ❤️ hits zero. */
+  fails: { food: Ending; family: Ending };
 }
 
 const W = (t: string) => `https://en.wikipedia.org/wiki/${t}`;
@@ -66,6 +70,7 @@ const kai: Life = {
         icon: '📜',
         title: '村長點了我的名字',
         text: '尼羅河漲水，田都淹了。村長說：今年輪到你，去吉薩幫國王蓋金字塔。',
+        pressure: { family: -1 },
         choices: [
           { label: '興奮地出發', result: '第一次離開村子，船順著河往南，看到遠方一座白色的山正在長高。', effects: { wish: 1 } },
           { label: '帶上媽媽的護身符', result: '媽媽把一個小小的荷魯斯之眼綁在你手上，叫你平安回來。', effects: { family: 1 } },
@@ -126,6 +131,7 @@ const kai: Life = {
         icon: '⛵',
         title: '上了梅勒的船',
         text: '你被調去督察梅勒的船隊，從對岸的圖拉採石場，把白石灰岩運到吉薩。',
+        pressure: { food: -1 },
         choices: [
           { label: '努力划槳', result: '一趟來回要好幾天。你的肩膀變寬了，梅勒記住了你的名字。', effects: { food: 1 } },
           { label: '偷看梅勒記帳', result: '梅勒每天在莎草紙上寫字。他看你好奇，教你認了幾個符號。', effects: { wish: 1 } },
@@ -144,9 +150,10 @@ const kai: Life = {
         icon: '🐄',
         title: '國王派人來數牛',
         text: '換班回村，剛好碰上國王的官員來數全村的牛，要算今年該繳多少。',
+        pressure: { food: -1 },
         choices: [
           { label: '老實報數', result: '官員點點頭，在板子上記了一筆。今年的稅不算太重。', effects: { family: 1 } },
-          { label: '把小牛趕去躲', result: '你把兩頭小牛藏進蘆葦叢裡。省了一點稅，但心裡一直怕被發現。', effects: { food: 1 } },
+          { label: '把小牛趕去躲', result: '你把兩頭小牛藏進蘆葦叢裡。省了一點稅，但心裡一直怕被發現。', effects: { food: 1 }, risk: { chance: 0.4, text: '小牛叫了一聲，被官員發現！罰的比原本的稅還多。', effects: { food: -2 } } },
           { label: '幫官員記數', result: '你在工地學過幾個數字符號，官員很驚訝，讓你幫忙。', effects: { wish: 1 } },
         ],
         fact: {
@@ -163,10 +170,11 @@ const kai: Life = {
         icon: '🩹',
         title: '手臂斷了',
         text: '一塊石頭滑下坡道，壓到你的手臂。痛得說不出話。',
+        pressure: { food: -1 },
         choices: [
           { label: '讓工地醫生接骨', result: '醫生把骨頭拉正，用木板和亞麻布綁緊。幾個月後，手臂長好了。', effects: { family: 1 } },
           { label: '念咒求神保佑', result: '你握著護身符念了一整晚。醫生還是來幫你綁了夾板，傷慢慢好了。', effects: { wish: 1 } },
-          { label: '綁著布繼續做', result: '你不想被扣口糧，咬牙繼續做。手臂好了，但下雨天總會痠。', effects: { food: 1, family: -1 } },
+          { label: '綁著布繼續做', result: '你不想被扣口糧，咬牙繼續做。手臂好了，但下雨天總會痠。', effects: { food: 1, family: -1 }, risk: { chance: 0.35, text: '傷口發炎發燒，你在床上躺了一個月。', effects: { family: -1 } } },
         ],
         fact: {
           text: '吉薩工人墓地的骨骼上，可以看到許多癒合的骨折、用夾板固定的痕跡，甚至有人截肢後還活了很多年，表示工人受傷有人照顧。',
@@ -185,7 +193,7 @@ const kai: Life = {
         choices: [
           { label: '回村種田', result: '水退了，你回家撒種子，把在吉薩學到的事講給全村聽。', effects: { family: 1 } },
           { label: '留下當工匠', result: '你搬進工人城，從此不用輪班，每天跟石頭和銅鑿在一起。', effects: { wish: 1, family: -1 }, flag: 'stay' },
-          { label: '跟船隊出海', result: '你跟著船隊去紅海岸，再渡海到西奈採銅礦。海比尼羅河大太多了。', effects: { wish: 1 }, flag: 'sea' },
+          { label: '跟船隊出海', result: '你跟著船隊去紅海岸，再渡海到西奈採銅礦。海比尼羅河大太多了。', effects: { wish: 1 }, flag: 'sea', risk: { chance: 0.3, text: '回程遇上風浪，船翻了，你抱著木板漂了一夜才被救起。', effects: { family: -1, food: -1 } } },
         ],
         fact: {
           text: '除了輪班的農民，金字塔工地也有一批常駐的專業工匠。Wadi al-Jarf 港口則是胡夫時代派船去西奈半島採銅和綠松石的地方。',
@@ -201,6 +209,7 @@ const kai: Life = {
         icon: '💍',
         title: '該成家了',
         text: '媽媽託人說親。在古埃及，兩個人搬到一起住，就算結婚了。',
+        pressure: { food: -1 },
         choices: [
           { label: '娶同村的女孩', result: '她會織亞麻布，也很會跟鄰居講價。家裡熱鬧起來了。', effects: { family: 1 } },
           { label: '娶麵包師的女兒', result: '她家在工人城做麵包，從此你家不缺吃的。', effects: { food: 1 } },
@@ -218,10 +227,11 @@ const kai: Life = {
         icon: '🌊',
         title: '今年河水太少',
         text: '尼羅河漲得不夠高，很多田沒淹到水，收成一定不好。',
+        pressure: { food: -1 },
         choices: [
           { label: '去工地多領口糧', result: '你多做一班，用口糧撐過了這一年。', effects: { food: 1 } },
           { label: '全家一起挖水渠', result: '你們把河水引到高一點的田。累壞了，但全家都在一起。', effects: { family: 1 } },
-          { label: '去神廟獻供', result: '你獻上一罐啤酒給河神哈皮，祈求明年水多一點。', effects: { wish: 1 } },
+          { label: '去神廟獻供', result: '你獻上一罐啤酒給河神哈皮，祈求明年水多一點。', effects: { wish: 1 }, risk: { chance: 0.5, text: '隔年河水還是不夠，家裡的存糧見底了。', effects: { food: -1 } } },
         ],
         fact: {
           text: '尼羅河每年的漲水高度決定收成和稅收。古埃及人用水位計（尼羅河水尺）量水位，水太低會鬧饑荒，太高會沖毀村子。',
@@ -258,6 +268,7 @@ const kai: Life = {
         icon: '🚣',
         title: '國王去世了',
         text: '胡夫過世了。工地上傳說，國王要坐大船去天上，跟著太陽航行。',
+        pressure: { food: -1 },
         choices: [
           { label: '去幫忙埋大船', result: '你們把拆開的雪松木船一塊塊放進石坑，再用大石板蓋起來。', effects: { wish: 1 } },
           { label: '跟去新國王的工地', result: '新國王要蓋自己的金字塔。有經驗的人到哪裡都需要。', effects: { food: 1 } },
@@ -278,6 +289,7 @@ const kai: Life = {
         icon: '⚱️',
         title: '準備自己的墳',
         text: '老了，該想想來世了。工人可以葬在金字塔旁邊的山坡上。',
+        pressure: { family: -1 },
         choices: [
           { label: '在金字塔旁蓋小墓', result: '你用泥磚和碎石蓋了一座小墳，能永遠看著自己參與的金字塔。', effects: { wish: 1 } },
           { label: '刻上名字和職稱', result: '你請書記在石板上刻：「卡伊，石匠」。名字留下，人就不會被忘記。', effects: { wish: 1 } },
@@ -297,6 +309,10 @@ const kai: Life = {
     { id: 'kai-elder', icon: '👴', title: '三角洲的老爺爺', text: '你回到家鄉，兒孫滿堂。每年泛濫季，你都會跟孩子講吉薩的事。', min: { family: 4 } },
     { id: 'kai-plain', icon: '🌾', title: '平凡又踏實的一生', text: '你種過田、拉過石頭，金字塔裡有幾塊石頭是你的汗水。' },
   ],
+  fails: {
+    food: { id: 'kai-starve', icon: '🥀', title: '荒年裡倒下了', text: '那幾年糧食實在不夠，你病倒了，再也沒有起來。家人把你葬在村邊的沙地裡。' },
+    family: { id: 'kai-alone', icon: '🕯️', title: '孤單的石匠', text: '你離家太久，身體也被石頭磨壞了。沒有人照顧，你一個人在工人城走完了一生。' },
+  },
 };
 
 const taset: Life = {
@@ -337,8 +353,9 @@ const taset: Life = {
         icon: '🌾',
         title: '麥子只准運去首都',
         text: '王宮下令：中埃及的糧食只能運到亞歷山大，違者處死。村裡糧價飛漲。',
+        pressure: { food: -1 },
         choices: [
-          { label: '把麥子藏好', result: '你和爸爸把幾袋麥子埋在屋子底下，撐過了冬天。', effects: { food: 1 } },
+          { label: '把麥子藏好', result: '你和爸爸把幾袋麥子埋在屋子底下，撐過了冬天。', effects: { food: 1 }, risk: { chance: 0.3, text: '有人告密，官兵搜出麥子全部沒收。', effects: { food: -2 } } },
           { label: '改用大麥釀酒', result: '大麥比較便宜，你試出一種新配方，客人說還不錯。', effects: { wish: 1 } },
           { label: '分糧給鄰居', result: '隔壁家的孩子餓得哭，你們分了一點出去。鄰居一直記得。', effects: { family: 1, food: -1 } },
         ],
@@ -376,6 +393,7 @@ const taset: Life = {
         icon: '📃',
         title: '寫結婚契約',
         text: '有人來提親。埃及人結婚要先寫好契約，寫清楚錢和財產怎麼算。',
+        pressure: { family: -1 },
         choices: [
           { label: '寫明嫁妝歸我', result: '契約上寫著：要是離婚，嫁妝全數還給你。你安心多了。', effects: { wish: 1 } },
           { label: '嫁給鄰村漁夫', result: '他老實又勤快，每天帶魚回家。', effects: { family: 1 } },
@@ -395,9 +413,10 @@ const taset: Life = {
         icon: '🥀',
         title: '河水又不漲了',
         text: '連續幾年尼羅河水位太低，又鬧瘟疫。街上有人餓倒。',
+        pressure: { food: -1, family: -1 },
         choices: [
           { label: '去領救濟糧', result: '地方首長開倉放糧，你排了半天，領到全家幾天的麥子。', effects: { family: 1 } },
-          { label: '用酒換糧', result: '你把存的啤酒拿去換麥子，酒坊的底子幾乎沒了。', effects: { food: 1, wish: -1 } },
+          { label: '用酒換糧', result: '你把存的啤酒拿去換麥子，酒坊的底子幾乎沒了。', effects: { food: 1, wish: -1 }, risk: { chance: 0.3, text: '換來的麥子一半是沙子，被騙了。', effects: { food: -1 } } },
           { label: '幫忙煮粥分人', result: '你在神廟前幫忙煮粥。認識了很多人，以後都成了客人。', effects: { wish: 1 } },
         ],
         fact: {
@@ -412,9 +431,10 @@ const taset: Life = {
         icon: '💰',
         title: '收稅的人又來了',
         text: '包稅人上門，要收的比去年多一大截。隔壁一家已經連夜跑了。',
+        pressure: { food: -1 },
         choices: [
           { label: '咬牙照付', result: '家裡少了一大筆錢，但日子還算平靜。', effects: { food: -1, family: 1 } },
-          { label: '逃進神廟避難', result: '你們躲進有庇護權的神廟。收稅的人不能進去抓人，等風頭過了再回家。', effects: { food: 1 }, flag: 'asylum' },
+          { label: '逃進神廟避難', result: '你們躲進有庇護權的神廟。收稅的人不能進去抓人，等風頭過了再回家。', effects: { food: 1 }, flag: 'asylum', risk: { chance: 0.35, text: '回家時發現田已經被別人接手，只好重新租地。', effects: { food: -1, family: -1 } } },
           { label: '用希臘文申訴', result: '你寫了一封請願書給官員。過了幾個月，稅竟然減了一些。', effects: { wish: 1 } },
         ],
         fact: {
@@ -452,7 +472,7 @@ const taset: Life = {
         title: '開自己的酒坊',
         text: '你的啤酒在街坊間很有名。有人願意借錢給你開店。',
         choices: [
-          { label: '借錢開店', result: '你簽了借據，租下一間有大陶缸的屋子。門口掛上自己的招牌。', effects: { wish: 1, food: -1 }, flag: 'shop' },
+          { label: '借錢開店', result: '你簽了借據，租下一間有大陶缸的屋子。門口掛上自己的招牌。', effects: { wish: 1, food: -1 }, flag: 'shop', risk: { chance: 0.35, text: '第一年一缸酒酸掉了，債主天天上門。', effects: { food: -2 } } },
           { label: '和丈夫一起做', result: '他負責搬貨、你負責釀，兩個人一起把生意做起來。', effects: { family: 1 } },
           { label: '繼續幫人釀', result: '不冒險，每個月領固定的麥子和錢。', effects: { food: 1 } },
         ],
@@ -471,6 +491,7 @@ const taset: Life = {
         icon: '🖋️',
         title: '女王簽了一個字',
         text: '從亞歷山大傳來消息：女王給一個羅馬將軍免了所有的稅。',
+        pressure: { food: -1 },
         choices: [
           { label: '羅馬人憑什麼！', result: '你和客人們抱怨了一整晚。可是自己的稅，一分也沒少。', effects: { wish: 1 } },
           { label: '不關我的事', result: '你專心釀酒。王宮的事，離底比斯太遠了。', effects: { food: 1 } },
@@ -488,10 +509,11 @@ const taset: Life = {
         icon: '🐊',
         title: '孩子發高燒',
         text: '最小的孩子病了好幾天。有人說去康翁波向鱷魚神索貝克求，也有人說找希臘醫生。',
+        pressure: { family: -1 },
         choices: [
           { label: '去康翁波神廟', result: '你在神廟過夜祈禱，祭司給了護身符。幾天後燒退了。', effects: { family: 1 } },
           { label: '請希臘醫生', result: '醫生開了藥草和放血。花了不少錢，孩子慢慢好了。', effects: { family: 1, food: -1 } },
-          { label: '用祖傳的草藥', result: '媽媽教過你的蜂蜜和草藥方，竟然真的有用。', effects: { wish: 1 } },
+          { label: '用祖傳的草藥', result: '媽媽教過你的蜂蜜和草藥方，竟然真的有用。', effects: { wish: 1 }, risk: { chance: 0.4, text: '草藥沒有用，孩子病得更重，拖了很久才好。', effects: { family: -1 } } },
         ],
         fact: {
           text: '康翁波雙神廟主要建於托勒密王朝，一邊祭鱷魚神索貝克，一邊祭大荷魯斯。當時希臘醫學和埃及的神廟醫療並存，生病的人常到神廟祈求治癒。',
@@ -527,6 +549,7 @@ const taset: Life = {
         icon: '🧓',
         title: '羅馬時代的老年',
         text: '現在每個埃及男人都要繳人頭稅。你的頭髮白了，也該想想以後了。',
+        pressure: { family: -1 },
         choices: [
           { label: '把店交給女兒', result: '你把配方和老主顧都交給女兒。她比你還會做生意。', effects: { family: 1 } },
           { label: '寫下遺囑契約', result: '你找書記寫下遺囑，財產怎麼分寫得清清楚楚。', effects: { wish: 1 } },
@@ -545,6 +568,10 @@ const taset: Life = {
     { id: 'taset-family', icon: '👨‍👩‍👧', title: '兒孫滿堂', text: '亂世裡，一家人始終在一起。孫子們最愛聽你講女王的船。', min: { family: 4 } },
     { id: 'taset-plain', icon: '🌅', title: '熬過亂世', text: '饑荒、戰爭、改朝換代，你都撐過來了。尼羅河還是照樣流。' },
   ],
+  fails: {
+    food: { id: 'taset-starve', icon: '🥀', title: '饑荒那一年', text: '連年的低水位和重稅，讓家裡一粒麥子也不剩。那個冬天，你沒能撐過去。' },
+    family: { id: 'taset-alone', icon: '🕯️', title: '一個人的酒坊', text: '家人病的病、走的走。你守著空蕩蕩的屋子，再也沒心思釀酒。' },
+  },
 };
 
 const hamid: Life = {
@@ -585,6 +612,7 @@ const hamid: Life = {
         icon: '🏫',
         title: '村裡蓋了學校',
         text: '新政府說每個孩子都要上學，而且不用學費。',
+        pressure: { food: -1 },
         choices: [
           { label: '每天走路上學', result: '你沿著河走一個小時去上學，第一次學會寫自己的名字。', effects: { wish: 1 } },
           { label: '去亞斯文讀書', result: '你寄住在亞斯文的叔叔家，學校更大，可是很想家。', effects: { wish: 1, family: -1 }, flag: 'study' },
@@ -604,6 +632,7 @@ const hamid: Life = {
         icon: '🚢',
         title: '運河是我們的了',
         text: '納賽爾在廣播裡宣布：蘇伊士運河收歸國有！全國都在歡呼。',
+        pressure: { family: -1 },
         choices: [
           { label: '跟大家上街', result: '村裡的人敲著鼓遊行，你喊到嗓子都啞了。', effects: { wish: 1 } },
           { label: '擔心會打仗', result: '爸爸說英國和法國不會甘心。果然幾個月後就打起來了。', effects: { family: 1 } },
@@ -643,7 +672,7 @@ const hamid: Life = {
         title: '大壩開工了',
         text: '亞斯文要蓋一座超大的水壩。工地在招工，薪水比捕魚好很多。',
         choices: [
-          { label: '去工地開卡車', result: '你學會開蘇聯的大卡車，一天到晚載石頭。', effects: { food: 1 } },
+          { label: '去工地開卡車', result: '你學會開蘇聯的大卡車，一天到晚載石頭。', effects: { food: 1 }, risk: { chance: 0.25, text: '卡車在坡道上翻了，你斷了兩根肋骨。', effects: { family: -1 } } },
           { label: '繼續讀書', result: '你決定考大學。也許有一天，你也能當工程師。', effects: { wish: 1 }, flag: 'study' },
           { label: '留在家幫忙', result: '爸爸的腰不好，你接下了家裡的船和田。', effects: { family: 1 } },
         ],
@@ -662,6 +691,7 @@ const hamid: Life = {
         icon: '🏚️',
         title: '村子要被淹了',
         text: '水壩蓋好後，河水會淹掉整個努比亞。政府說：全村要搬到北邊去。',
+        pressure: { family: -1, food: -1 },
         choices: [
           { label: '拆下牆上的瓷盤', result: '你把門上裝飾用的彩色瓷盤一個個拆下，包好帶走。', effects: { family: 1 } },
           { label: '幫鄰居打包', result: '老人們捨不得走，你幫他們把家當搬上船。', effects: { food: 1 } },
@@ -682,6 +712,7 @@ const hamid: Life = {
         icon: '🏠',
         title: '新努比亞的新家',
         text: '新村子離河很遠，房子是一排排水泥屋，連村名都是舊的。',
+        pressure: { food: -1 },
         choices: [
           { label: '把牆畫上花紋', result: '你和朋友們把白牆畫上舊村的圖案，看起來比較像家了。', effects: { wish: 1 } },
           { label: '去甘蔗田工作', result: '附近的甘蔗田缺人，你每天去砍甘蔗。', effects: { food: 1 } },
@@ -704,7 +735,7 @@ const hamid: Life = {
         text: '納賽爾和蘇聯領導人赫魯雪夫一起按下按鈕，炸開堤防，讓河水改道。',
         choices: [
           { label: '擠到前面看', result: '一聲巨響，河水轉進新的水道。你這輩子都忘不了。', effects: { wish: 1 } },
-          { label: '加班領獎金', result: '那天全工地加班，你領到一個月的獎金。', effects: { food: 1 } },
+          { label: '加班領獎金', result: '那天全工地加班，你領到一個月的獎金。', effects: { food: 1 }, risk: { chance: 0.3, text: '連續加班累倒了，獎金全拿去看醫生。', effects: { food: -1 } } },
           { label: '寫信回家', result: '你寫信給新努比亞的家人：我們的河，今天改道了。', effects: { family: 1 } },
         ],
         fact: {
@@ -720,8 +751,9 @@ const hamid: Life = {
         icon: '🗿',
         title: '幫忙搬神廟',
         text: '阿布辛貝的大神廟也會被淹。外國工程師要把它切成一塊塊，搬到山上。',
+        pressure: { family: -1 },
         choices: [
-          { label: '去當搬運工', result: '你小心地把一塊刻著法老臉的大石塊吊上卡車。', effects: { food: 1 }, flag: 'temple' },
+          { label: '去當搬運工', result: '你小心地把一塊刻著法老臉的大石塊吊上卡車。', effects: { food: 1 }, flag: 'temple', risk: { chance: 0.25, text: '吊索鬆脫，石塊擦過你的腿，休養了好幾個月。', effects: { family: -1, food: -1 } } },
           { label: '幫工程師翻譯', result: '你會一點英文，被找去幫瑞典工程師和工人溝通。', effects: { wish: 1 }, flag: 'temple' },
           { label: '回家陪家人', result: '你回新努比亞，幫家裡蓋了一間新房。', effects: { family: 1 } },
         ],
@@ -740,6 +772,7 @@ const hamid: Life = {
         icon: '📰',
         title: '六天就輸了',
         text: '和以色列的戰爭只打了六天，埃及丟了西奈。納賽爾在電視上說他要辭職。',
+        pressure: { family: -1 },
         choices: [
           { label: '上街要他留下', result: '全國的人都湧上街頭喊：「別走！」第二天他宣布留任。', effects: { wish: 1 } },
           { label: '打聽當兵的朋友', result: '你托人到處問，終於收到他平安的消息。', effects: { family: 1 } },
@@ -779,6 +812,7 @@ const hamid: Life = {
         icon: '👴',
         title: '大壩下的晚年',
         text: '大壩帶來了電和安穩的收成，河也不再漲水了。孫子問你：以前的河是什麼樣子？',
+        pressure: { family: -1 },
         choices: [
           { label: '帶孫子坐船遊湖', result: '你們坐船往南，你指著水面說：老家就在這下面。', effects: { family: 1 } },
           { label: '教孫子努比亞語', result: '學校只教阿拉伯語。你每天晚上教孫子幾句努比亞話。', effects: { wish: 1 } },
@@ -798,6 +832,10 @@ const hamid: Life = {
     { id: 'hamid-family', icon: '🏡', title: '新努比亞的大家長', text: '家搬走了，但一家人都還在。你家的牆，畫得比舊村還漂亮。', min: { family: 4 } },
     { id: 'hamid-plain', icon: '🌊', title: '河邊長大的人', text: '你見過尼羅河漲水，也見過它被大壩擋住。兩種河，你都記得。' },
   ],
+  fails: {
+    food: { id: 'hamid-broke', icon: '🎒', title: '離鄉討生活', text: '債越欠越多，你只好丟下一切，到開羅的工地打零工，再也沒能回到河邊。' },
+    family: { id: 'hamid-alone', icon: '🕯️', title: '斷了線的風箏', text: '搬家、工地、戰爭，你和家人越來越遠。老了以後，身邊一個人也沒有。' },
+  },
 };
 
 export const lives: Life[] = [kai, taset, hamid];
