@@ -18,6 +18,25 @@ const HARVEST: Record<Harvest, string> = {
   deluge: '水太大：沖毀堤岸和村莊，播種延誤。',
 };
 
+/** Reading → how much farmland the flood reaches (rough share, for illustration). */
+const REACH: Record<Harvest, string> = {
+  famine: '只淹到河邊最低的一小片田，大約兩成',
+  hunger: '淹到河邊的低田，大約四成',
+  ok: '淹到一半多的田',
+  good: '淹到大部分的田',
+  plenty: '幾乎所有田都喝飽水、蓋上新淤泥',
+  deluge: '水漫過堤防，連高地上的村莊和糧倉也泡水',
+};
+
+/** Why the reading sets the tax, step by step. Shown only after tapping. */
+const WHY: { t: string; b: string }[] = [
+  { t: '幾乎不下雨', b: '埃及一年降雨極少，田地能不能種，全看夏天氾濫有沒有淹到。沒被淹到的田又乾又硬，種不了東西。' },
+  { t: '水越高，淹到的田越多', b: '河谷兩邊地勢一層比一層高。水只漲一點，只淹到河邊的低田；漲得夠高，才淹得到遠處的高田。淹過的田同時吸飽水、蓋上一層肥沃的黑淤泥。' },
+  { t: '田越多，收成越多', b: '水退後在濕土上播種，春天收割。被淹過的田面積，幾乎就決定了這一年能收多少小麥和大麥。' },
+  { t: '收成越多，稅越多', b: '古埃及沒有錢幣，稅主要繳穀物。書吏先丈量、登記每塊田，再依當年的水位訂出每塊田該繳多少。沒被淹到的田可以減稅甚至免稅。' },
+  { t: '為什麼提早看水位計', b: '氾濫高峰在 8～9 月，收割要等到隔年春天。看水位計，官員半年前就能預估收成，先訂好稅額、安排糧倉和人力；荒年也能提早準備救濟。' },
+];
+
 const MONTHS = Array.from({ length: 12 }, (_, i) => `${i + 1} 月`);
 
 function Valley({ month, dam }: { month: number; dam: boolean }) {
@@ -181,6 +200,28 @@ export function NileYearLab({ activityId }: { activityId: string }) {
           <p className={lab.status} aria-live="polite">
             {HARVEST[r.harvest]}
           </p>
+          <details className={lab.more}>
+            <summary>為什麼水位決定稅？</summary>
+            <p className={lab.chain}>
+              {cubits} 肘 → {REACH[r.harvest]} → 收成 {'🌾'.repeat(Math.max(1, r.tax))} → 稅 {r.tax === 0 ? '可免' : '💰'.repeat(r.tax)}
+            </p>
+            <ol>
+              {WHY.map((w) => (
+                <li key={w.t}>
+                  <b>{w.t}</b>：{w.b}
+                </li>
+              ))}
+            </ol>
+            <p>
+              <b>幾肘才剛好？</b>老普林尼記載：12 肘鬧饑荒、13 肘挨餓、14 肘歡喜、15 肘安心、16 肘最豐足。羅馬人把河神雕成身邊圍著 16 個小孩的老人，就是在說「16 肘」。水再更高反而成災：沖垮堤防和村莊，水退得慢，播種也跟著延誤。
+            </p>
+            <p>
+              <b>誰來量？</b>水位計多半蓋在神殿裡，由祭司看守記錄。最南邊的亞斯文象島最早看到漲水，消息沿河往北傳。早在第一王朝，王室就把每年的氾濫高度刻在石碑上（巴勒莫石碑）。
+            </p>
+            <p>
+              <b>在哪裡看得到？</b>亞斯文象島（希臘地理學家斯特拉波描述過，說它用來訂稅）、孔翁波神殿、艾德夫神殿，還有開羅羅達島（西元 861 年建，一直用到 20 世紀）。
+            </p>
+          </details>
         </>
       )}
       {done && (
