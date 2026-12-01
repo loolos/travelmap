@@ -5,7 +5,7 @@ import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } f
 import 'd3-transition';
 import geo from './egypt-geo.json';
 import { delta, lakeNasser, line, nileDamietta, nileMain, nileRosetta, ring } from './water';
-import { clusterNodes, ringLayout } from './cluster';
+import { clusterNodes, placeLabels, ringLayout, type LabelNode, type LabelSide } from './cluster';
 import { hills, mapLabels, oases, type LL } from './decor';
 import { places, regionById } from '../data/content';
 import type { Place } from '../data/schema';
@@ -51,9 +51,10 @@ interface Props {
 
 /** Rough text width so the label area can be tapped too (CJK ≈ 1em, Latin ≈ 0.55em). */
 const textW = (s: string, em = 12.5) => [...s].reduce((w, ch) => w + (ch.charCodeAt(0) > 0x2e80 ? em : em * 0.58), 0);
-const labelHit = (text: string, x: number, end: boolean) => {
+const labelHit = (text: string, at: { x: number; y: number; anchor: 'start' | 'end' | 'middle' }) => {
   const w = textW(text) + 8;
-  return <rect className={styles.hit} x={end ? x - w + 4 : x - 4} y={-12} width={w} height={24} />;
+  const x0 = at.anchor === 'end' ? at.x - w + 4 : at.anchor === 'middle' ? at.x - w / 2 : at.x - 4;
+  return <rect className={styles.hit} x={x0} y={at.y - 12} width={w} height={24} />;
 };
 
 const HINT_KEY = 'map-hint-dismissed';
@@ -211,7 +212,7 @@ export function EgyptMap({ selectedId, focusRegionId, resetSignal, onSelect, ins
     const [x, y] = t.apply(project(p));
     return { item: p, x, y };
   });
-  const clusters = clusterNodes(screen, t.k >= SPREAD_K ? CLUSTER_R * 2 : CLUSTER_R);
+  const clusters = clusterNodes(screen, t.k >= SPREAD_K ? CLUSTER_R * 3.5 : CLUSTER_R);
   const collapsed = clusters.filter((c) => c.members.length > 1 && t.k < SPREAD_K);
   const regionLabel = (c: (typeof clusters)[number]) =>
     [...new Set(c.members.map((m) => regionById.get(m.item.regionId)?.nameZh.split('與')[0]))].join('·');
@@ -226,6 +227,36 @@ export function EgyptMap({ selectedId, focusRegionId, resetSignal, onSelect, ins
   const egyptPath = paths.land.find((l) => l.egypt)?.d;
 
   const nodeLabel = (p: Place) => p.shortName ?? p.nameZh;
+
+  // Node positions (spread rings included) and collision-free label sides, computed together.
+  const layout = clusters.map((c) => {
+    const isCollapsed = c.members.length > 1 && t.k < SPREAD_K;
+    const pos = isCollapsed ? [] : ringLayout(c.members.length, c.cx, c.cy);
+    return { c, isCollapsed, pos };
+  });
+  const labelNodes: LabelNode[] = [];
+  for (const { c, isCollapsed, pos } of layout) {
+    if (isCollapsed) {
+      labelNodes.push({ x: c.cx, y: c.cy, w: textW(clusterLabel(c)) + 5, prefer: c.cx > size.w - 130 ? 'left' : 'right' });
+      continue;
+    }
+    const spread = c.members.length > 1;
+    c.members.forEach((m, i) => {
+      const p = m.item;
+      const show = spread || p.id === selectedId || p.major || t.k >= 3;
+      const { x, y } = pos[i];
+      labelNodes.push({ x, y, w: show ? textW(nodeLabel(p)) : 0, prefer: spread && x < c.cx - 1 ? 'left' : 'right' });
+    });
+  }
+  const sides = placeLabels(labelNodes, size.w);
+  let sideIdx = 0;
+  const nextSide = () => sides[sideIdx++];
+  const labelAt = (side: LabelSide, gap: number) =>
+    side === 'right'
+      ? { x: gap, y: 0, anchor: 'start' as const }
+      : side === 'left'
+        ? { x: -gap, y: 0, anchor: 'end' as const }
+        : { x: 0, y: side === 'below' ? 19 : -19, anchor: 'middle' as const };
 
   return (
     <div ref={wrapRef} className={styles.wrap}>
@@ -314,9 +345,10 @@ export function EgyptMap({ selectedId, focusRegionId, resetSignal, onSelect, ins
             })}
         </g>
         <g>
-          {clusters.map((c) => {
-            if (c.members.length > 1 && t.k < SPREAD_K) {
+          {layout.map(({ c, isCollapsed, pos }) => {
+            if (isCollapsed) {
               const regionNames = clusterLabel(c);
+              const cl = labelAt(nextSide(), 18);
               const anyLit = c.members.some((m) => isLit(m.item, progress));
               return (
                 <g
@@ -334,25 +366,20 @@ export function EgyptMap({ selectedId, focusRegionId, resetSignal, onSelect, ins
                   <text className={styles.clusterCount} dy="0.35em">
                     {c.members.length}
                   </text>
-                  {labelHit(regionNames, c.cx > size.w - 130 ? -18 : 18, c.cx > size.w - 130)}
-                  <text
-                    className={styles.label}
-                    x={c.cx > size.w - 130 ? -18 : 18}
-                    textAnchor={c.cx > size.w - 130 ? 'end' : 'start'}
-                    dy="0.35em"
-                  >
+                  {labelHit(regionNames, cl)}
+                  <text className={styles.label} x={cl.x} y={cl.y} textAnchor={cl.anchor} dy="0.35em">
                     {regionNames}
                   </text>
                 </g>
               );
             }
-            const pos = ringLayout(c.members.length, c.cx, c.cy);
             const spread = c.members.length > 1;
             return c.members.map((m, i) => {
               const p = m.item;
               const { x, y } = pos[i];
               const selected = p.id === selectedId;
               const showLabel = spread || selected || p.major || t.k >= 3;
+              const lp = labelAt(nextSide(), 13);
               return (
                 <g key={p.id}>
                   {spread && <line x1={m.x} y1={m.y} x2={x} y2={y} className={styles.leader} />}
@@ -377,14 +404,9 @@ export function EgyptMap({ selectedId, focusRegionId, resetSignal, onSelect, ins
                       opened={!!progress.opened[p.id]}
                       visited={!!progress.visited[p.id]}
                     />
-                    {showLabel && labelHit(nodeLabel(p), spread && x < c.cx - 1 ? -13 : 13, spread && x < c.cx - 1)}
+                    {showLabel && labelHit(nodeLabel(p), lp)}
                     {showLabel && (
-                      <text
-                        className={styles.label}
-                        x={spread && x < c.cx - 1 ? -13 : 13}
-                        textAnchor={spread && x < c.cx - 1 ? 'end' : 'start'}
-                        dy="0.35em"
-                      >
+                      <text className={styles.label} x={lp.x} y={lp.y} textAnchor={lp.anchor} dy="0.35em">
                         {nodeLabel(p)}
                       </text>
                     )}
