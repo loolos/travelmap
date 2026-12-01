@@ -5,6 +5,7 @@ import type { ReactNode } from 'react';
 import { MemoryGame } from './MemoryGame';
 import { MaatGame } from './MaatGame';
 import { SenetGame } from './SenetGame';
+import { LivesGame } from './LivesGame';
 import styles from './Games.module.css';
 
 const gameActivities = gameActivityIds.flatMap((id) => activities.filter((a) => a.id === id));
@@ -13,6 +14,7 @@ const views: Record<string, () => ReactNode> = {
   memory: () => <MemoryGame />,
   maat: () => <MaatGame />,
   senet: () => <SenetGame />,
+  lives: () => <LivesGame />,
 };
 
 export function GamesPage() {
