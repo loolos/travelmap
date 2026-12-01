@@ -142,17 +142,20 @@ test('white-desert timeline steps to the end and explains', async ({ page }) => 
   await expect(page.getByText('差異侵蝕')).toBeVisible();
 });
 
-test('dam flagship: too much water runs dry, a middle release copes, no dam floods and dries', async ({ page }) => {
+test('dam flagship: animates the months, too much release empties the lake, no dam floods', async ({ page }) => {
   await page.goto('./#/place/aswan-high-dam/dam-control');
-  await expect(page.getByText('下游缺水')).toBeVisible();
-  const slider = page.getByRole('slider', { name: '每月放水量' });
-  await slider.focus();
-  for (let i = 0; i < 5; i++) await slider.press('ArrowLeft');
-  await expect(page.getByText('平穩度過')).toBeVisible();
-  await page.getByRole('button', { name: '沒有高壩' }).click();
-  await expect(page.getByText('又淹又乾')).toBeVisible();
+  const month = page.getByRole('slider', { name: '月份' });
+  await month.fill('47');
+  await expect(page.getByText('平穩度過', { exact: true })).toBeVisible();
+  const release = page.getByRole('slider', { name: /每年放到下游/ });
+  await release.fill('800');
+  await expect(page.getByText('湖水用光', { exact: true })).toBeVisible();
+  await release.fill('400');
+  await expect(page.getByText('下游缺水', { exact: true })).toBeVisible();
+  await page.getByRole('button', { name: '高壩之前' }).click();
+  await expect(page.getByText('靠天吃飯', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: '看解釋' }).click();
-  await expect(page.getByText('遊戲假設')).toBeVisible();
+  await expect(page.getByText('死水位')).toBeVisible();
 });
 
 test('lock sim explains a wrong move and lets the boat through', async ({ page }) => {
