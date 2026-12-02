@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../../app/OutLink';
 import { assetUrl, deities } from '../../data/content';
 import { deal, done, flip, newGame, settle, stars, type MemoryState } from '../../games/memory';
 import pages from '../Pages.module.css';
@@ -131,9 +131,9 @@ export function MemoryGame() {
             <button type="button" className={pages.primary} onClick={restart}>
               再玩一次
             </button>
-            <Link to="/deities" className={styles.chip}>
+            <OutLink to="/deities" className={styles.chip}>
               🏺 神祇圖鑑
-            </Link>
+            </OutLink>
           </div>
         </div>
       )}

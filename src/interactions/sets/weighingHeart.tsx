@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { OutLink } from '../../app/OutLink';
 import lab from '../Lab.module.css';
 import type { HotspotSet } from './types';
 
@@ -136,7 +136,7 @@ export const weighingHeart: HotspotSet = {
     <>
       <p>
         《亡靈書》其實是一卷卷咒語集，放在墓裡幫亡者通過來世的關卡。這一幕最有名的是大英博物館收藏的《亨尼弗莎草紙》，約西元前 1300 年。
-        這也是做<Link to="/place/valley-of-the-kings/mummy-order">木乃伊</Link>時要把心臟留在身體裡的原因。
+        這也是做<OutLink to="/place/valley-of-the-kings/mummy-order">木乃伊</OutLink>時要把心臟留在身體裡的原因。
       </p>
       <p>
         <span className={lab.tag}>示意</span> 插畫簡化了人物；到帝王谷的墓室壁畫、或博物館的莎草紙，都可以找找這一幕。

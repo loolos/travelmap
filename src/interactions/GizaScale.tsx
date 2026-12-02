@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { markActivityDone } from '../progress/store';
 import styles from './Lab.module.css';
 import p from './Pyramid.module.css';
@@ -133,7 +133,7 @@ export function GizaScale({ activityId }: { activityId: string }) {
             孟卡拉金字塔的體積還不到胡夫的十分之一。
           </p>
           <p>
-            想看石塊怎麼堆上去，玩<Link to="/place/giza-khufu/pyramid-build">建造大金字塔</Link>。
+            想看石塊怎麼堆上去，玩<OutLink to="/place/giza-khufu/pyramid-build">建造大金字塔</OutLink>。
             <span className={styles.tag}>示意</span> 高度與底寬照比例畫；地勢高差約 10 公尺是概略數字。
           </p>
         </div>

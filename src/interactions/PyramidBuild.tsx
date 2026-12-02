@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { markActivityDone } from '../progress/store';
 import { PyramidStack } from './PyramidStack';
 import styles from './Lab.module.css';
@@ -82,7 +82,7 @@ export function PyramidBuild({ activityId }: { activityId: string }) {
           </p>
           <p>
             紙莎草紙《梅雷爾日誌》（Diary of Merer）記錄了船隊把對岸圖拉（Tura）的白色石灰岩運到吉薩；
-            國王墓室的花崗岩則來自南方約 800 公里外的<Link to="/place/aswan">亞斯文</Link>。
+            國王墓室的花崗岩則來自南方約 800 公里外的<OutLink to="/place/aswan">亞斯文</OutLink>。
           </p>
           <p>
             <span className={styles.tag}>證據等級</span> 方位、水平、尺寸與石材來源是測量和考古證據；
@@ -506,7 +506,7 @@ function Weather({ onDone, done }: { onDone: () => void; done: boolean }) {
         <Note>
           頂石何時消失沒有紀錄。<span className={styles.tag}>相傳</span>西元 820 年前後哈里發馬蒙派人在北面鑿洞找寶藏，今天遊客走的入口就是這條盜洞。
           1303 年大地震震鬆外層石，1356 年起被大量運去蓋開羅的清真寺和城堡。少了白色外殼，較粗的石芯被風沙慢慢磨蝕，頂端也少了約 8 公尺：原高約 146 公尺，現在約 138.5 公尺。
-          現場比對：<Link to="/place/giza-khafre">卡夫拉金字塔</Link>頂端還留著一段外層石，胡夫北面底部也還看得到幾塊。
+          現場比對：<OutLink to="/place/giza-khafre">卡夫拉金字塔</OutLink>頂端還留著一段外層石，胡夫北面底部也還看得到幾塊。
         </Note>
       )}
     </>

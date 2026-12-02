@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { assetUrl, deityById } from '../data/content';
 import { markActivityDone } from '../progress/store';
 import styles from './Lab.module.css';
@@ -89,7 +89,7 @@ export function HorusSetComic({ activityId }: { activityId: string }) {
             荷魯斯一次次用長矛刺向變成小河馬的賽特。這齣戲以前每年都會在神殿裡演出。
           </p>
           <p>
-            回到<Link to="/place/edfu">艾德夫</Link>的「找找看」，去牆上找那隻河馬。眼睛的符號可以在<Link to="/glyphs">象形文字小字典</Link>裡打勾。
+            回到<OutLink to="/place/edfu">艾德夫</OutLink>的「找找看」，去牆上找那隻河馬。眼睛的符號可以在<OutLink to="/glyphs">象形文字小字典</OutLink>裡打勾。
           </p>
           <p>
             <span className={styles.tag}>神話</span> 這個故事流傳了幾千年，版本很多，細節常常不一樣。這裡是比較溫和的常見說法。

@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { assetById, assetUrl } from '../data/content';
 import { markActivityDone } from '../progress/store';
 import { CASES, isDone, isLast, light, next, pick, startUsurp, type Scene } from '../games/usurp';
@@ -300,7 +300,7 @@ export function NameErase({ activityId }: { activityId: string }) {
           </p>
           <p>到現場找找：王名圈比牆面低一截、刻痕特別深，或人形只剩粗糙輪廓的地方。斜陽下最明顯。</p>
           <p>
-            <Link to="/knowledge/writing">看「抹名與改名」知識卡 →</Link>
+            <OutLink to="/knowledge/writing">看「抹名與改名」知識卡 →</OutLink>
           </p>
           <p>
             <span className={lab.tag}>簡化</span> 圖是示意；真實的鑿痕與改刻往往更細微，要靠斜光和經驗判斷。

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { markActivityDone } from '../progress/store';
 import { isComplete, MUMMY_STEPS, pick, shuffled, startOrder } from '../games/mummy';
 import styles from './Lab.module.css';
@@ -92,7 +92,7 @@ export function MummyOrder({ activityId }: { activityId: string }) {
             古埃及人相信人死後還要在來世生活，身體必須保存好，靈魂才能回來。整個過程大約 70 天，其中 40 天是用泡鹼脫水。
           </p>
           <p>
-            來世入口有一場審判：<Link to="/deities">阿努比斯</Link>把死者的心臟放在天平上，和代表真理的羽毛比重量，所以心臟一定要留在身體裡。
+            來世入口有一場審判：<OutLink to="/deities">阿努比斯</OutLink>把死者的心臟放在天平上，和代表真理的羽毛比重量，所以心臟一定要留在身體裡。
           </p>
           <p>
             <span className={styles.tag}>證據等級</span> 步驟主要來自希臘歷史學家希羅多德的記載，再加上木乃伊的掃描研究。不同時代、不同價錢的做法差很多，這裡是最講究的王室做法。

@@ -1,5 +1,5 @@
 import { useMemo, useState, type ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../../app/OutLink';
 import { MAX_WRONG, answer, newRound, next, status, tilt, type MaatState } from '../../games/maat';
 import { shuffle } from '../../games/memory';
 import { maatQuestions } from '../maatData';
@@ -112,9 +112,9 @@ export function MaatGame() {
               </p>
               <div className={styles.row}>
                 {link && (
-                  <Link to={link.to} className={styles.chip}>
+                  <OutLink to={link.to} className={styles.chip}>
                     {link.label}
-                  </Link>
+                  </OutLink>
                 )}
                 <span style={{ flex: 1 }} />
                 <button type="button" className={pages.primary} onClick={() => setS(next(s))}>
@@ -164,7 +164,7 @@ export function MaatGame() {
           <li>答錯 {MAX_WRONG} 題，天秤倒向心臟，怪獸阿米特（鱷魚頭、獅子身、河馬後腿）就會把心吃掉。</li>
           <li>
             想看真正的審判場景：
-            <Link to="/place/valley-of-the-kings/weighing-heart">🔍 亡靈審判</Link>
+            <OutLink to="/place/valley-of-the-kings/weighing-heart">🔍 亡靈審判</OutLink>
           </li>
           <li>天秤與阿米特為示意圖。</li>
         </ul>

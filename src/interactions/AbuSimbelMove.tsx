@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { markActivityDone } from '../progress/store';
 import { beamReach, dayOfYear, MOVE, SANCTUARY } from '../games/abusimbel';
 import styles from './Lab.module.css';
@@ -70,7 +70,7 @@ export function AbuSimbelMove({ activityId }: { activityId: string }) {
       {explained && (
         <div className={styles.explain}>
           <p>
-            1960 年代興建<Link to="/place/aswan-high-dam">亞斯文高壩</Link>，納瑟湖會淹掉努比亞上百公里的河谷。
+            1960 年代興建<OutLink to="/place/aswan-high-dam">亞斯文高壩</OutLink>，納瑟湖會淹掉努比亞上百公里的河谷。
             聯合國教科文組織發起國際救援，約五十個國家出錢出力，阿布辛貝是其中最大的工程。
           </p>
           <p>

@@ -1,5 +1,6 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { OutLink } from '../../app/OutLink';
 import { STAT_MAX, VITAL, choose, endingFor, isOver, newLife, next, type LifeState, type StatKey, type Stats } from '../../games/lives';
 import { lifeById, lives, type Backdrop, type Life } from '../livesData';
 import { resolveDayLink } from '../dayLinks';
@@ -176,11 +177,37 @@ function Picker() {
   );
 }
 
+const runKey = (id: string) => `travelmap-lives-run-${id}`;
+
+function loadRun(id: string, sizes: number[]): LifeState | undefined {
+  try {
+    const raw = sessionStorage.getItem(runKey(id));
+    if (!raw) return undefined;
+    const s = JSON.parse(raw) as LifeState;
+    // Story data may have changed since it was saved: only resume a run that still fits.
+    const fits = Array.isArray(s.picks) && s.picks.length === sizes.length && s.picks.every((p, k) => Number.isInteger(p) && p >= 0 && p < sizes[k]);
+    // A finished life starts over instead of reopening on its ending.
+    return fits && typeof s.i === 'number' && s.stats && !isOver(s, sizes.length) ? s : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+function saveRun(id: string, s: LifeState) {
+  try {
+    sessionStorage.setItem(runKey(id), JSON.stringify(s));
+  } catch {
+    /* storage unavailable: progress just isn't kept */
+  }
+}
+
 function Play({ life }: { life: Life }) {
   const navigate = useNavigate();
   const sizes = life.slots.map((x) => x.length);
-  const [s, setS] = useState<LifeState>(() => newLife(sizes));
+  const [s, setS] = useState<LifeState>(() => loadRun(life.id, sizes) ?? newLife(sizes));
   const [fact, setFact] = useState(false);
+  // Keep the life in progress for this tab, so coming back (reload, back button) resumes it.
+  useEffect(() => saveRun(life.id, s), [life.id, s]);
   const [seen, setSeen] = useState(loadSeen);
   const n = life.slots.length;
   const over = isOver(s, n);
@@ -281,9 +308,9 @@ function Play({ life }: { life: Life }) {
                   const r = resolveDayLink(l);
                   return (
                     r && (
-                      <Link key={`${l.kind}:${l.id}`} to={r.to} className={styles.chip}>
+                      <OutLink key={`${l.kind}:${l.id}`} to={r.to} className={styles.chip}>
                         {r.label}
-                      </Link>
+                      </OutLink>
                     )
                   );
                 })}
