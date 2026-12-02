@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { markActivityDone } from '../progress/store';
 import {
   BANDS,
@@ -257,7 +257,7 @@ export function FloodplainLab({ activityId }: { activityId: string }) {
             <div className={lab.explain}>
               <p>氾濫不只帶水，還留下一層黑色淤泥當肥料。沒淹到的高地整年種不了；水太大又會沖毀村莊、延誤播種。</p>
               <p>
-                高壩建成後河水不再漫上田地，見<Link to="/place/aswan-high-dam/dam-control">水壩調度</Link>。
+                高壩建成後河水不再漫上田地，見<OutLink to="/place/aswan-high-dam/dam-control">水壩調度</OutLink>。
               </p>
               <p>
                 <span className={lab.tag}>示意</span> 地圖與田地高低分帶為示意；肘數對照老普林尼的記載。
@@ -292,7 +292,7 @@ export function FloodplainLab({ activityId }: { activityId: string }) {
               <p style={{ color: 'var(--muted)', fontSize: 14 }}>💧 {e.water}</p>
               {e.id === 'dam' && (
                 <p>
-                  試試<Link to="/place/aswan-high-dam/dam-control">水壩調度</Link>。
+                  試試<OutLink to="/place/aswan-high-dam/dam-control">水壩調度</OutLink>。
                 </p>
               )}
             </div>

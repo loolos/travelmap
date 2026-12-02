@@ -1,5 +1,5 @@
 import { useId, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { ActivityPhotos } from '../pages/ActivityPhotos';
 import { markActivityDone } from '../progress/store';
 import { ANTE, anteDone, dig, LAYERS, LIGHT, SEASONS, seasonsLeft, shine, SPOTS, startDig, type Layer } from '../games/tut';
@@ -101,7 +101,7 @@ export function TutDig({ activityId }: { activityId: string }) {
           </p>
           <p>
             正因為入口被後來的碎石和小屋蓋住，它成了帝王谷唯一幾乎完整保存的法老墓。從發現到全部清點完，卡特花了十年，
-            記錄了五千多件文物，今天多半在<Link to="/place/gem">大埃及博物館</Link>。圖坦卡門本人則一直留在 KV62，躺在前室的玻璃櫃裡。
+            記錄了五千多件文物，今天多半在<OutLink to="/place/gem">大埃及博物館</OutLink>。圖坦卡門本人則一直留在 KV62，躺在前室的玻璃櫃裡。
           </p>
           <p>
             卡納馮勳爵在開墓後幾個月就因感染過世，「法老的詛咒」傳說由此而來，但卡特本人又活了十六年。

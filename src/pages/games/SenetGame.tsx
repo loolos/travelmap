@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../../app/OutLink';
 import {
   BEAUTY,
   PIECES,
@@ -269,7 +269,7 @@ export function SenetGame() {
           <li>「👥 兩人」模式：兩個人用同一支手機輪流擲棒、走棋。</li>
           <li className={pages.small}>
             塞尼特的原始規則早已失傳，這裡用的是現代學者（Kendall、Bell）重建的玩法簡化版。圖坦卡門墓裡也出土過棋盤：
-            <Link to="/collection/tut-senet">🏛️ 塞尼特棋盤</Link>
+            <OutLink to="/collection/tut-senet">🏛️ 塞尼特棋盤</OutLink>
           </li>
         </ul>
       </details>

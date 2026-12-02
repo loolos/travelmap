@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import { markActivityDone } from '../progress/store';
 import styles from './Lab.module.css';
 
@@ -138,7 +138,7 @@ export function KarnakTimeline({ activityId }: { activityId: string }) {
           </p>
           <p>
             大柱廳中間 12 根柱子比兩旁高，高低差的地方開了石窗讓光線照進來。每年的奧佩特節，阿蒙神像會沿著人面獅身像大道，
-            被抬到南邊的<Link to="/place/luxor-temple">路克索神殿</Link>。
+            被抬到南邊的<OutLink to="/place/luxor-temple">路克索神殿</OutLink>。
           </p>
           <p>
             <span className={styles.tag}>示意</span> 平面圖經過大幅簡化，只標出主要建築與大致年代，不按比例。

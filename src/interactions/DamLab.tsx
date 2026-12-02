@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { OutLink } from '../app/OutLink';
 import {
   CAPACITY,
   DEAD,
@@ -363,7 +363,7 @@ export function DamLab({ activityId }: { activityId: string }) {
           </p>
           <p>
             代價也很大：淤泥沉在湖底，下游農田改靠化學肥料，三角洲海岸也在後退；大片湖面每年蒸發大量的水；
-            約十萬名努比亞人被迫搬遷（圖裡湖底的小房子），<Link to="/place/abu-simbel">阿布辛貝神殿</Link>等古蹟也得整座搬家。
+            約十萬名努比亞人被迫搬遷（圖裡湖底的小房子），<OutLink to="/place/abu-simbel">阿布辛貝神殿</OutLink>等古蹟也得整座搬家。
           </p>
           <p>
             <span className={styles.tag}>示意</span> 數字依多年平均約略估算：天然年流量約 840 億立方公尺，上游蘇丹用掉一部分，流進湖約

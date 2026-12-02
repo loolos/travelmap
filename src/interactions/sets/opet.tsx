@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { OutLink } from '../../app/OutLink';
 import lab from '../Lab.module.css';
 import type { HotspotSet } from './types';
 
@@ -94,7 +94,7 @@ export const opet: HotspotSet = {
         奧佩特節在每年氾濫季舉行，新王國初期約 11 天，後來延長到二十多天。今天路克索還有一個叫「阿布·哈加格」的慶典，有人認為帶著奧佩特節的影子。
       </p>
       <p>
-        想知道卡納克蓋了多久，看<Link to="/place/karnak/karnak-timeline">千年的神殿</Link>。
+        想知道卡納克蓋了多久，看<OutLink to="/place/karnak/karnak-timeline">千年的神殿</OutLink>。
         <span className={lab.tag}>示意</span> 路線與距離為概略；遊行細節依時代不同。
       </p>
     </>
