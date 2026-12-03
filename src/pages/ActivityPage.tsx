@@ -14,7 +14,7 @@ export function ActivityPage() {
       <ActivityPhotos key={`p-${a.id}`} ids={a.photoIds} />
       {Comp ? <Comp key={a.id} activityId={a.id} /> : <p>互動準備中。</p>}
       {a.sourceIds.length > 0 && (
-        <details style={{ marginTop: 16, fontSize: 13, color: 'var(--muted)' }}>
+        <details style={{ marginTop: 16, fontSize: 'calc(13px * var(--fs))', color: 'var(--muted)' }}>
           <summary>來源</summary>
           <ul>
             {a.sourceIds.map((s) => {

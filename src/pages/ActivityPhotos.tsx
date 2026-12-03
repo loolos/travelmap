@@ -18,7 +18,7 @@ export function ActivityPhotos({ ids, label = '實景照片' }: { ids: string[];
           borderRadius: 18,
           border: '1px solid var(--line)',
           background: open ? 'var(--panel-2)' : '#fff',
-          fontSize: 14,
+          fontSize: 'calc(14px * var(--fs))',
           color: 'var(--ink)',
         }}
       >
@@ -36,7 +36,7 @@ export function ActivityPhotos({ ids, label = '實景照片' }: { ids: string[];
                     loading="lazy"
                     style={{ width: '100%', maxHeight: 260, objectFit: 'contain', background: 'var(--panel-2)', borderRadius: 12, display: 'block' }}
                   />
-                  <figcaption style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
+                  <figcaption style={{ fontSize: 'calc(12px * var(--fs))', color: 'var(--muted)', marginTop: 4 }}>
                     {a.alt} · {a.credit} · {a.license}
                     {a.sourceUrl && (
                       <>

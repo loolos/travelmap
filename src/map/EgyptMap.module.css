@@ -55,7 +55,7 @@
 }
 .seaLabel {
   fill: #4d7f8b;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs-map));
   letter-spacing: 0.3em;
   font-style: italic;
   pointer-events: none;
@@ -78,7 +78,7 @@
   fill: transparent;
 }
 .label {
-  font-size: 12.5px;
+  font-size: calc(12.5px * var(--fs-map));
   font-weight: 600;
   fill: var(--ink);
   paint-order: stroke;
@@ -108,7 +108,7 @@
 }
 .clusterCount {
   fill: #fff;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs-map));
   font-weight: 700;
   text-anchor: middle;
   pointer-events: none;
@@ -142,7 +142,7 @@
   border: 1px solid var(--line);
   background: var(--panel);
   color: var(--ink);
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
   box-shadow: var(--shadow);
 }
 .controls button[aria-pressed='true'] {
@@ -187,29 +187,29 @@
 .mapLabelEn {
   font-family: Georgia, serif;
   font-style: italic;
-  font-size: 10px;
+  font-size: calc(10px * var(--fs-map));
   letter-spacing: 0.08em;
 }
 .ml_sea {
   fill: #3f7480;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs-map));
   letter-spacing: 0.4em;
 }
 .ml_region {
   fill: #8a6b3f;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs-map));
   letter-spacing: 0.5em;
   opacity: 0.75;
 }
 .ml_country {
   fill: #8f8574;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs-map));
   letter-spacing: 0.3em;
 }
 .ml_river,
 .ml_lake {
   fill: #2a6a7c;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs-map));
   font-style: italic;
   letter-spacing: 0.3em;
   stroke: rgba(240, 230, 205, 0.8);
@@ -242,7 +242,7 @@
   background: rgba(255, 250, 240, 0.94);
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
-  font-size: 13.5px;
+  font-size: calc(13.5px * var(--fs));
   color: var(--ink);
   white-space: nowrap;
 }
@@ -254,5 +254,5 @@
   border-radius: 50%;
   background: transparent;
   color: var(--muted);
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
 }

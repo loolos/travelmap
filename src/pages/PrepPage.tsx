@@ -37,7 +37,7 @@ export function PrepPage() {
       <p style={{ margin: "0 0 4px" }}>
         已完成 <b>{count}</b>／{total}
       </p>
-      <p style={{ margin: 0, fontSize: 13, color: "var(--muted)" }}>
+      <p style={{ margin: 0, fontSize: "calc(13px * var(--fs))", color: "var(--muted)" }}>
         打勾會存在這支手機上。💡 是建議，其他是必備。點項目看說明。
       </p>
       <section>
@@ -48,7 +48,7 @@ export function PrepPage() {
           <details key={w.id} className={styles.card}>
             <summary>
               <span style={{ flex: 1 }}>{w.place}</span>
-              <b style={{ whiteSpace: "nowrap", fontSize: 14 }}>{w.range}</b>
+              <b style={{ whiteSpace: "nowrap", fontSize: "calc(14px * var(--fs))" }}>{w.range}</b>
             </summary>
             <p>{w.detail}</p>
           </details>
@@ -110,7 +110,7 @@ export function PrepPage() {
           ))}
         </section>
       ))}
-      <details style={{ marginTop: 20, fontSize: 13, color: "var(--muted)" }}>
+      <details style={{ marginTop: 20, fontSize: "calc(13px * var(--fs))", color: "var(--muted)" }}>
         <summary>
           來源（{CHECKED_AT}查閱，規定可能變動，出發前請再確認）
         </summary>

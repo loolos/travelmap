@@ -217,7 +217,7 @@ export function FloodplainLab({ activityId }: { activityId: string }) {
         <>
           <p className={lab.how}>調水量和季節，看氾濫淹到哪裡、秋後能收多少。</p>
           <FloodMap fi={fi} si={si} />
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 12px', fontSize: 12, color: 'var(--muted)' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 12px', fontSize: 'calc(12px * var(--fs))', color: 'var(--muted)' }}>
             {[...states].map((s) => (
               <span key={s}>
                 <span style={{ display: 'inline-block', width: 10, height: 10, borderRadius: 2, background: COLOR[s], marginRight: 4, verticalAlign: -1 }} />
@@ -285,11 +285,11 @@ export function FloodplainLab({ activityId }: { activityId: string }) {
             <div className={lab.explain} aria-live="polite">
               <p>
                 <b>{e.name}</b>
-                <span style={{ color: 'var(--muted)', fontSize: 13, marginLeft: 8 }}>{e.when}</span>
+                <span style={{ color: 'var(--muted)', fontSize: 'calc(13px * var(--fs))', marginLeft: 8 }}>{e.when}</span>
               </p>
               <p>{e.crops}</p>
               <p>{e.text}</p>
-              <p style={{ color: 'var(--muted)', fontSize: 14 }}>💧 {e.water}</p>
+              <p style={{ color: 'var(--muted)', fontSize: 'calc(14px * var(--fs))' }}>💧 {e.water}</p>
               {e.id === 'dam' && (
                 <p>
                   試試<OutLink to="/place/aswan-high-dam/dam-control">水壩調度</OutLink>。

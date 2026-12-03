@@ -39,20 +39,20 @@
   border-radius: 12px;
   background: #fff;
   text-align: left;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
 }
 .open .row {
   border-color: var(--lapis);
   font-weight: 600;
 }
 .span {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs));
   color: var(--muted);
   font-variant-numeric: tabular-nums;
   font-weight: 400;
 }
 .count {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs));
   color: var(--muted);
   font-weight: 400;
 }
@@ -70,7 +70,7 @@
   display: grid;
   grid-template-columns: 6.4em 1fr;
   gap: 4px 8px;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
 }
 .facts dt {
   color: var(--muted);
@@ -80,7 +80,7 @@
 }
 .h2 {
   margin: 6px 0 0;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
 }
 .chips {
   list-style: none;
@@ -101,14 +101,14 @@
   color: var(--lapis);
   text-decoration: none;
   font-weight: 600;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
 }
 .chips small {
   font-weight: 400;
   color: var(--muted);
-  font-size: 11px;
+  font-size: calc(11px * var(--fs));
 }
 .src {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs));
   color: var(--muted);
 }

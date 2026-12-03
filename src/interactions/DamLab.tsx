@@ -254,7 +254,7 @@ export function DamLab({ activityId }: { activityId: string }) {
         <div>
           <strong>
             {fmt(m.outflow)}
-            {dam && <small style={{ fontSize: 13, fontWeight: 400 }}> / 需要 {m.need}</small>}
+            {dam && <small style={{ fontSize: 'calc(13px * var(--fs))', fontWeight: 400 }}> / 需要 {m.need}</small>}
           </strong>
           <span>這個月流到下游</span>
         </div>

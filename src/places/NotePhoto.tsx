@@ -21,7 +21,7 @@ export function NotePhoto({ assetId, fallbackAlt }: { assetId?: string; fallback
           borderRadius: 10,
         }}
       />
-      <figcaption style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
+      <figcaption style={{ fontSize: 'calc(12px * var(--fs))', color: 'var(--muted)', marginTop: 4 }}>
         {a.alt}
         {drawn ? '（示意）' : ''} · {a.credit} · {a.license}
         {a.sourceUrl && (

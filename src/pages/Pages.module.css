@@ -1,10 +1,10 @@
 .h2 {
   margin: 22px 0 8px;
-  font-size: 17px;
+  font-size: calc(17px * var(--fs));
 }
 .h3 {
   margin: 14px 0 6px;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
   color: var(--muted);
 }
 .card {
@@ -36,11 +36,11 @@
   background: var(--panel-2);
 }
 .stat strong {
-  font-size: 22px;
+  font-size: calc(22px * var(--fs));
   color: var(--lapis);
 }
 .stat span {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--muted);
 }
 .list {
@@ -50,7 +50,7 @@
   margin: 6px 0;
 }
 .small {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--muted);
 }
 .btn,
