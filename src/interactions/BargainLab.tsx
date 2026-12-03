@@ -81,16 +81,16 @@ function Haggle({
         <figure style={{ margin: '0 0 8px' }}>
           <img src={src} alt={asset?.alt ?? good.name} style={{ display: 'block', width: '100%', maxHeight: 200, objectFit: 'cover', borderRadius: 12 }} />
           {asset?.credit && (
-            <figcaption style={{ fontSize: 11, color: 'var(--muted)', marginTop: 2 }}>
+            <figcaption style={{ fontSize: 'calc(11px * var(--fs))', color: 'var(--muted)', marginTop: 2 }}>
               {asset.kind === 'illustration' ? '示意圖' : `📷 ${asset.credit}（${asset.license}）`}
             </figcaption>
           )}
         </figure>
       )}
       <div className={styles.card} aria-live="polite">
-        {log.length > 0 && <p style={{ color: 'var(--muted)', fontSize: 13, marginBottom: 6 }}>你：{log[log.length - 1]}</p>}
+        {log.length > 0 && <p style={{ color: 'var(--muted)', fontSize: 'calc(13px * var(--fs))', marginBottom: 6 }}>你：{log[log.length - 1]}</p>}
         <p>🧔 {n.say}</p>
-        {n.info && <p style={{ marginTop: 6, fontSize: 14, color: 'var(--muted)' }}>ℹ️ {n.info}</p>}
+        {n.info && <p style={{ marginTop: 6, fontSize: 'calc(14px * var(--fs))', color: 'var(--muted)' }}>ℹ️ {n.info}</p>}
         {n.ask && !end && (
           <p style={{ marginTop: 6 }}>
             目前開價：<b>${n.ask}</b>
@@ -127,7 +127,7 @@ function Haggle({
             </p>
             <p>💡 {good.tip}</p>
             <p>議價小抄：先逛再買、準備小鈔、微笑說「La, shukran（不用，謝謝）」。談好價錢就要買，反悔很失禮。</p>
-            <p style={{ fontSize: 13, color: 'var(--muted)' }}>
+            <p style={{ fontSize: 'calc(13px * var(--fs))', color: 'var(--muted)' }}>
               行情參考 2026 年開羅市集購物指南，以 1 美元約 50 埃及鎊換算，實際付款多半用埃及鎊。
             </p>
           </div>

@@ -3,6 +3,7 @@ import { Link, useLocation, useMatch, useNavigate } from 'react-router-dom';
 import { buildNavIndex, matches, type NavItem } from './navIndex';
 import { activityById, placeById, regionById } from '../data/content';
 import { UpdateBanner } from '../offline/UpdateBanner';
+import { FONT_SIZES, getFontSize, setFontSize, type FontSize } from './fontSize';
 import styles from './TopNav.module.css';
 
 const pageTitles: Record<string, string> = {
@@ -29,7 +30,10 @@ function useBreadcrumb(): Crumb[] {
     if (p) {
       const a = act && activityById.get(act.params.activity!);
       const crumbs: Crumb[] = [
-        { label: regionById.get(p.regionId)?.nameZh ?? '', to: p.kind === 'country' ? '/map' : `/map/${p.regionId}` },
+        {
+          label: regionById.get(p.regionId)?.nameZh ?? '',
+          to: p.kind === 'country' ? '/map' : `/map/${p.regionId}`,
+        },
         { label: p.nameZh, to: a ? `/place/${p.id}` : undefined },
       ];
       if (a) crumbs.push({ label: a.label });
@@ -50,6 +54,7 @@ export function TopNav() {
   const [q, setQ] = useState('');
   // Menu categories start folded; remembered while the app is open.
   const [openGroups, setOpenGroups] = useState<Set<string>>(() => new Set());
+  const [fs, setFs] = useState<FontSize>(getFontSize);
   const crumbs = useBreadcrumb();
   const navigate = useNavigate();
   // The whole-map links also reset the zoom, even when already on /map.
@@ -132,18 +137,38 @@ export function TopNav() {
         <>
           <div className={styles.backdrop} onClick={() => setOpen(false)} />
           <div id="site-menu" className={styles.menu} role="dialog" aria-label="全部內容">
-            <input
-              ref={inputRef}
-              className={styles.search}
-              type="search"
-              placeholder="搜尋地點、互動…（中英文皆可）"
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' && first) navigate(first.to);
-              }}
-              aria-label="搜尋"
-            />
+            <div className={styles.searchRow}>
+              <input
+                ref={inputRef}
+                className={styles.search}
+                type="search"
+                placeholder="搜尋地點、互動…"
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && first) navigate(first.to);
+                }}
+                aria-label="搜尋"
+              />
+              <div className={styles.fontSize} role="radiogroup" aria-label="字體大小">
+                {FONT_SIZES.map((f, i) => (
+                  <button
+                    key={f.id}
+                    type="button"
+                    role="radio"
+                    aria-checked={fs === f.id}
+                    aria-label={`字體${f.label}`}
+                    style={{ fontSize: 13 + i * 3 }}
+                    onClick={() => {
+                      setFontSize(f.id);
+                      setFs(f.id);
+                    }}
+                  >
+                    {f.label}
+                  </button>
+                ))}
+              </div>
+            </div>
             <div className={styles.groups}>
               {filtered.map((g) => {
                 const searching = !!q.trim();

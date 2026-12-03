@@ -18,7 +18,7 @@
   border: 2px solid #fff;
   background: var(--lapis);
   color: #fff;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
   font-weight: 700;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
   display: grid;
@@ -42,24 +42,24 @@
   padding: 12px 14px;
   border-radius: 12px;
   background: var(--panel-2);
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
   min-height: 4.5em;
 }
 .card h3 {
   margin: 0 0 4px;
-  font-size: 16px;
+  font-size: calc(16px * var(--fs));
 }
 .card p {
   margin: 0;
 }
 .card .en {
   font-weight: 400;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--muted);
   margin-left: 6px;
 }
 .count {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--muted);
 }
 .choices {
@@ -73,7 +73,7 @@
   border-radius: 12px;
   border: 1px solid var(--line);
   background: #fff;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
 }
 .choices button.right {
   background: #dcebd2;
@@ -94,7 +94,7 @@
   border-radius: 12px;
   border: 1px solid var(--line);
   background: #fff;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
   display: grid;
   gap: 4px;
 }
@@ -103,7 +103,7 @@
   border-color: var(--nile);
 }
 .evidence b {
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--muted);
   font-weight: 600;
 }

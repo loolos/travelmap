@@ -7,7 +7,7 @@
   color: var(--ink);
 }
 .tag {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs));
   color: var(--muted);
 }
 .head {
@@ -23,12 +23,12 @@
   border-radius: 20px;
   background: #fff;
   color: var(--ink);
-  font-size: 22px;
+  font-size: calc(22px * var(--fs));
   line-height: 1;
 }
 .role {
   margin: 0;
-  font-size: 18px;
+  font-size: calc(18px * var(--fs));
 }
 .scene {
   display: block;
@@ -53,7 +53,7 @@
   border: 1px solid var(--line);
   border-radius: 22px;
   background: #fff;
-  font-size: 20px;
+  font-size: calc(20px * var(--fs));
   opacity: 0.55;
 }
 .stepDone {
@@ -82,13 +82,13 @@
 }
 .time {
   flex: none;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--gold);
   font-weight: 700;
 }
 .title {
   flex: 1;
-  font-size: 18px;
+  font-size: calc(18px * var(--fs));
   font-weight: 700;
 }
 .more {
@@ -112,7 +112,7 @@
   padding: 0 10px;
   border-radius: 18px;
   background: #fff;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
   text-decoration: none;
 }
 .nav {
@@ -139,7 +139,7 @@
   border-radius: 20px;
   background: #fff;
   color: var(--ink);
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
 }
 .factOn {
   background: var(--lapis);

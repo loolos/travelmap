@@ -20,7 +20,7 @@
   border: 1px solid var(--line);
   border-radius: 14px;
   background: #fff;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   line-height: 1.25;
 }
 .on {
@@ -65,10 +65,10 @@
 }
 .title {
   margin: 12px 0 2px;
-  font-size: 17px;
+  font-size: calc(17px * var(--fs));
 }
 .era {
   margin: 0;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
   color: var(--muted);
 }

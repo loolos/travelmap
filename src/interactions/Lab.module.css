@@ -5,13 +5,13 @@
 }
 .question {
   margin: 0;
-  font-size: 18px;
+  font-size: calc(18px * var(--fs));
   font-weight: 600;
   color: var(--lapis);
 }
 .how {
   margin: 0;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
   color: var(--muted);
 }
 .visual {
@@ -39,7 +39,7 @@
 .slider output {
   text-align: right;
   font-variant-numeric: tabular-nums;
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
 }
 .bottleneck {
   color: #a33b2f;
@@ -54,7 +54,7 @@
   grid-template-columns: 3.2em 1fr;
   align-items: center;
   gap: 10px;
-  font-size: 13px;
+  font-size: calc(13px * var(--fs));
 }
 .meter > div {
   height: 10px;
@@ -85,19 +85,19 @@
 }
 .result strong {
   display: block;
-  font-size: 22px;
+  font-size: calc(22px * var(--fs));
   color: var(--lapis);
   font-variant-numeric: tabular-nums;
 }
 .result span {
-  font-size: 12px;
+  font-size: calc(12px * var(--fs));
   color: var(--muted);
 }
 .explain {
   padding: 12px 14px;
   border-radius: 12px;
   background: #eef4f6;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
 }
 .explain p {
   margin: 0 0 8px;
@@ -107,7 +107,7 @@
   padding: 1px 8px;
   border-radius: 8px;
   background: #f2c14e44;
-  font-size: 12px;
+  font-size: calc(12px * var(--fs));
   color: #6b5a3a;
 }
 .actions {
@@ -160,7 +160,7 @@
 .status {
   margin: 0;
   min-height: 2.6em;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
 }
 .buttons {
   display: grid;
@@ -172,7 +172,7 @@
   border-radius: 12px;
   border: 1px solid var(--line);
   background: #fff;
-  font-size: 15px;
+  font-size: calc(15px * var(--fs));
 }
 .buttons button:disabled {
   opacity: 0.5;
@@ -193,7 +193,7 @@
 }
 
 .more {
-  font-size: 14px;
+  font-size: calc(14px * var(--fs));
 }
 .more summary {
   cursor: pointer;

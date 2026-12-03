@@ -15,7 +15,7 @@ export function UpdateBanner() {
         border: 'none',
         background: '#F2C14E',
         color: '#292720',
-        fontSize: 13,
+        fontSize: 'calc(13px * var(--fs))',
         whiteSpace: 'nowrap',
       }}
     >

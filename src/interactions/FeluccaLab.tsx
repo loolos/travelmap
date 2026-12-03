@@ -10,7 +10,7 @@ const MID = 110;
 function Toggle<T extends string>({ label, value, options, onChange }: { label: string; value: T; options: [T, string][]; onChange: (v: T) => void }) {
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-      <span style={{ width: '3.2em', fontSize: 14 }}>{label}</span>
+      <span style={{ width: '3.2em', fontSize: 'calc(14px * var(--fs))' }}>{label}</span>
       <div className={lab.toggle} role="group" aria-label={label}>
         {options.map(([v, t]) => (
           <button key={v} type="button" aria-pressed={value === v} onClick={() => onChange(v)}>
@@ -97,7 +97,7 @@ export function FeluccaLab({ activityId }: { activityId: string }) {
         <button type="button" className={lab.primary} onClick={go}>
           出發
         </button>
-        <span style={{ alignSelf: 'center', fontSize: 13, color: 'var(--muted)' }}>
+        <span style={{ alignSelf: 'center', fontSize: 'calc(13px * var(--fs))', color: 'var(--muted)' }}>
           到達：{reached.has('south') ? '南 ✓' : '南 ○'}{'　'}{reached.has('north') ? '北 ✓' : '北 ○'}
         </span>
       </div>
