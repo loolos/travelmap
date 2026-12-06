@@ -1,0 +1,87 @@
+.rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  cursor: text;
+}
+.on {
+  border-color: var(--lapis);
+  box-shadow: 0 0 0 2px var(--lapis) inset;
+}
+.cur {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  width: 7.5em;
+  font-size: calc(22px * var(--fs));
+}
+.cur > span:last-child {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+.cur b {
+  font-size: calc(15px * var(--fs));
+}
+.cur small {
+  font-size: calc(12px * var(--fs));
+  color: var(--muted);
+}
+.input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: calc(24px * var(--fs));
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  outline: none;
+}
+.rate {
+  margin: 14px 0 2px;
+  font-size: calc(14px * var(--fs));
+  text-align: center;
+}
+.meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  font-size: calc(13px * var(--fs));
+  color: var(--muted);
+}
+.refresh {
+  min-width: 40px;
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  color: var(--ink);
+  font-size: calc(18px * var(--fs));
+}
+.more {
+  margin-top: 12px;
+  font-size: calc(13px * var(--fs));
+  color: var(--muted);
+}
+.more summary {
+  cursor: pointer;
+}

@@ -13,6 +13,7 @@ import { GlyphsPage } from '../pages/GlyphsPage';
 import { CollectionPage } from '../pages/CollectionPage';
 import { FoodPage } from '../pages/FoodPage';
 import { ArabicPage } from '../pages/ArabicPage';
+import { CurrencyPage } from '../pages/currency/CurrencyPage';
 import { DayPage } from '../pages/DayPage';
 import { TimelinePage } from '../pages/TimelinePage';
 import { OfflinePage } from '../offline/OfflinePage';
@@ -96,6 +97,14 @@ export function App() {
             element={
               <Sheet title="生存阿拉伯語">
                 <ArabicPage />
+              </Sheet>
+            }
+          />
+          <Route
+            path="/currency"
+            element={
+              <Sheet title="匯率換算">
+                <CurrencyPage />
               </Sheet>
             }
           />
