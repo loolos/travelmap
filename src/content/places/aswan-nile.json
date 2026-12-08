@@ -302,7 +302,12 @@
     "nameEn": "Temple of Kom Ombo",
     "shortName": "孔翁波神殿",
     "aliases": [
-      "康翁波"
+      "康翁波",
+      "孔翁波神廟",
+      "康翁波神廟",
+      "考姆翁布",
+      "科翁坡",
+      "Kom Ombo"
     ],
     "regionId": "aswan-nile",
     "kind": "temple",

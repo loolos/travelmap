@@ -210,7 +210,20 @@ export function buildNavIndex(): NavGroup[] {
   return groups;
 }
 
-const norm = (s: string) => s.toLowerCase().replace(/\s+/g, '');
+/** Simplified → Traditional for characters common in place/topic names, so 「孔翁波神庙」 finds 孔翁波神殿. */
+const S2T: Record<string, string> = Object.fromEntries(
+  [...'庙门图罗狮亚贝尔馆鳄鱼纳达绿营历时间线汇换语游戏产书识礼记风坝闸苏运红开码阶处厅龙乌鸟马猫们这个为么说钱买卖饭汤园岛湾泽灯头东车岁节场后乐广电网圣灵宝隐迹墙画层阳医药术钳脑诗词边浆艺渔义'].map((c, i) => [
+    c,
+    '廟門圖羅獅亞貝爾館鱷魚納達綠營歷時間線匯換語遊戲產書識禮記風壩閘蘇運紅開碼階處廳龍烏鳥馬貓們這個為麼說錢買賣飯湯園島灣澤燈頭東車歲節場後樂廣電網聖靈寶隱跡牆畫層陽醫藥術鉗腦詩詞邊漿藝漁義'[i],
+  ]),
+);
+/** Temple synonyms: 廟 / 寺 / 殿 all mean the same thing to a searcher. */
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/\s+/g, '')
+    .replace(/./gu, (c) => S2T[c] ?? c)
+    .replace(/神[廟寺]/g, '神殿');
 
 export function matches(item: NavItem, q: string): boolean {
   if (!q) return true;
