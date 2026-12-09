@@ -64,6 +64,28 @@
   margin: 0 6px;
   opacity: 0.6;
 }
+.histBtns {
+  display: flex;
+  flex-shrink: 0;
+  gap: 2px;
+}
+.histBtn {
+  width: 36px;
+  height: 40px;
+  padding: 0 0 3px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: calc(24px * var(--fs));
+  line-height: 1;
+}
+.histBtn:disabled {
+  opacity: 0.3;
+}
+.histBtn:not(:disabled):active {
+  background: rgba(255, 255, 255, 0.3);
+}
 .menuBtn {
   min-height: 40px;
   padding: 0 14px;
