@@ -3,6 +3,7 @@ import { Link, useLocation, useMatch, useNavigate } from 'react-router-dom';
 import { buildNavIndex, matches, type NavItem } from './navIndex';
 import { activityById, placeById, regionById } from '../data/content';
 import { UpdateBanner } from '../offline/UpdateBanner';
+import { emptyHistory, step, sync, visit, type NavHistory } from './navHistory';
 import { FONT_SIZES, getFontSize, setFontSize, type FontSize } from './fontSize';
 import styles from './TopNav.module.css';
 
@@ -68,6 +69,24 @@ export function TopNav() {
   const btnRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => setOpen(false), [loc.pathname]);
+
+  // 上一頁／下一頁: our own history of the last few screens (not the browser's).
+  const [hist, setHist] = useState<NavHistory>(emptyHistory);
+  const ownNav = useRef<string | null>(null);
+  const screen = loc.pathname + loc.search;
+  useEffect(() => {
+    setHist((h) => (ownNav.current === screen ? h : ownNav.current === null ? sync(h, screen) : visit(h, screen)));
+    ownNav.current = null;
+  }, [screen]);
+  const goStep = (dir: -1 | 1) => {
+    const next = step(hist, dir);
+    if (next === hist) return;
+    ownNav.current = next.entries[next.index];
+    setHist(next);
+    navigate(next.entries[next.index]);
+  };
+  const canBack = hist.index > 0;
+  const canFwd = hist.index < hist.entries.length - 1;
   useEffect(() => {
     if (open) {
       setQ('');
@@ -123,6 +142,14 @@ export function TopNav() {
         ))}
       </nav>
       <UpdateBanner />
+      <div className={styles.histBtns}>
+        <button type="button" className={styles.histBtn} disabled={!canBack} onClick={() => goStep(-1)} aria-label="上一頁">
+          ‹
+        </button>
+        <button type="button" className={styles.histBtn} disabled={!canFwd} onClick={() => goStep(1)} aria-label="下一頁">
+          ›
+        </button>
+      </div>
       <button
         ref={btnRef}
         type="button"
