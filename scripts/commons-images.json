@@ -1510,6 +1510,69 @@
       "dest": "media/market/slippers.webp",
       "alt": "傳統尖頭皮拖鞋（balgha）",
       "width": 800
+    },
+    {
+      "assetId": "karnak-recon",
+      "file": "Religion-karnak-chipiez.jpg",
+      "dest": "media/luxor/karnak-recon.webp",
+      "alt": "卡納克神殿浮雕的上色復原（1882 年 Perrot & Chipiez）",
+      "kind": "reconstruction"
+    },
+    {
+      "assetId": "luxor-temple-recon",
+      "file": "A history of art in ancient Egypt (1883) (14772667175).jpg",
+      "dest": "media/luxor/luxor-temple-recon.webp",
+      "alt": "路克索神殿塔門復原圖：方尖碑成對、旗桿高掛",
+      "kind": "reconstruction"
+    },
+    {
+      "assetId": "luxor-recon",
+      "file": "Reconstruction drawing with a view of Ancient Thebes, by Jean-Nicolas Huyot (01).jpg",
+      "dest": "media/luxor/luxor-recon.webp",
+      "alt": "古底比斯城復原全景（Huyot 繪）",
+      "kind": "reconstruction"
+    },
+    {
+      "assetId": "memnon-recon",
+      "file": "Thèbes. Memnonium (Ramesseum). Détails de la statue colossalle de Memnon. (Restoration) (NYPL b14212718-1267952).jpg",
+      "dest": "media/luxor/memnon-recon.webp",
+      "alt": "曼農巨像的完整復原圖（《埃及記述》1809）",
+      "kind": "reconstruction"
+    },
+    {
+      "assetId": "edfu-recon",
+      "file": "Edfou (Idfû) (Apollinopolis Magna). Vue perspective du pylône et de la cour du Grand Temple (NYPL b14212718-1267890).jpg",
+      "dest": "media/aswan-nile/edfu-recon.webp",
+      "alt": "艾德夫神殿塔門與庭院的復原透視圖（1809）",
+      "kind": "reconstruction"
+    },
+    {
+      "assetId": "kom-ombo-paint",
+      "file": "Painted Ceiling (Kom Ombo).jpg",
+      "dest": "media/aswan-nile/kom-ombo-paint.webp",
+      "alt": "康翁波神殿天花板上仍留著的原始彩繪",
+      "kind": "photo"
+    },
+    {
+      "assetId": "esna-paint",
+      "file": "27279- colorful reliefs in the temple of Khnum at Esna.jpg",
+      "dest": "media/aswan-nile/esna-paint.webp",
+      "alt": "伊斯納神殿清洗後重現的鮮豔原色浮雕",
+      "kind": "photo"
+    },
+    {
+      "assetId": "abu-simbel-paint",
+      "file": "Kleiner Tempel (Abu Simbel) Pfeilerhalle 01.jpg",
+      "dest": "media/aswan-nile/abu-simbel-paint.webp",
+      "alt": "阿布辛貝小神殿柱廳裡保存的原始彩繪",
+      "kind": "photo"
+    },
+    {
+      "assetId": "alexandria-recon",
+      "file": "Lighthouse - Thiersch.png",
+      "dest": "media/more/alexandria-recon.webp",
+      "alt": "亞歷山卓燈塔復原圖（Thiersch 1909）",
+      "kind": "reconstruction"
     }
   ]
 }

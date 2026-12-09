@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
 
-interface Entry { assetId: string; article?: string; match?: string; search?: string; file?: string; dest: string; alt: string; width?: number }
+interface Entry { assetId: string; article?: string; match?: string; search?: string; file?: string; dest: string; alt: string; width?: number; kind?: string }
 const UA = 'travelmap-build/1.0 (https://github.com/loolos/travelmap)';
 const cfg = JSON.parse(readFileSync('scripts/commons-images.json', 'utf8')) as { images: Entry[] };
 const assetsPath = 'src/content/assets.json';
@@ -89,7 +89,7 @@ for (const e of cfg.images) {
       credit: strip(md.Artist?.value) || 'Wikimedia Commons',
       license,
       sourceUrl: ii.descriptionurl,
-      kind: 'photo',
+      kind: e.kind ?? 'photo',
       essential: true,
     };
     const i = assets.findIndex((a) => a.id === e.assetId);
