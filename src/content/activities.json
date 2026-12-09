@@ -530,6 +530,23 @@
     ]
   },
   {
+    "id": "obelisk-raise",
+    "placeId": "luxor-temple",
+    "component": "StepTimeline",
+    "title": "立起方尖碑",
+    "label": "立方尖碑",
+    "icon": "🎮",
+    "question": "幾百噸的整塊花崗岩，怎麼立起來？",
+    "durationMin": 3,
+    "sourceIds": [
+      "wiki-obelisk",
+      "wiki-luxor-obelisk"
+    ],
+    "photoIds": [
+      "hl-paris-obelisk"
+    ]
+  },
+  {
     "id": "memnon-song",
     "placeId": "colossi-of-memnon",
     "component": "ParameterLab",
