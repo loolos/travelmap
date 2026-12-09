@@ -23,7 +23,7 @@ export interface Myth {
   panels: Panel[];
   /** Shown after the last panel: where to see it, and a version note. */
   outro: string[];
-  /** Places whose 相關 row shows this story (≤2 stories per place). */
+  /** Places the story is about: their 相關 row links here, and the story links back (≤3 stories per place). */
   placeIds: string[];
   /** Lives as an interaction inside a place instead of on the myths page. */
   activityId?: string;
@@ -70,7 +70,7 @@ export const myths: Myth[] = [
       '帝王谷很多法老墓的牆上，畫的就是這趟夜航：一格一格的冥界時辰、船、蛇和各種守門的神。法老希望自己死後跟著太陽船一起重生。',
       '在墓裡找找看黃色天空下的船，和被切成好幾段的大蛇。',
     ],
-    placeIds: ['valley-of-the-kings'],
+    placeIds: ['valley-of-the-kings', 'tutankhamun-tomb'],
   },
   {
     id: 'isis-name',
@@ -149,7 +149,7 @@ export const myths: Myth[] = [
       '真正的原因是衣索比亞高原的夏季季風雨，雨水沖下青尼羅河，帶來黑泥。亞斯文大壩在 1970 年蓋好以後，埃及就再也沒有每年的洪水了。',
       '想看一年四季的河水怎麼變，可以玩尼羅河頁的「尼羅河的一年」。',
     ],
-    placeIds: ['nile'],
+    placeIds: ['nile', 'aswan-high-dam'],
   },
   {
     id: 'shipwrecked-sailor',
@@ -169,7 +169,7 @@ export const myths: Myth[] = [
       '這是世界上最古老的冒險故事之一，寫在中王國時期（約四千年前）的紙草上，現在收藏在俄羅斯聖彼得堡。',
       '故事裡的海就是紅海：古埃及人從紅海岸邊出發，去西奈採礦、去「蓬特」換香料。',
     ],
-    placeIds: ['redsea', 'hurghada'],
+    placeIds: ['redsea', 'hurghada', 'mount-sinai'],
   },
   {
     id: 'punt',
@@ -251,7 +251,7 @@ export const myths: Myth[] = [
       '這個點子不是他發明的：女法老哈特謝普蘇特早就在代爾巴哈里神殿刻過幾乎一樣的故事。',
       '他後來娶了平民出身的泰伊，故事見「泰伊王后與阿肯那頓」。',
     ],
-    placeIds: ['luxor-temple'],
+    placeIds: ['luxor-temple', 'luxor'],
   },
   {
     id: 'tiye-akhenaten',
@@ -274,7 +274,7 @@ export const myths: Myth[] = [
       '科學家比對那綹頭髮和 DNA，認出帝王谷一具無名「老婦人」木乃伊就是泰伊。她現在在開羅的埃及文明博物館；最有名的泰伊木雕頭像在柏林。',
       '阿肯那頓死後，他的名字也被從王表上抹掉。卡納克的「誰改了名字？」有這一段。',
     ],
-    placeIds: ['colossi-of-memnon', 'luxor-temple'],
+    placeIds: ['colossi-of-memnon', 'luxor-temple', 'tutankhamun-tomb', 'valley-of-the-kings', 'karnak'],
   },
   {
     id: 'death-on-nile',
@@ -295,7 +295,7 @@ export const myths: Myth[] = [
       '在亞斯文河邊抬頭，就能看到老瀑布飯店的紅色建築。飯店的露台可以看象島和三角帆船，進去喝下午茶通常要訂位、穿著整齊。',
       '這裡只講書和電影的幕後，不劇透：誰是兇手，請自己讀小說。',
     ],
-    placeIds: ['aswan', 'nile'],
+    placeIds: ['aswan', 'nile', 'abu-simbel', 'giza-khufu'],
   },
 ];
 
