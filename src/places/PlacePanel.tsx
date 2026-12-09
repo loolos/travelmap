@@ -82,7 +82,7 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
         )}
       </div>
       <div className={styles.scroll}>
-        <Hero assetId={place.heroAssetId} kind={place.kind} />
+        <Hero key={place.id} assetId={place.heroAssetId} kind={place.kind} views={place.altViews} />
         <div className={styles.titles}>
           <h1>
             {place.nameZh}
@@ -202,18 +202,21 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
                   <details className={styles.sources}>
                     <summary>來源</summary>
                     <ul>
-                      {hero && (
-                        <li>
-                          圖片：{hero.credit} · {hero.license}
-                          {hero.sourceUrl && (
-                            <>
-                              {' '}
-                              <a href={hero.sourceUrl} target="_blank" rel="noreferrer">
-                                出處
-                              </a>
-                            </>
-                          )}
-                        </li>
+                      {[hero, ...place.altViews.map((v) => assetById.get(v.assetId))].map(
+                        (a) =>
+                          a && (
+                            <li key={a.id}>
+                              圖片：{a.credit} · {a.license}
+                              {a.sourceUrl && (
+                                <>
+                                  {' '}
+                                  <a href={a.sourceUrl} target="_blank" rel="noreferrer">
+                                    出處
+                                  </a>
+                                </>
+                              )}
+                            </li>
+                          ),
                       )}
                       {place.sourceIds.map((s) => {
                         const src = sourceById.get(s);

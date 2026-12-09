@@ -68,6 +68,13 @@
       "wiki-tahtib"
     ],
     "heroAssetId": "luxor-hero",
+    "altViews": [
+      {
+        "assetId": "luxor-recon",
+        "label": "復原",
+        "note": "古底比斯想像全景"
+      }
+    ],
     "readIds": [
       "wr-hatshepsut",
       "cu-saidi",
@@ -331,6 +338,13 @@
       "wiki-memnon"
     ],
     "heroAssetId": "memnon-hero",
+    "altViews": [
+      {
+        "assetId": "memnon-recon",
+        "label": "復原",
+        "note": "巨像原本的完整樣子"
+      }
+    ],
     "readIds": [
       "wr-memnon"
     ]
@@ -410,6 +424,13 @@
       "wiki-luxor-temple"
     ],
     "heroAssetId": "luxor-temple-hero",
+    "altViews": [
+      {
+        "assetId": "luxor-temple-recon",
+        "label": "復原",
+        "note": "方尖碑原本有一對"
+      }
+    ],
     "highlights": [
       {
         "id": "lt-avenue",
@@ -555,6 +576,13 @@
       "wiki-hatshepsut"
     ],
     "heroAssetId": "karnak-hero",
+    "altViews": [
+      {
+        "assetId": "karnak-recon",
+        "label": "上色",
+        "note": "浮雕原本是這樣上色的"
+      }
+    ],
     "activityIds": [
       "karnak-timeline",
       "name-erase"

@@ -127,6 +127,48 @@
   object-fit: cover;
   background: var(--sand);
 }
+.heroAlt img {
+  object-fit: contain;
+  background: #2b2520;
+}
+.heroWrap {
+  position: relative;
+}
+.views {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  display: flex;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(0, 0, 0, 0.55);
+}
+.views button {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  font-size: calc(13px * var(--fs));
+  padding: 5px 11px;
+  cursor: pointer;
+}
+.views .viewOn {
+  background: #c8963e;
+  font-weight: 600;
+}
+.viewNote {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 8px;
+  margin: 0;
+  width: fit-content;
+  max-width: calc(100% - 16px);
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: calc(12px * var(--fs));
+}
 .heroPh {
   width: 100%;
   aspect-ratio: 16 / 10;
