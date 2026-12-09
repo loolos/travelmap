@@ -68,13 +68,6 @@
       "wiki-tahtib"
     ],
     "heroAssetId": "luxor-hero",
-    "altViews": [
-      {
-        "assetId": "luxor-recon",
-        "label": "復原",
-        "note": "古底比斯想像全景"
-      }
-    ],
     "readIds": [
       "wr-hatshepsut",
       "cu-saidi",
@@ -341,8 +334,8 @@
     "altViews": [
       {
         "assetId": "memnon-recon",
-        "label": "復原",
-        "note": "巨像原本的完整樣子"
+        "label": "上色",
+        "note": "巨像和身後神殿原本是彩色的（示意）"
       }
     ],
     "readIds": [
@@ -427,8 +420,8 @@
     "altViews": [
       {
         "assetId": "luxor-temple-recon",
-        "label": "復原",
-        "note": "方尖碑原本有一對"
+        "label": "上色",
+        "note": "剛完工時：彩繪塔門＋一對方尖碑（示意）"
       }
     ],
     "highlights": [
