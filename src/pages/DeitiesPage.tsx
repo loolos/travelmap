@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { assetUrl, deities, placeById, places } from '../data/content';
 import { useProgress } from '../progress/store';
+import { mythPath, mythsForDeity } from './mythData';
 import pages from './Pages.module.css';
 import styles from './DeitiesPage.module.css';
 
@@ -77,6 +78,17 @@ export function DeitiesPage() {
                 ))}
               </p>
             )
+          )}
+          {mythsForDeity(sel.id).length > 0 && (
+            <p className={pages.small}>
+              相關故事：
+              {mythsForDeity(sel.id).map((m, i) => (
+                <span key={m.id}>
+                  {i > 0 && '、'}
+                  <Link to={mythPath(m)}>📖 {m.title}</Link>
+                </span>
+              ))}
+            </p>
           )}
         </section>
       )}

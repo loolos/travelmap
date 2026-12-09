@@ -91,3 +91,15 @@
   color: #fff;
   font-weight: 600;
 }
+.emo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 120px;
+  width: 110px;
+  border-radius: 50%;
+  background: #fffaf0;
+  border: 3px solid #2b2418;
+  font-size: 64px;
+  line-height: 1;
+}
