@@ -2371,8 +2371,9 @@
     "id": "alexandria-recon",
     "path": "media/more/alexandria-recon.webp",
     "alt": "亞歷山卓燈塔的彩色 3D 復原圖",
-    "credit": "Wikimedia Commons",
+    "credit": "Віщун",
     "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharos_of_Alexandria,_reconstruction_2021.jpg",
     "kind": "reconstruction",
     "essential": true
   }
