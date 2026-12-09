@@ -69,6 +69,11 @@ export const Place = z.object({
   era: z.string().optional(),
   intro: z.string().optional(),
   heroAssetId: z.string().optional(),
+  /** Other views of the site shown in the hero slot via a toggle: reconstructions, surviving original paint. */
+  altViews: z
+    .array(z.object({ assetId: z.string(), label: z.string().max(4), note: z.string().max(40).optional() }))
+    .max(2)
+    .default([]),
   /** Facts may contain up to 3 inline links in the form [text](place:id). */
   facts: z.array(z.string()).default([]),
   /** Non-history facts (geography, nature, today), shown as icon chips and revealed on tap. */

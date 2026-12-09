@@ -2296,7 +2296,7 @@
     "id": "luxor-temple-recon",
     "path": "media/luxor/luxor-temple-recon.webp",
     "alt": "路克索神殿塔門復原圖：方尖碑成對、旗桿高掛",
-    "credit": "Internet Archive Book Images",
+    "credit": "Georges Perrot & Charles Chipiez（1883）",
     "license": "No restrictions",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_history_of_art_in_ancient_Egypt_(1883)_(14772667175).jpg",
     "kind": "reconstruction",
@@ -2316,7 +2316,7 @@
     "id": "memnon-recon",
     "path": "media/luxor/memnon-recon.webp",
     "alt": "曼農巨像的完整復原圖（《埃及記述》1809）",
-    "credit": "Impr. impériale",
+    "credit": "《埃及記述》Description de l'Égypte（1809）",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Th%C3%A8bes._Memnonium_(Ramesseum)._D%C3%A9tails_de_la_statue_colossalle_de_Memnon._(Restoration)_(NYPL_b14212718-1267952).jpg",
     "kind": "reconstruction",
@@ -2326,7 +2326,7 @@
     "id": "edfu-recon",
     "path": "media/aswan-nile/edfu-recon.webp",
     "alt": "艾德夫神殿塔門與庭院的復原透視圖（1809）",
-    "credit": "Impr. impériale",
+    "credit": "《埃及記述》Description de l'Égypte（1809）",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Edfou_(Idf%C3%BB)_(Apollinopolis_Magna)._Vue_perspective_du_pyl%C3%B4ne_et_de_la_cour_du_Grand_Temple_(NYPL_b14212718-1267890).jpg",
     "kind": "reconstruction",
@@ -2370,6 +2370,24 @@
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lighthouse_-_Thiersch.png",
     "kind": "reconstruction",
+    "essential": true
+  },
+  {
+    "id": "giza-recon",
+    "path": "media/giza/giza-recon.webp",
+    "alt": "吉薩金字塔剛完工時的示意圖：光滑白色外層石、胡夫金字塔金色頂石、神殿與堤道",
+    "credit": "Egypt Explorer 示意圖",
+    "license": "CC0",
+    "kind": "illustration",
+    "essential": true
+  },
+  {
+    "id": "sphinx-recon",
+    "path": "media/giza/sphinx-recon.webp",
+    "alt": "人面獅身原本上色的示意圖：紅褐色臉、藍黃條紋頭巾、藍色鬍鬚",
+    "credit": "Egypt Explorer 示意圖",
+    "license": "CC0",
+    "kind": "illustration",
     "essential": true
   }
 ]

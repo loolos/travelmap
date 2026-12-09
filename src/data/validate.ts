@@ -120,6 +120,7 @@ export function validateContent(raw: RawContent, fileExists?: (publicPath: strin
     p.sourceIds.forEach((s) => sourceIds.has(s) || errors.push(`${L}: unknown source ${s}`));
     p.activityIds.forEach((a) => activityIds.has(a) || errors.push(`${L}: unknown activity ${a}`));
     if (p.heroAssetId && !assetIds.has(p.heroAssetId)) errors.push(`${L}: unknown hero asset ${p.heroAssetId}`);
+    p.altViews.forEach((v) => assetIds.has(v.assetId) || errors.push(`${L}: unknown view asset ${v.assetId}`));
     p.findItems.forEach((f) => f.assetId && !assetIds.has(f.assetId) && errors.push(`${L}: unknown asset ${f.assetId}`));
     p.highlights.forEach((h) => h.assetId && !assetIds.has(h.assetId) && errors.push(`${L}: unknown asset ${h.assetId}`));
     if (p.highlights.length > 10) errors.push(`${L}: at most 10 highlights (has ${p.highlights.length})`);
@@ -234,6 +235,7 @@ export function validateContent(raw: RawContent, fileExists?: (publicPath: strin
   // Every hero/essential asset must be referenced at most... (unused assets are only a warning)
   const used = new Set([
     ...places.map((p) => p.heroAssetId),
+    ...places.flatMap((p) => p.altViews.map((v) => v.assetId)),
     ...places.flatMap((p) => p.findItems.map((f) => f.assetId)),
     ...places.flatMap((p) => p.highlights.map((h) => h.assetId)),
     ...deities.map((d) => d.assetId),
