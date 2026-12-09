@@ -380,3 +380,26 @@ test('survival Arabic: old phrase link redirects, show-to-them card opens', asyn
   await page.getByLabel(/輸入數字/).fill('250');
   await expect(page.getByText('٢٥٠')).toBeVisible();
 });
+
+test('obelisk-raise walks from the quarry to Paris', async ({ page }) => {
+  await page.goto('./#/place/luxor-temple');
+  await page.getByRole('link', { name: /立方尖碑/ }).click();
+  const next = page.getByRole('button', { name: /下一步/ });
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: /敲打/ }).click();
+  await expect(page.getByText('未完成方尖碑', { exact: false }).first()).toBeVisible();
+  await next.click();
+  await page.getByRole('slider', { name: '航程' }).fill('100');
+  await next.click();
+  for (let i = 0; i < 4; i++) await page.getByRole('button', { name: /^拉（/ }).click();
+  await next.click();
+  await page.getByRole('slider', { name: '放沙' }).fill('100');
+  await expect(page.getByText('恩格爾巴赫', { exact: false })).toBeVisible();
+  await next.click();
+  await page.getByRole('slider', { name: '拉繩' }).fill('90');
+  await expect(page.getByText('立起來了')).toBeVisible();
+  await next.click();
+  await page.getByRole('button', { name: /送一座去法國/ }).click();
+  await expect(page.getByText('→ 巴黎協和廣場')).toBeVisible();
+  await page.getByRole('button', { name: '看完整解釋' }).click();
+  await expect(page.getByText('證據等級')).toBeVisible();
+});
