@@ -15,6 +15,7 @@ import { FoodPage } from '../pages/FoodPage';
 import { ArabicPage } from '../pages/ArabicPage';
 import { CurrencyPage } from '../pages/currency/CurrencyPage';
 import { DayPage } from '../pages/DayPage';
+import { MythsPage } from '../pages/MythsPage';
 import { TimelinePage } from '../pages/TimelinePage';
 import { OfflinePage } from '../offline/OfflinePage';
 import { Sheet } from './Sheet';
@@ -159,6 +160,14 @@ export function App() {
           <Route
             path="/knowledge/food"
             element={<Navigate to="/food" replace />}
+          />
+          <Route
+            path="/myths/:mythId?"
+            element={
+              <Sheet title="神話與小故事">
+                <MythsPage />
+              </Sheet>
+            }
           />
           <Route
             path="/day/:roleId?"

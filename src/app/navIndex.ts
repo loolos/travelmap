@@ -1,5 +1,6 @@
 import { activities, artifacts, deities, eras, foods, glyphs, notes, placesByRegion, regions } from '../data/content';
 import { dayRoles } from '../pages/dayData';
+import { mythPath, myths } from '../pages/mythData';
 import { foodCategories, noteCollections } from '../data/schema';
 import { allPhrases, phraseGroups } from '../pages/arabicData';
 import { gameActivityIds, games } from '../pages/games/gamesData';
@@ -149,6 +150,14 @@ export function buildNavIndex(): NavGroup[] {
             icon: '🌅',
           },
           {
+            id: 'myths',
+            to: '/myths',
+            label: '神話與小故事',
+            sub: 'Myths & tales',
+            terms: ['myth', 'story', 'comic', '神話', '故事', '漫畫', '傳說', ...myths.map((m) => m.title)],
+            icon: '📖',
+          },
+          {
             id: 'glyphs',
             to: '/glyphs',
             label: '象形文字小字典',
@@ -163,6 +172,17 @@ export function buildNavIndex(): NavGroup[] {
             icon: c.icon,
           })),
         ],
+      },
+      {
+        title: '神話與小故事',
+        items: myths.map((m) => ({
+          id: `myth:${m.id}`,
+          to: mythPath(m),
+          label: m.title,
+          sub: m.kind,
+          terms: ['myth', 'story', '神話', '故事', '漫畫'],
+          icon: m.icon,
+        })),
       },
     ],
   });
