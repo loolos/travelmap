@@ -404,3 +404,40 @@
   font-size: calc(15px * var(--fs));
   color: var(--muted);
 }
+
+/* ---------- 結業小測驗 ---------- */
+.quizPic {
+  position: relative;
+  margin: 4px 0 8px;
+}
+.quizPic img {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #efe6d4;
+}
+.quizPic figcaption {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: calc(11px * var(--fs));
+}
+.quizGlyph {
+  margin: 4px 0;
+  font-family: Hiero, sans-serif;
+  font-size: calc(88px * var(--fs));
+  line-height: 1.1;
+  text-align: center;
+  color: #2b2418;
+}
+.quizTitle {
+  font-size: calc(22px * var(--fs));
+  font-weight: 800;
+  color: var(--lapis);
+}
