@@ -2516,5 +2516,45 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:DB320_Tomb.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "nmec-hero",
+    "path": "media/cairo/nmec.webp",
+    "alt": "埃及文明博物館外觀",
+    "credit": "Roland Unger",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMEC-Tunnel.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-geese",
+    "path": "media/museums/meidum-geese.webp",
+    "alt": "梅杜姆群鵝壁畫",
+    "credit": "Charles K. Wilkinson",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facsimile_Painting_of_Geese,_Tomb_of_Nefermaat_and_Itet_MET_DT226227.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-mesehti",
+    "path": "media/museums/mesehti.webp",
+    "alt": "美塞赫提墓的士兵模型",
+    "credit": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:50_000_ca._Objekte_zeigt_das_Gro%C3%9Fe_%C3%84gyptische_Museum._10.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "nmec-hall",
+    "path": "media/museums/nmec-mummy-hall.webp",
+    "alt": "文明博物館皇家木乃伊廳",
+    "credit": "User:A._Parrot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mummy_of_Queen_Tiye_of_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
