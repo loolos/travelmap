@@ -1,0 +1,205 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.map {
+  width: 100%;
+  max-height: 40vh;
+  border-radius: 14px;
+  background: var(--sea);
+  touch-action: manipulation;
+}
+.sea {
+  fill: var(--sea);
+}
+.egypt {
+  fill: var(--land);
+  stroke: #cdbf9f;
+  stroke-width: 0.8;
+}
+.other {
+  fill: var(--land-other);
+  stroke: #cdbf9f;
+  stroke-width: 0.6;
+}
+.lake {
+  fill: var(--nile);
+  opacity: 0.8;
+}
+.nile {
+  fill: none;
+  stroke: var(--nile);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+  opacity: 0.7;
+}
+.routeBg {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 6;
+  stroke-opacity: 0.6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.route {
+  fill: none;
+  stroke: var(--gold);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw 2.4s ease-out 0.2s forwards;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.dot {
+  cursor: pointer;
+  opacity: 0;
+  animation: pop 0.35s ease-out forwards;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.dot circle {
+  fill: var(--lapis);
+  stroke: #fff;
+  stroke-width: 2;
+}
+.dot .hit {
+  fill: transparent;
+  stroke: none;
+}
+.dot text {
+  fill: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-anchor: middle;
+  pointer-events: none;
+}
+.on circle:not(.hit) {
+  fill: var(--gold);
+}
+.label {
+  font-size: calc(14px * var(--fs-map));
+  font-weight: 700;
+  fill: var(--ink);
+  paint-order: stroke;
+  stroke: #fffaf0;
+  stroke-width: 4px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .route {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+  .dot {
+    animation: none;
+    opacity: 1;
+  }
+}
+.card {
+  border-radius: 14px;
+  background: var(--panel-2);
+  overflow: hidden;
+}
+.photoWrap {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--sand);
+}
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.nav {
+  position: absolute;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  margin-top: -22px;
+  border: none;
+  border-radius: 22px;
+  background: rgba(255, 250, 240, 0.8);
+  color: var(--ink);
+  font-size: calc(26px * var(--fs));
+  line-height: 1;
+}
+.prev {
+  left: 8px;
+}
+.next {
+  right: 8px;
+}
+.head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px 0;
+}
+.head h2 {
+  flex: 1;
+  margin: 0;
+  font-size: calc(18px * var(--fs));
+}
+.num {
+  width: calc(26px * var(--fs));
+  height: calc(26px * var(--fs));
+  border-radius: 50%;
+  background: var(--gold);
+  color: #fff;
+  font-weight: 700;
+  font-size: calc(14px * var(--fs));
+  display: grid;
+  place-items: center;
+}
+.edit {
+  width: 44px;
+  height: 44px;
+  border: none;
+  background: none;
+  font-size: calc(18px * var(--fs));
+}
+.memory {
+  margin: 6px 12px 4px;
+  font-size: calc(16px * var(--fs));
+  line-height: 1.6;
+}
+.more {
+  display: inline-block;
+  margin: 0 12px 12px;
+  font-size: calc(14px * var(--fs));
+  color: var(--lapis);
+}
+.form {
+  padding: 8px 12px 12px;
+}
+.text {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  font: inherit;
+  font-size: calc(16px * var(--fs));
+  resize: none;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 0;
+  margin-top: 8px;
+}

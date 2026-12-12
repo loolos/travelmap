@@ -18,7 +18,7 @@ const empty = (): Progress => ({ opened: {}, visited: {}, found: {}, deities: {}
 const KEY = 'progress-v1';
 
 let idb: ReturnType<typeof createStore> | null = null;
-const db = () => (idb ??= createStore('travelmap', 'state'));
+export const db = () => (idb ??= createStore('travelmap', 'state'));
 
 let state: Progress = empty();
 const listeners = new Set<() => void>();
