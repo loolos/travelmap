@@ -7,6 +7,7 @@ import { placeById } from '../data/content';
 import { useMediaQuery } from './useMediaQuery';
 import { NotesPage } from '../pages/NotesPage';
 import { JournalPage } from '../pages/JournalPage';
+import { RecapPage } from '../pages/RecapPage';
 import { PrepPage } from '../pages/PrepPage';
 import { DeitiesPage } from '../pages/DeitiesPage';
 import { GlyphsPage } from '../pages/GlyphsPage';
@@ -200,6 +201,14 @@ export function App() {
             element={
               <Sheet title="行前準備">
                 <PrepPage />
+              </Sheet>
+            }
+          />
+          <Route
+            path="/recap/:stopId?"
+            element={
+              <Sheet title="旅程回顧">
+                <RecapPage />
               </Sheet>
             }
           />
