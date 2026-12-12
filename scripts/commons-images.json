@@ -1548,9 +1548,9 @@
     },
     {
       "assetId": "nmec-hero",
-      "article": "National Museum of Egyptian Civilization",
       "dest": "media/cairo/nmec.webp",
-      "alt": "埃及文明博物館外觀"
+      "alt": "埃及文明博物館外觀",
+      "search": "National Museum of Egyptian Civilization Fustat building"
     },
     {
       "assetId": "egyptian-museum-hero",
@@ -1588,10 +1588,10 @@
     },
     {
       "assetId": "art-geese",
-      "article": "Meidum Geese",
       "dest": "media/museums/meidum-geese.webp",
       "alt": "梅杜姆群鵝壁畫",
-      "width": 900
+      "width": 900,
+      "search": "Meidum geese Nefermaat Itet painting"
     },
     {
       "assetId": "art-sheikh",
@@ -1602,17 +1602,17 @@
     },
     {
       "assetId": "art-djoser",
-      "search": "Djoser seated statue Egyptian Museum Cairo",
       "dest": "media/museums/djoser.webp",
       "alt": "左塞爾坐像",
-      "width": 900
+      "width": 900,
+      "search": "Djoser statue serdab Cairo museum limestone"
     },
     {
       "assetId": "art-mesehti",
-      "search": "Mesehti model soldiers Nubian archers",
       "dest": "media/museums/mesehti.webp",
       "alt": "美塞赫提墓的士兵模型",
-      "width": 900
+      "width": 900,
+      "search": "Mesehti soldiers model"
     },
     {
       "assetId": "art-akhenaten",
@@ -1651,10 +1651,10 @@
     },
     {
       "assetId": "art-seqenenre",
-      "article": "Seqenenre Tao",
       "dest": "media/museums/seqenenre.webp",
       "alt": "塞肯內拉・陶的木乃伊頭部",
-      "width": 900
+      "width": 900,
+      "search": "Seqenenre Tao mummy head wounds"
     },
     {
       "assetId": "art-ramesses2-mummy",
@@ -1672,31 +1672,31 @@
     },
     {
       "assetId": "art-ramesses3-mummy",
-      "search": "Ramesses III mummy",
       "dest": "media/museums/ramesses3-mummy.webp",
       "alt": "拉美西斯三世木乃伊",
-      "width": 900
+      "width": 900,
+      "search": "Ramesses III mummy face"
     },
     {
       "assetId": "nmec-parade",
-      "search": "Pharaohs Golden Parade 2021",
       "dest": "media/museums/golden-parade.webp",
       "alt": "2021 年法老金色遊行",
-      "width": 900
+      "width": 900,
+      "search": "Pharaohs Golden Parade vehicle mummy Tahrir"
     },
     {
       "assetId": "nmec-hall",
-      "search": "Royal Mummies Hall National Museum of Egyptian Civilization",
       "dest": "media/museums/nmec-mummy-hall.webp",
       "alt": "文明博物館皇家木乃伊廳",
-      "width": 900
+      "width": 900,
+      "search": "National Museum of Egyptian Civilization mummies"
     },
     {
       "assetId": "em-mariette",
-      "search": "Mariette tomb garden Egyptian Museum Cairo",
       "dest": "media/museums/mariette-tomb.webp",
       "alt": "埃及博物館花園裡的馬里耶特墓",
-      "width": 900
+      "width": 900,
+      "search": "Mariette sarcophagus Egyptian Museum garden"
     },
     {
       "assetId": "db320-photo",

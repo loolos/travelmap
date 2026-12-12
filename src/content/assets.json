@@ -2488,16 +2488,6 @@
     "essential": true
   },
   {
-    "id": "art-seqenenre",
-    "path": "media/museums/seqenenre.webp",
-    "alt": "塞肯內拉・陶的木乃伊頭部",
-    "credit": "Flinders Petrie (1853-1942)",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coffin_Seqenenre_Petrie.png",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "art-ramesses2-mummy",
     "path": "media/museums/ramesses2-mummy.webp",
     "alt": "拉美西斯二世木乃伊",
@@ -2514,26 +2504,6 @@
     "credit": "G. Elliot Smith",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seti_I_mummy_head_profile.png",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "art-ramesses3-mummy",
-    "path": "media/museums/ramesses3-mummy.webp",
-    "alt": "拉美西斯三世木乃伊",
-    "credit": "Wikimedia Commons",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mummy_Cloth_Fragment_MET_43868.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "nmec-parade",
-    "path": "media/museums/golden-parade.webp",
-    "alt": "2021 年法老金色遊行",
-    "credit": "أشرف اليماني",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pharaohs%27_golden_parade_stamps_18.jpg",
     "kind": "photo",
     "essential": true
   },
