@@ -9,6 +9,13 @@ export interface GameInfo {
 /** Offline mini-games (all JS, no network needed). */
 export const games: GameInfo[] = [
   {
+    id: 'quiz',
+    icon: '🎓',
+    name: '結業小測驗',
+    tag: '這趟記住了多少？',
+    terms: ['quiz', '測驗', '考試', '結業', '總複習', '稱號', '問答'],
+  },
+  {
     id: 'lives',
     icon: '🎭',
     name: '三個埃及人的一生',
