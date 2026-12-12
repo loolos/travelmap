@@ -23,6 +23,7 @@ import { GizaScale } from './GizaScale';
 import { MemnonLab } from './MemnonLab';
 import { NameErase } from './NameErase';
 import { ObeliskRaise } from './ObeliskRaise';
+import { GoldenParade } from './GoldenParade';
 
 /** Activity id -> component. Content JSON only names the id; behaviour lives in code. */
 export const activityComponents: Record<string, ComponentType<{ activityId: string }>> = {
@@ -60,4 +61,8 @@ export const activityComponents: Record<string, ComponentType<{ activityId: stri
   'memnon-song': MemnonLab,
   'name-erase': NameErase,
   'obelisk-raise': ObeliskRaise,
+  'royal-mummy-quiz': IdentifyQuiz,
+  'golden-parade': GoldenParade,
+  'treasure-quiz': IdentifyQuiz,
+  'narmer-palette': HotspotDiagram,
 };

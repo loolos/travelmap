@@ -599,5 +599,82 @@
     "photoIds": [
       "punt-photo"
     ]
+  },
+  {
+    "id": "royal-mummy-quiz",
+    "placeId": "nmec",
+    "component": "IdentifyQuiz",
+    "title": "認出法老木乃伊",
+    "label": "認木乃伊",
+    "icon": "⚰️",
+    "question": "同一個廳裡躺著二十多位法老，你認得出誰是誰嗎？",
+    "durationMin": 3,
+    "sourceIds": [
+      "wiki-ramesses2",
+      "wiki-seqenenre",
+      "wiki-hatshepsut",
+      "wiki-ramesses3",
+      "wiki-tiye",
+      "wiki-seti1"
+    ],
+    "photoIds": [
+      "art-ramesses2-mummy",
+      "art-seti1-mummy",
+      "art-tiye-mummy",
+      "db320-photo"
+    ]
+  },
+  {
+    "id": "golden-parade",
+    "placeId": "nmec",
+    "component": "StepTimeline",
+    "title": "法老金色遊行",
+    "label": "法老遊行",
+    "icon": "🚗",
+    "question": "2021 年，22 位法老和王后坐金色專車搬家。誰該排在前面？",
+    "durationMin": 2,
+    "sourceIds": [
+      "wiki-golden-parade"
+    ],
+    "photoIds": []
+  },
+  {
+    "id": "treasure-quiz",
+    "placeId": "egyptian-museum",
+    "component": "IdentifyQuiz",
+    "title": "猜猜鎮館之寶",
+    "label": "鎮館之寶",
+    "icon": "💎",
+    "question": "十幾萬件文物裡，哪幾件一定要看？",
+    "durationMin": 3,
+    "sourceIds": [
+      "wiki-khufu-statuette",
+      "wiki-ka-aper",
+      "wiki-rahotep",
+      "wiki-psusennes",
+      "wiki-merneptah-stele",
+      "wiki-djoser"
+    ],
+    "photoIds": [
+      "art-khufu-statuette",
+      "art-sheikh",
+      "art-rahotep"
+    ]
+  },
+  {
+    "id": "narmer-palette",
+    "placeId": "egyptian-museum",
+    "component": "HotspotDiagram",
+    "title": "讀懂納爾邁調色板",
+    "label": "調色板",
+    "icon": "🛡️",
+    "question": "五千年前的一塊石板，怎麼講「國王統一埃及」？",
+    "durationMin": 2,
+    "sourceIds": [
+      "wiki-narmer-palette"
+    ],
+    "photoIds": [
+      "narmer-photo"
+    ]
   }
 ]

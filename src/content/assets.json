@@ -2376,5 +2376,185 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pharos_of_Alexandria,_reconstruction_2021.jpg",
     "kind": "reconstruction",
     "essential": true
+  },
+  {
+    "id": "egyptian-museum-hero",
+    "path": "media/cairo/egyptian-museum.webp",
+    "alt": "解放廣場旁的埃及博物館粉紅色建築",
+    "credit": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1897_bis_1902_wurde_das_%C3%84gyptische_Museum_in_Kairo_gebaut._04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-khufu-statuette",
+    "path": "media/museums/khufu-statuette.webp",
+    "alt": "胡夫象牙小雕像",
+    "credit": "UserPpPp",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Khufu_in_the_Cairo_Egyptian_Museum.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-khafre",
+    "path": "media/museums/khafre.webp",
+    "alt": "卡夫拉坐像，頭後有老鷹",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kairo_Museum_Sitzstatue_Chephren_06.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-menkaure-triad",
+    "path": "media/museums/menkaure-triad.webp",
+    "alt": "孟卡拉三人像",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_66_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_065.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-rahotep",
+    "path": "media/museums/rahotep-nofret.webp",
+    "alt": "拉霍特普與妻子諾芙蕾特雕像",
+    "credit": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2016-03-29_Rahotep_Nofret_01.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-sheikh",
+    "path": "media/museums/sheikh-el-balad.webp",
+    "alt": "村長木雕像",
+    "credit": "Jon Bodsworth",
+    "license": "Copyrighted free use",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sheik-el-Beled.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-akhenaten",
+    "path": "media/museums/akhenaten.webp",
+    "alt": "阿肯那頓巨像",
+    "credit": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colossal_Statue_of_Amenhotep_IV_from_Karnak,_1356-1350_BCE_(4).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-amenhotep-tiye",
+    "path": "media/museums/amenhotep-tiye.webp",
+    "alt": "阿蒙霍特普三世與泰伊巨像",
+    "credit": "Perez, F. D.",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo_Museum_No._31._Group_of_the_Amenothes_III_and_the_Queen_Taia._(n.d.)_-_front_-_TIMEA.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-merneptah",
+    "path": "media/museums/merneptah-stele.webp",
+    "alt": "梅倫普塔石碑",
+    "credit": "𐰇𐱅𐰚𐰤",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merneptah_Steli_(cropped).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-thuya",
+    "path": "media/museums/thuya.webp",
+    "alt": "圖雅的鍍金面具",
+    "credit": "لا روسا",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_(337).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-psusennes",
+    "path": "media/museums/psusennes.webp",
+    "alt": "普蘇森尼斯一世黃金面具",
+    "credit": "Tjflex2 or (Craig Elliott)",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psusennes_I%27s_Funerary_Mask_in_2012_(cropped).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-ramesses2-mummy",
+    "path": "media/museums/ramesses2-mummy.webp",
+    "alt": "拉美西斯二世木乃伊",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_95_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_097.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-seti1-mummy",
+    "path": "media/museums/seti1-mummy.webp",
+    "alt": "塞提一世木乃伊",
+    "credit": "G. Elliot Smith",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Seti_I_mummy_head_profile.png",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "db320-photo",
+    "path": "media/museums/db320.webp",
+    "alt": "代爾巴赫里王室藏屍洞",
+    "credit": "Keith Hazell",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DB320_Tomb.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "nmec-hero",
+    "path": "media/cairo/nmec.webp",
+    "alt": "埃及文明博物館外觀",
+    "credit": "Roland Unger",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMEC-Tunnel.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-geese",
+    "path": "media/museums/meidum-geese.webp",
+    "alt": "梅杜姆群鵝（壁畫摹本）",
+    "credit": "Charles K. Wilkinson",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facsimile_Painting_of_Geese,_Tomb_of_Nefermaat_and_Itet_MET_DT226227.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-mesehti",
+    "path": "media/museums/mesehti.webp",
+    "alt": "美塞赫提墓的士兵模型",
+    "credit": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:50_000_ca._Objekte_zeigt_das_Gro%C3%9Fe_%C3%84gyptische_Museum._10.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-tiye-mummy",
+    "path": "media/museums/tiye-mummy.webp",
+    "alt": "泰伊王后的木乃伊（早期照片）",
+    "credit": "User:A._Parrot",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mummy_of_Queen_Tiye_of_Egypt.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]

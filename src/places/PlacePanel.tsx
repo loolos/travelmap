@@ -133,7 +133,7 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
                 </>
               )}
               {artifacts.some((a) => a.placeId === place.id) && (
-                <Link to="/collection" className={styles.tab}>
+                <Link to={`/collection?m=${place.id}`} className={styles.tab}>
                   <span aria-hidden="true">🏛️</span> 館藏
                 </Link>
               )}

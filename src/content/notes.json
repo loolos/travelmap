@@ -247,6 +247,44 @@
     "body": "進入前脫鞋，衣著蓋住肩膀和膝蓋，建議穿長褲；女性可能需要頭巾，現場常有袍子可借。"
   },
   {
+    "id": "nmec-tips",
+    "regionId": "cairo",
+    "icon": "⚰️",
+    "title": "文明博物館",
+    "body": "木乃伊廳在地下，光線暗、要保持安靜，可以拍照但不能開閃光燈。先逛木乃伊廳再看主展廳，一般 2 小時夠用；週五晚上常有夜間開放。",
+    "price": {
+      "lowTwd": 350,
+      "highTwd": 400,
+      "lowUsd": 11,
+      "highUsd": 12,
+      "unit": "外國成人票",
+      "note": "約 550 埃鎊；學生票約半價，票價常調整",
+      "asOf": "2026-12",
+      "sourceIds": [
+        "egymonuments-nmec"
+      ]
+    }
+  },
+  {
+    "id": "em-tips",
+    "regionId": "cairo",
+    "icon": "🏛️",
+    "title": "舊埃及博物館",
+    "body": "館很大、標示老舊，展品位置常調動。先鎖定幾件鎮館之寶，一樓看古王國雕像，二樓看塔尼斯寶藏和尤雅墓。不要閃光燈，記得帶水。",
+    "price": {
+      "lowTwd": 350,
+      "highTwd": 400,
+      "lowUsd": 11,
+      "highUsd": 12,
+      "unit": "外國成人票",
+      "note": "約 550 埃鎊；學生票約半價，票價常調整",
+      "asOf": "2026-12",
+      "sourceIds": [
+        "egymonuments-em"
+      ]
+    }
+  },
+  {
     "id": "hist-ancient",
     "regionId": "history",
     "icon": "📜",
@@ -317,6 +355,34 @@
     "title": "1952 年革命與高壩",
     "body": "1952 年軍官發動革命推翻王室，納瑟後來把蘇伊士運河收歸國有，並興建亞斯文高壩。",
     "assetId": "dam-hero"
+  },
+  {
+    "id": "hist-museum-moves",
+    "regionId": "history",
+    "icon": "🏛️",
+    "title": "博物館搬家史",
+    "body": "1863 年法國人馬里耶特在布拉克開了第一座館，淹水後搬到吉薩的宮殿，1902 年再搬進解放廣場的新館。如今寶物又分到大埃及博物館和文明博物館。"
+  },
+  {
+    "id": "hist-mummy-ct",
+    "regionId": "history",
+    "icon": "🩻",
+    "title": "不拆布也能驗屍",
+    "body": "現在研究木乃伊靠 CT 斷層掃描和 DNA，不用拆開繃帶就能看出年齡、疾病、死因和親屬關係。哈特謝普蘇特和泰伊王后，都是這樣被認出來的。"
+  },
+  {
+    "id": "hist-mummy-medicine",
+    "regionId": "history",
+    "icon": "💊",
+    "title": "木乃伊被當成藥",
+    "body": "中世紀到 17 世紀，歐洲藥房賣磨成粉的「木乃伊」，說能治跌打損傷。很多古墓因此被挖，木乃伊被磨碎；19 世紀還流行在派對上公開拆木乃伊。"
+  },
+  {
+    "id": "hist-mummy-word",
+    "regionId": "history",
+    "icon": "🔤",
+    "title": "「木乃伊」這個詞",
+    "body": "來自阿拉伯語 mūmiyā，原意是瀝青。黑黑的古代屍體被誤以為塗滿瀝青，就這樣得名；古埃及人自己叫它 sah，意思是「尊貴的身體」。"
   },
   {
     "id": "gen-dress",
