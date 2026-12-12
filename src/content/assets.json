@@ -2530,7 +2530,7 @@
   {
     "id": "art-geese",
     "path": "media/museums/meidum-geese.webp",
-    "alt": "梅杜姆群鵝壁畫",
+    "alt": "梅杜姆群鵝（壁畫摹本）",
     "credit": "Charles K. Wilkinson",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Facsimile_Painting_of_Geese,_Tomb_of_Nefermaat_and_Itet_MET_DT226227.jpg",
@@ -2548,9 +2548,9 @@
     "essential": true
   },
   {
-    "id": "nmec-hall",
-    "path": "media/museums/nmec-mummy-hall.webp",
-    "alt": "文明博物館皇家木乃伊廳",
+    "id": "art-tiye-mummy",
+    "path": "media/museums/tiye-mummy.webp",
+    "alt": "泰伊王后的木乃伊（早期照片）",
     "credit": "User:A._Parrot",
     "license": "CC0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mummy_of_Queen_Tiye_of_Egypt.jpg",

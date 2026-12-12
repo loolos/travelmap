@@ -1,11 +1,11 @@
 import { useEffect, useRef } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { activityById, artifacts, assetById, assetUrl, eras, placeById, sourceById } from '../data/content';
 import { eraForYear } from '../data/eras';
 import pages from './Pages.module.css';
 import styles from './CollectionPage.module.css';
 
-const halls = [...new Set(artifacts.map((a) => a.hall))];
+const museumIds = [...new Set(artifacts.map((a) => a.placeId))];
 
 /** 館藏圖鑑: museum objects as photo tiles grouped by hall; tapping one opens its story under that hall. */
 export function CollectionPage() {
@@ -18,21 +18,39 @@ export function CollectionPage() {
     if (sel) detailRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   }, [sel]);
 
-  const toggle = (id: string) => navigate(id === artifactId ? '/collection' : `/collection/${id}`, { replace: true });
-  const museums = [...new Set(artifacts.map((a) => a.placeId))].map((id) => placeById.get(id)!);
+  const [params] = useSearchParams();
+  const asked = params.get('m');
+  const museumId = sel?.placeId ?? (asked && museumIds.includes(asked) ? asked : museumIds[0]);
+  const museum = placeById.get(museumId)!;
+  const inMuseum = artifacts.filter((a) => a.placeId === museumId);
+  const halls = [...new Set(inMuseum.map((a) => a.hall))];
+  const toggle = (id: string) =>
+    navigate(id === artifactId ? `/collection?m=${museumId}` : `/collection/${id}`, { replace: true });
 
   return (
     <div>
+      <div className={styles.museums} role="tablist" aria-label="博物館">
+        {museumIds.map((id) => {
+          const m = placeById.get(id)!;
+          return (
+            <Link
+              key={id}
+              to={`/collection?m=${id}`}
+              replace
+              role="tab"
+              aria-selected={id === museumId}
+              className={`${styles.museum} ${id === museumId ? styles.museumOn : ''}`}
+            >
+              {m.shortName ?? m.nameZh}
+            </Link>
+          );
+        })}
+      </div>
       <p className={styles.lead}>
-        {museums.map((m) => (
-          <Link key={m.id} to={`/place/${m.id}`}>
-            {m.nameZh}
-          </Link>
-        ))}
-        的重點藏品，點一下看故事。
+        <Link to={`/place/${museum.id}`}>{museum.nameZh}</Link>的重點藏品，點一下看故事。
       </p>
       {halls.map((hall) => {
-        const list = artifacts.filter((a) => a.hall === hall);
+        const list = inMuseum.filter((a) => a.hall === hall);
         const open = list.find((a) => a.id === sel?.id);
         const era = open?.year !== undefined ? eraForYear(eras, open.year) : undefined;
         const photo = open?.assetId ? assetById.get(open.assetId) : undefined;

@@ -69,7 +69,8 @@
       "hist-saladin",
       "hist-ottoman",
       "hist-muhammad-ali",
-      "hist-1952"
+      "hist-1952",
+      "hist-museum-moves"
     ],
     "activityIds": [
       "market-bargain"
@@ -199,6 +200,226 @@
     "readIds": [
       "cu-prayer",
       "cu-ramadan"
+    ]
+  },
+  {
+    "id": "nmec",
+    "nameZh": "埃及文明博物館",
+    "nameEn": "National Museum of Egyptian Civilization",
+    "shortName": "文明博物館",
+    "aliases": [
+      "木乃伊博物館",
+      "國立埃及文明博物館",
+      "NMEC",
+      "皇家木乃伊廳",
+      "法老木乃伊"
+    ],
+    "regionId": "cairo",
+    "kind": "museum",
+    "coordinates": {
+      "lat": 30.0081,
+      "lon": 31.248
+    },
+    "onItinerary": true,
+    "status": "ready",
+    "question": "二十多位法老，怎麼在 2021 年一起搬家？",
+    "era": "2017 年開放，2021 年皇家木乃伊廳啟用",
+    "intro": "老開羅福斯塔特區的新博物館，地下的皇家木乃伊廳裡，躺著拉美西斯二世、哈特謝普蘇特等古埃及最有名的法老。",
+    "facts": [
+      "2021 年 4 月 3 日，22 具法老和王后木乃伊坐金色專車，從[舊埃及博物館](place:egyptian-museum)遊行到這裡。",
+      "每具木乃伊都躺在充滿氮氣的展櫃裡，控制溫度和濕度，延緩細菌和黴菌破壞。",
+      "主展廳從史前一路講到今天，紡織、書寫、信仰等主題，介紹埃及上萬年的文明。"
+    ],
+    "aspects": [
+      {
+        "kind": "geo",
+        "text": "建在福斯塔特，641 年阿拉伯人在埃及建的第一座首都，旁邊有一座天然湖。"
+      },
+      {
+        "kind": "today",
+        "text": "2021 年法老金色遊行全球直播，讓這座新館一夕成名。"
+      }
+    ],
+    "findItems": [
+      {
+        "id": "nmec-red-hair",
+        "text": "拉美西斯二世木乃伊頭上的紅棕色頭髮",
+        "hint": "木乃伊廳裡找他的展櫃，頭頂還留著一撮稀疏的頭髮。",
+        "assetId": "art-ramesses2-mummy"
+      },
+      {
+        "id": "nmec-wound",
+        "text": "額頭和臉上有好幾道戰傷的法老",
+        "hint": "塞肯內拉・陶，在遊行隊伍裡排第一個，傷口到今天還看得見。"
+      }
+    ],
+    "highlights": [
+      {
+        "id": "nmec-mummy-hall",
+        "name": "皇家木乃伊廳",
+        "icon": "⚰️",
+        "text": "在地下一層，燈光很暗，走道像帝王谷的墓道。每具木乃伊旁邊都放著原本的棺木，介紹他是誰、怎麼死的。"
+      },
+      {
+        "id": "nmec-central",
+        "name": "中央展廳",
+        "icon": "🏺",
+        "text": "一個大廳講完埃及上萬年：史前的石器、法老時代的雕像、科普特時期的布料、伊斯蘭時代的陶器和木雕。"
+      },
+      {
+        "id": "nmec-lake",
+        "name": "艾因西拉湖",
+        "icon": "🌊",
+        "text": "博物館旁的天然湖。從館內大窗看出去，遠方是開羅城堡和穆罕默德・阿里清真寺的圓頂。"
+      }
+    ],
+    "noteIds": [
+      "nmec-tips"
+    ],
+    "builtYear": 2017,
+    "links": [
+      {
+        "kind": "artifact",
+        "id": "ramesses2-mummy"
+      },
+      {
+        "kind": "artifact",
+        "id": "hatshepsut-mummy"
+      },
+      {
+        "kind": "deity",
+        "id": "anubis"
+      }
+    ],
+    "sourceIds": [
+      "wiki-nmec",
+      "egymonuments-nmec",
+      "wiki-golden-parade"
+    ],
+    "heroAssetId": "nmec-hero",
+    "readIds": [
+      "hist-mummy-ct",
+      "hist-mummy-medicine",
+      "hist-mummy-word",
+      "hist-arab"
+    ],
+    "activityIds": [
+      "royal-mummy-quiz",
+      "golden-parade"
+    ]
+  },
+  {
+    "id": "egyptian-museum",
+    "nameZh": "埃及博物館",
+    "nameEn": "Egyptian Museum (Tahrir)",
+    "shortName": "埃及博物館",
+    "aliases": [
+      "舊埃及博物館",
+      "老埃及博物館",
+      "開羅博物館",
+      "解放廣場博物館",
+      "Tahrir Museum",
+      "Cairo Museum"
+    ],
+    "regionId": "cairo",
+    "kind": "museum",
+    "coordinates": {
+      "lat": 30.0478,
+      "lon": 31.2336
+    },
+    "onItinerary": true,
+    "status": "ready",
+    "question": "寶物都搬走了，這座老博物館還剩什麼？",
+    "era": "1902 年開館",
+    "intro": "市中心解放廣場旁的粉紅色老館，一百多年來是全世界古埃及文物最多的地方。",
+    "facts": [
+      "1902 年開館，是中東最早專門為博物館設計的建築，收藏十幾萬件文物。",
+      "圖坦卡門寶藏搬去[大埃及博物館](place:gem)，木乃伊搬去[文明博物館](place:nmec)。",
+      "留下的鎮館之寶很多：納爾邁調色板、胡夫小雕像、塔尼斯的銀棺和黃金面具。"
+    ],
+    "aspects": [
+      {
+        "kind": "geo",
+        "text": "在市中心解放廣場北側，走幾分鐘就到尼羅河邊。"
+      },
+      {
+        "kind": "today",
+        "text": "2011 年革命時，有人闖進館內偷文物，民眾在館外手牽手圍成人牆保護。"
+      }
+    ],
+    "findItems": [
+      {
+        "id": "em-mariette",
+        "text": "館前花園裡，博物館創辦人的石棺和雕像",
+        "hint": "入口前的花園左側，法國考古學家馬里耶特就葬在這裡。"
+      },
+      {
+        "id": "em-narmer-crowns",
+        "text": "納爾邁調色板上，同一位國王戴兩種王冠",
+        "hint": "一樓入口附近展櫃；一面戴高高的白冠，另一面戴紅冠。",
+        "assetId": "narmer-photo"
+      },
+      {
+        "id": "em-khufu-tiny",
+        "text": "金字塔主人胡夫，唯一一尊手掌大的小雕像",
+        "hint": "古王國展區的小玻璃櫃，只有 7.5 公分高，要湊近看。",
+        "assetId": "art-khufu-statuette"
+      }
+    ],
+    "highlights": [
+      {
+        "id": "em-atrium",
+        "name": "中庭巨像",
+        "icon": "🗿",
+        "text": "進門後正前方挑高中庭，阿蒙霍特普三世和王后泰伊並坐的巨像高約 7 公尺，兩人腳邊站著三個小女兒。",
+        "assetId": "art-amenhotep-tiye"
+      },
+      {
+        "id": "em-tanis",
+        "name": "塔尼斯寶藏",
+        "icon": "🪙",
+        "text": "二樓的金銀器展廳。1939 年在三角洲的塔尼斯發現的王墓寶藏，有銀棺、黃金面具和首飾，名氣被二戰蓋過。",
+        "assetId": "art-psusennes"
+      },
+      {
+        "id": "em-animal",
+        "name": "動物木乃伊",
+        "icon": "🐈",
+        "text": "二樓的小展廳，有貓、狗、鱷魚、狒狒，甚至魚和鳥的木乃伊，多半是獻給神的祭品。"
+      }
+    ],
+    "noteIds": [
+      "em-tips"
+    ],
+    "builtYear": 1902,
+    "links": [
+      {
+        "kind": "artifact",
+        "id": "narmer-palette"
+      },
+      {
+        "kind": "artifact",
+        "id": "psusennes-mask"
+      },
+      {
+        "kind": "glyph",
+        "id": "ankh"
+      }
+    ],
+    "sourceIds": [
+      "wiki-egyptian-museum",
+      "egymonuments-em",
+      "emc-official"
+    ],
+    "heroAssetId": "egyptian-museum-hero",
+    "readIds": [
+      "hist-museum-moves",
+      "hist-ancient",
+      "wr-rosetta"
+    ],
+    "activityIds": [
+      "treasure-quiz",
+      "narmer-palette"
     ]
   }
 ]

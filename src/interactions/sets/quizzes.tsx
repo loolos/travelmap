@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import lab from '../Lab.module.css';
 import type { QuizSet } from './types';
+import { royalMummies, tahrirTreasures } from './museumQuizzes';
 
 const SKY = <rect width={320} height={160} fill="#f6dfb0" />;
 const SEA = <rect width={320} height={160} fill="#2f7f9a" />;
@@ -261,4 +262,6 @@ export const reefId: QuizSet = {
 export const quizSets: Record<string, QuizSet> = {
   'black-desert-rocks': desertRocks,
   'crystal-check': crystalCheck,
+  'royal-mummy-quiz': royalMummies,
+  'treasure-quiz': tahrirTreasures,
 };

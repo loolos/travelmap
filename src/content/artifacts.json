@@ -283,5 +283,339 @@
       "wiki-deir-el-medina"
     ],
     "assetId": "art-ostraca"
+  },
+  {
+    "id": "mesehti-soldiers",
+    "placeId": "gem",
+    "hall": "主展廳",
+    "nameZh": "木頭士兵隊",
+    "nameEn": "Soldiers of Mesehti",
+    "icon": "🏹",
+    "era": "第 11 王朝前後・約前 2000 年",
+    "year": -2000,
+    "look": "兩隊各 40 個小兵：淺膚色的拿長矛，深膚色的努比亞弓箭手。",
+    "story": "地方首長美塞赫提的陪葬品。那是國家分裂、各地互打的時代，他希望死後還有一支軍隊保護自己。每個士兵的盾牌圖案都不一樣。",
+    "sourceIds": [
+      "wiki-mesehti",
+      "emc-official"
+    ],
+    "assetId": "art-mesehti"
+  },
+  {
+    "id": "ramesses2-mummy",
+    "placeId": "nmec",
+    "hall": "皇家木乃伊廳",
+    "nameZh": "拉美西斯二世",
+    "nameEn": "Mummy of Ramesses II",
+    "icon": "👑",
+    "era": "第 19 王朝・約前 1213 年過世",
+    "year": -1213,
+    "look": "高挺的鷹鉤鼻和頭頂紅棕色的頭髮。",
+    "story": "他活到九十歲左右，統治 66 年。製作木乃伊時，祭司在他鼻孔裡塞了胡椒粒撐住鼻形。1976 年他還「出國」到巴黎治療黴菌，法國用軍禮迎接。",
+    "sourceIds": [
+      "wiki-ramesses2",
+      "wiki-nmec"
+    ],
+    "assetId": "art-ramesses2-mummy",
+    "activityId": "royal-mummy-quiz"
+  },
+  {
+    "id": "seqenenre-mummy",
+    "placeId": "nmec",
+    "hall": "皇家木乃伊廳",
+    "nameZh": "塞肯內拉・陶",
+    "nameEn": "Mummy of Seqenenre Tao",
+    "icon": "⚔️",
+    "era": "第 17 王朝・約前 1555 年",
+    "year": -1555,
+    "look": "額頭、眼角和臉頰上的斧頭和刀傷。",
+    "story": "他帶頭對抗佔領北埃及的西克索人，死在戰場上。2021 年 CT 掃描發現他雙手可能被綁著，是被俘後處決的。屍體來不及好好處理，表情至今扭曲。",
+    "sourceIds": [
+      "wiki-seqenenre",
+      "wiki-golden-parade"
+    ]
+  },
+  {
+    "id": "hatshepsut-mummy",
+    "placeId": "nmec",
+    "hall": "皇家木乃伊廳",
+    "nameZh": "哈特謝普蘇特",
+    "nameEn": "Mummy of Hatshepsut",
+    "icon": "👸",
+    "era": "第 18 王朝・約前 1458 年",
+    "year": -1458,
+    "look": "一位體型豐腴的女法老，旁邊的小盒子曾裝著她的一顆牙。",
+    "story": "她的木乃伊原本被當成無名的「胖女人」。2007 年，研究人員把一個刻著她名字的小盒裡的臼齒，對上這具木乃伊嘴裡的缺口，才確認是她。",
+    "sourceIds": [
+      "wiki-hatshepsut",
+      "wiki-nmec"
+    ]
+  },
+  {
+    "id": "seti1-mummy",
+    "placeId": "nmec",
+    "hall": "皇家木乃伊廳",
+    "nameZh": "塞提一世",
+    "nameEn": "Mummy of Seti I",
+    "icon": "😌",
+    "era": "第 19 王朝・約前 1279 年",
+    "year": -1279,
+    "look": "公認保存得最好的臉，表情像在安睡。",
+    "story": "拉美西斯二世的父親。他的墓是帝王谷最長、壁畫最精美的一座，木乃伊卻早被盜墓賊扯壞，頭還一度和身體分開。幸好臉完好，三千多年後仍看得出長相。",
+    "sourceIds": [
+      "wiki-seti1",
+      "wiki-royal-cache"
+    ],
+    "assetId": "art-seti1-mummy"
+  },
+  {
+    "id": "ramesses3-mummy",
+    "placeId": "nmec",
+    "hall": "皇家木乃伊廳",
+    "nameZh": "拉美西斯三世",
+    "nameEn": "Mummy of Ramesses III",
+    "icon": "🗡️",
+    "era": "第 20 王朝・約前 1155 年",
+    "year": -1155,
+    "look": "脖子上纏得特別厚的亞麻布。",
+    "story": "古代文件記載後宮有人密謀殺他。2012 年 CT 掃描發現厚布底下的喉嚨有一道深深的刀傷，腳趾也被砍斷過：謀殺成功了。",
+    "sourceIds": [
+      "wiki-ramesses3"
+    ]
+  },
+  {
+    "id": "tiye-mummy",
+    "placeId": "nmec",
+    "hall": "皇家木乃伊廳",
+    "nameZh": "泰伊王后",
+    "nameEn": "Mummy of Queen Tiye",
+    "icon": "💇",
+    "era": "第 18 王朝・約前 1338 年",
+    "year": -1338,
+    "look": "一頭保存完好的長髮。",
+    "story": "平民出身的王后、圖坦卡門的奶奶。她的木乃伊在帝王谷被稱作「老婦人」，2010 年用 DNA 和圖坦卡門墓裡的一綹頭髮比對，才知道是她。",
+    "sourceIds": [
+      "wiki-tiye",
+      "wiki-golden-parade"
+    ],
+    "assetId": "art-tiye-mummy"
+  },
+  {
+    "id": "narmer-palette",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "納爾邁調色板",
+    "nameEn": "Narmer Palette",
+    "icon": "🛡️",
+    "era": "第 1 王朝前後・約前 3100 年",
+    "year": -3100,
+    "look": "一面戴白冠打敵人，另一面戴紅冠巡視，兩隻長頸怪獸的脖子纏在一起。",
+    "story": "1898 年在上埃及的古城出土，常被當成「上下埃及統一」的紀念碑。它本來是磨眼影顏料的盤子，但這麼大又刻滿圖，應該是獻給神廟的禮器。",
+    "sourceIds": [
+      "wiki-narmer-palette",
+      "emc-official"
+    ],
+    "assetId": "narmer-photo",
+    "activityId": "narmer-palette"
+  },
+  {
+    "id": "djoser-statue",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "左塞爾坐像",
+    "nameEn": "Statue of Djoser",
+    "icon": "🪑",
+    "era": "第 3 王朝・約前 2650 年",
+    "year": -2650,
+    "look": "眼窩是空的，臉看起來有點兇。",
+    "story": "最早的真人大小法老坐像，原本放在階梯金字塔旁的密室，只從牆上兩個小孔「往外看」。眼睛原本嵌著寶石，被盜墓賊挖走了；現場密室裡放的是複製品。",
+    "sourceIds": [
+      "wiki-djoser",
+      "emc-official"
+    ]
+  },
+  {
+    "id": "khufu-statuette",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "胡夫小雕像",
+    "nameEn": "Khufu Statuette",
+    "icon": "🔍",
+    "era": "第 4 王朝・約前 2560 年",
+    "year": -2560,
+    "look": "只有 7.5 公分高的象牙小人，拿著連枷坐在王座上。",
+    "story": "蓋了最大金字塔的國王，留下最小的完整雕像。1903 年考古學家皮特里先挖到斷掉的身體，叫工人篩了三週的土，才找回那顆小小的頭。",
+    "sourceIds": [
+      "wiki-khufu-statuette",
+      "emc-official"
+    ],
+    "assetId": "art-khufu-statuette"
+  },
+  {
+    "id": "khafre-statue",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "卡夫拉坐像",
+    "nameEn": "Khafre Enthroned",
+    "icon": "🦅",
+    "era": "第 4 王朝・約前 2550 年",
+    "year": -2550,
+    "look": "繞到側面看：一隻老鷹從背後張開翅膀抱住國王的頭。",
+    "story": "第二大金字塔的主人。這尊硬石坐像 1860 年在人面獅身像旁的河谷神殿裡，被發現倒栽在一口坑中。老鷹是荷魯斯神，表示國王受神保護。",
+    "sourceIds": [
+      "wiki-khafre-enthroned"
+    ],
+    "assetId": "art-khafre"
+  },
+  {
+    "id": "menkaure-triad",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "孟卡拉三人像",
+    "nameEn": "Triad of Menkaure",
+    "icon": "👥",
+    "era": "第 4 王朝・約前 2520 年",
+    "year": -2520,
+    "look": "國王站中間，左右是哈索爾女神和一位地方女神，大家手挽手。",
+    "story": "第三座金字塔主人的雕像。考古隊在他的河谷神殿找到好幾組，每組搭配不同州的守護女神，可能原本一州一組，象徵全國都擁護國王。",
+    "sourceIds": [
+      "wiki-menkaure",
+      "emc-official"
+    ],
+    "assetId": "art-menkaure-triad"
+  },
+  {
+    "id": "rahotep-nofret",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "拉霍特普夫婦",
+    "nameEn": "Rahotep and Nofret",
+    "icon": "👀",
+    "era": "第 4 王朝・約前 2600 年",
+    "year": -2600,
+    "look": "用水晶嵌的眼睛，還有男深女淺的膚色。",
+    "story": "王子拉霍特普和妻子諾芙蕾特，四千六百年前的顏色幾乎沒褪。傳說 1871 年出土時，工人在火光下看到那雙水晶眼睛，嚇得丟下工具跑掉。",
+    "sourceIds": [
+      "wiki-rahotep",
+      "emc-official"
+    ],
+    "assetId": "art-rahotep"
+  },
+  {
+    "id": "meidum-geese",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "梅杜姆群鵝",
+    "nameEn": "Meidum Geese",
+    "icon": "🪿",
+    "era": "第 4 王朝・約前 2600 年",
+    "year": -2600,
+    "look": "六隻鵝左右對稱，在草地上低頭覓食。",
+    "story": "從一座古墓牆上揭下的灰泥畫，被稱為「埃及的蒙娜麗莎」。2021 年有學者質疑它是 19 世紀的仿作，因為其中兩種鵝不在埃及；多數專家仍認為是真品。",
+    "sourceIds": [
+      "wiki-meidum-geese"
+    ],
+    "assetId": "art-geese"
+  },
+  {
+    "id": "sheikh-el-balad",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・古王國",
+    "nameZh": "村長木像",
+    "nameEn": "Sheikh el-Balad (Ka-aper)",
+    "icon": "🧔",
+    "era": "第 5 王朝・約前 2500 年",
+    "year": -2500,
+    "look": "圓圓的臉、微胖的肚子，拄著手杖。",
+    "story": "這是一位叫卡阿培爾的祭司。1860 年代出土時，挖掘的工人驚呼：「這不是我們的村長嗎！」從此大家都叫他「村長」。四千五百年前的木頭能留下來很少見。",
+    "sourceIds": [
+      "wiki-ka-aper",
+      "emc-official"
+    ],
+    "assetId": "art-sheikh"
+  },
+  {
+    "id": "akhenaten-colossus",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・中王國到新王國",
+    "nameZh": "阿肯那頓巨像",
+    "nameEn": "Colossus of Akhenaten",
+    "icon": "☀️",
+    "era": "第 18 王朝・約前 1350 年",
+    "year": -1350,
+    "look": "長長的臉、厚嘴唇、細腰和突出的肚子。",
+    "story": "這位法老只拜太陽圓盤阿頓。他的雕像故意畫得怪異，和之前法老的完美身材很不一樣，學者至今爭論這是藝術風格，還是他真的長這樣。",
+    "sourceIds": [
+      "wiki-akhenaten"
+    ],
+    "assetId": "art-akhenaten"
+  },
+  {
+    "id": "amenhotep-tiye",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・中王國到新王國",
+    "nameZh": "國王與王后巨像",
+    "nameEn": "Colossal statue of Amenhotep III and Tiye",
+    "icon": "💑",
+    "era": "第 18 王朝・約前 1370 年",
+    "year": -1370,
+    "look": "國王和王后一樣大，並肩坐著。",
+    "story": "王后的雕像和國王一樣大，在古埃及很少見，可見泰伊地位多高。巨像從路克索西岸的神殿遺址拼回來，現在是中庭的主角。",
+    "sourceIds": [
+      "wiki-amenhotep3",
+      "wiki-tiye",
+      "emc-official"
+    ],
+    "assetId": "art-amenhotep-tiye"
+  },
+  {
+    "id": "merneptah-stele",
+    "placeId": "egyptian-museum",
+    "hall": "一樓・中王國到新王國",
+    "nameZh": "梅倫普塔石碑",
+    "nameEn": "Merneptah Stele",
+    "icon": "📜",
+    "era": "第 19 王朝・約前 1208 年",
+    "year": -1208,
+    "look": "三公尺高的黑色石碑，下方一行字裡有「以色列」。",
+    "story": "拉美西斯二世的兒子刻下的戰功紀錄，其中一句說「以色列被毀，沒有後代」。這是目前已知最早提到以色列的古代文字。",
+    "sourceIds": [
+      "wiki-merneptah-stele"
+    ],
+    "assetId": "art-merneptah"
+  },
+  {
+    "id": "yuya-thuya",
+    "placeId": "egyptian-museum",
+    "hall": "二樓・墓中寶藏",
+    "nameZh": "尤雅與圖雅",
+    "nameEn": "Treasures of Yuya and Thuya",
+    "icon": "🛏️",
+    "era": "第 18 王朝・約前 1380 年",
+    "year": -1380,
+    "look": "兩人的木乃伊、鍍金面具、椅子和戰車。",
+    "story": "泰伊王后的父母，平民卻葬進帝王谷。1905 年他們的墓幾乎完好地被發現，是圖坦卡門之前最轟動的發現。女兒泰伊搬去文明博物館，父母還留在這裡。",
+    "sourceIds": [
+      "wiki-kv46",
+      "emc-official"
+    ],
+    "assetId": "art-thuya"
+  },
+  {
+    "id": "psusennes-mask",
+    "placeId": "egyptian-museum",
+    "hall": "二樓・墓中寶藏",
+    "nameZh": "塔尼斯銀棺",
+    "nameEn": "Silver coffin and gold mask of Psusennes I",
+    "icon": "🪙",
+    "era": "第 21 王朝・約前 1000 年",
+    "year": -1000,
+    "look": "老鷹頭的純銀棺材，和一副黃金面具。",
+    "story": "當時埃及缺銀，銀比金子還貴。1940 年法國考古學家在三角洲的塔尼斯打開這座未被盜的王墓，寶藏不輸圖坦卡門，但碰上二戰，幾乎沒人注意。",
+    "sourceIds": [
+      "wiki-psusennes",
+      "emc-official"
+    ],
+    "assetId": "art-psusennes"
   }
 ]
