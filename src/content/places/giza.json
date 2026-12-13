@@ -424,5 +424,158 @@
       "wr-sphinx",
       "sahara-wind"
     ]
+  },
+  {
+    "id": "saqqara",
+    "nameZh": "薩卡拉",
+    "nameEn": "Saqqara",
+    "shortName": "薩卡拉墓地",
+    "aliases": [
+      "沙卡拉",
+      "塞加拉",
+      "階梯金字塔",
+      "左塞爾金字塔",
+      "Step Pyramid",
+      "Djoser",
+      "Sakkara"
+    ],
+    "regionId": "giza",
+    "kind": "tomb",
+    "coordinates": {
+      "lat": 29.8713,
+      "lon": 31.2165
+    },
+    "onItinerary": true,
+    "status": "ready",
+    "era": "古王國第三王朝，約前 27 世紀",
+    "intro": "古都孟菲斯的大墓地，最有名的是左塞爾的階梯金字塔，世界上最早的大型石造建築。",
+    "heroAssetId": "saqqara-hero",
+    "question": "金字塔一開始為什麼是一層一層的？",
+    "facts": [
+      "約前 2670 年為法老左塞爾（Djoser）所建，比[胡夫金字塔](place:giza-khufu)早約一百年。",
+      "設計者伊姆霍特普（Imhotep）在兩千多年後被當成醫藥與智慧之神來拜。",
+      "從第一王朝用到羅馬時代，三千年間的墓沿著沙漠邊緣綿延約 7 公里。"
+    ],
+    "aspects": [
+      {
+        "kind": "geo",
+        "text": "在尼羅河西岸的沙漠台地邊緣，往北約 15 公里是吉薩，往南望得見達舒爾的金字塔。"
+      },
+      {
+        "kind": "today",
+        "text": "至今仍在挖掘：近年陸續發現上百具彩繪木棺和動物木乃伊，新墓不時開放參觀。"
+      }
+    ],
+    "findItems": [
+      {
+        "id": "saq-serdab",
+        "text": "從石盒子兩個小孔往外看的左塞爾像",
+        "hint": "階梯金字塔北面底部，一個斜靠著塔身的石盒子，湊近小孔往裡看。現場是複製品。"
+      },
+      {
+        "id": "saq-reed-columns",
+        "text": "刻成一束束蘆葦模樣的石柱",
+        "hint": "從唯一的入口走進柱廊，石柱連在牆上，表面是一條條直紋。",
+        "assetId": "hl-saq-colonnade"
+      },
+      {
+        "id": "saq-mereruka-statue",
+        "text": "從牆上假門裡「走出來」的梅雷魯卡像",
+        "hint": "梅雷魯卡墓最裡面的祭祀大廳，正面牆上的壁龕裡站著墓主的石像。"
+      }
+    ],
+    "highlights": [
+      {
+        "id": "saq-step",
+        "name": "階梯金字塔",
+        "icon": "🔺",
+        "text": "六層、原高約 62 公尺，一開始只是一座方形的石造馬斯塔巴，後來一再加大、往上疊成六層。地底有長達好幾公里的通道，部分牆面貼著藍綠色的彩釉磚。整修十多年後，2020 年重新開放內部。",
+        "assetId": "saqqara-hero"
+      },
+      {
+        "id": "saq-colonnade",
+        "name": "入口柱廊",
+        "icon": "🏛️",
+        "text": "圍牆約 10 公尺高，牆上有十多道假門，只有一道是真的。走進去是一條石柱長廊，石匠把石頭刻成蘆葦束和木頭的樣子，因為之前的建築都是用這些材料蓋的。",
+        "assetId": "hl-saq-colonnade"
+      },
+      {
+        "id": "saq-hebsed",
+        "name": "賽德節廣場",
+        "icon": "🏃",
+        "text": "賽德節是國王在位約 30 年時的慶典，國王要繞場奔跑，證明自己還有力氣統治。廣場兩側的小禮拜堂只是實心的外殼，進不去，是給國王在來世永遠過節用的。",
+        "assetId": "hl-saq-hebsed"
+      },
+      {
+        "id": "saq-serdab",
+        "name": "密室國王像",
+        "icon": "👀",
+        "text": "「塞爾達布」是封死的小密室，國王像透過牆上兩個小孔望著外面的祭品。真品現在在開羅的埃及博物館，這裡放的是複製品。",
+        "assetId": "hl-saq-serdab"
+      },
+      {
+        "id": "saq-unas",
+        "name": "烏納斯金字塔",
+        "icon": "📜",
+        "text": "第五王朝最後一位國王烏納斯的金字塔，約前 2350 年。外表已塌成一堆石頭，墓室牆上卻刻滿藍綠色的象形文字，是目前所知最早的「金字塔銘文」。",
+        "assetId": "hl-saq-unas"
+      },
+      {
+        "id": "saq-serapeum",
+        "name": "塞拉比尤姆",
+        "icon": "🐂",
+        "text": "埋葬阿匹斯神牛的地下長廊。兩側石室裡放著二十多具花崗岩大石棺，每具重達數十噸。1851 年法國人馬里耶特循著埋在沙裡的人面獅身像大道找到這裡。要另外買票。",
+        "assetId": "hl-serapeum"
+      },
+      {
+        "id": "saq-mereruka",
+        "name": "梅雷魯卡墓",
+        "icon": "🏠",
+        "text": "第六王朝宰相梅雷魯卡的家族墓，有三十多個房間。牆上的浮雕像一部生活紀錄片：獵河馬、捕魚、做珠寶、餵羚羊。",
+        "assetId": "hl-mereruka"
+      },
+      {
+        "id": "saq-ti",
+        "name": "提伊墓",
+        "icon": "🐄",
+        "text": "第五王朝官員提伊的馬斯塔巴墓，以細緻的浮雕出名：農夫趕牛過河、工匠造船、在紙莎草叢裡打獵。密室小窗裡還站著他的雕像（複製品）。",
+        "assetId": "hl-saq-ti"
+      },
+      {
+        "id": "saq-museum",
+        "name": "伊姆霍特普館",
+        "icon": "🏺",
+        "text": "入口處的小博物館，2006 年開館，展出薩卡拉出土的文物。有一間紀念法國考古學家勞爾，他花了七十多年研究和修復階梯金字塔。",
+        "assetId": "hl-imhotep-museum"
+      }
+    ],
+    "noteIds": [
+      "saqqara-tips"
+    ],
+    "readIds": [
+      "hist-imhotep",
+      "wr-pyramid-texts",
+      "hist-apis",
+      "hist-museum-moves"
+    ],
+    "builtYear": -2670,
+    "activityIds": [
+      "pyramid-evolution"
+    ],
+    "links": [
+      {
+        "kind": "artifact",
+        "id": "djoser-statue"
+      },
+      {
+        "kind": "role",
+        "id": "artisan"
+      }
+    ],
+    "sourceIds": [
+      "wiki-djoser-pyramid",
+      "wiki-saqqara",
+      "unesco-memphis"
+    ]
   }
 ]

@@ -2660,7 +2660,7 @@
   {
     "id": "hl-mereruka",
     "path": "media/highlights/mereruka.webp",
-    "alt": "梅雷魯卡馬斯塔巴墓",
+    "alt": "梅雷魯卡墓的捕魚浮雕",
     "credit": "LBM1948",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_03.jpg",
@@ -2670,10 +2670,30 @@
   {
     "id": "hl-saq-ti",
     "path": "media/highlights/saq-ti.webp",
-    "alt": "提伊馬斯塔巴墓裡的日常生活浮雕",
+    "alt": "提伊墓密室小窗裡的提伊像",
     "credit": "Einsamer Schütze",
     "license": "CC BY-SA 3.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastaba_of_Ti_10.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-serdab",
+    "path": "media/highlights/saq-serdab.webp",
+    "alt": "左塞爾坐像真品（現藏開羅埃及博物館，密室裡放的是複製品）",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_42_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_039_(cropped).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-serapeum",
+    "path": "media/highlights/serapeum.webp",
+    "alt": "塞拉比尤姆地下墓道的入口",
+    "credit": "Happa",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serapeum_gate.jpg",
     "kind": "photo",
     "essential": true
   }
