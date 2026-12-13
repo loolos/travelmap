@@ -2588,16 +2588,6 @@
     "essential": true
   },
   {
-    "id": "hl-saq-serdab",
-    "path": "media/highlights/saq-serdab.webp",
-    "alt": "密室小孔裡的左塞爾像",
-    "credit": "Wikimedia Commons",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_42_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_039_(cropped).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "hl-saq-unas",
     "path": "media/highlights/saq-unas.webp",
     "alt": "烏納斯金字塔",
@@ -2614,26 +2604,6 @@
     "credit": "Vincent Brown",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burial_chamber_in_Unas%27_pyramid.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "hl-serapeum",
-    "path": "media/highlights/serapeum.webp",
-    "alt": "塞拉比尤姆地下長廊與花崗岩石棺",
-    "credit": "Happa",
-    "license": "CC BY 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serapeum_gate.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
-    "id": "hl-saq-ti",
-    "path": "media/highlights/saq-ti.webp",
-    "alt": "提伊馬斯塔巴墓裡的日常生活浮雕",
-    "credit": "Unknown",
-    "license": "Public domain",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saqqara._Mastaba_van_Ti_Reli%C3%ABf_Agrarische_taferelen,_GDE002699.jpg",
     "kind": "photo",
     "essential": true
   },

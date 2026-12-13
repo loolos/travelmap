@@ -1692,10 +1692,10 @@
     },
     {
       "assetId": "hl-saq-serdab",
-      "search": "Serdab Djoser statue Saqqara",
       "dest": "media/highlights/saq-serdab.webp",
       "alt": "密室小孔裡的左塞爾像",
-      "width": 900
+      "width": 900,
+      "search": "Serdab Djoser pyramid Saqqara replica statue"
     },
     {
       "assetId": "hl-saq-unas",
@@ -1713,24 +1713,24 @@
     },
     {
       "assetId": "hl-serapeum",
-      "article": "Serapeum of Saqqara",
       "dest": "media/highlights/serapeum.webp",
       "alt": "塞拉比尤姆地下長廊與花崗岩石棺",
-      "width": 900
+      "width": 900,
+      "search": "Serapeum Saqqara sarcophagus tunnel"
     },
     {
       "assetId": "hl-mereruka",
-      "article": "Mastaba of Mereruka",
       "dest": "media/highlights/mereruka.webp",
       "alt": "梅雷魯卡馬斯塔巴墓",
-      "width": 900
+      "width": 900,
+      "search": "Mereruka mastaba Saqqara relief"
     },
     {
       "assetId": "hl-saq-ti",
-      "search": "Mastaba of Ti Saqqara relief",
       "dest": "media/highlights/saq-ti.webp",
       "alt": "提伊馬斯塔巴墓裡的日常生活浮雕",
-      "width": 900
+      "width": 900,
+      "article": "Mastaba of Ti"
     },
     {
       "assetId": "hl-imhotep-museum",
