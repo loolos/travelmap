@@ -676,5 +676,27 @@
     "photoIds": [
       "narmer-photo"
     ]
+  },
+  {
+    "id": "pyramid-evolution",
+    "placeId": "saqqara",
+    "component": "StepTimeline",
+    "title": "金字塔演化",
+    "label": "金字塔演化",
+    "icon": "🎮",
+    "question": "金字塔不是一開始就長這樣。從最早排到最晚？",
+    "durationMin": 2,
+    "sourceIds": [
+      "wiki-djoser-pyramid",
+      "wiki-meidum",
+      "wiki-bent-pyramid"
+    ],
+    "photoIds": [
+      "evo-mastaba",
+      "saqqara-hero",
+      "evo-meidum",
+      "evo-bent",
+      "evo-red"
+    ]
   }
 ]

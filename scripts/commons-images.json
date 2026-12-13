@@ -1669,6 +1669,103 @@
       "dest": "media/museums/tiye-mummy.webp",
       "alt": "泰伊王后的木乃伊（早期照片）",
       "width": 900
+    },
+    {
+      "assetId": "saqqara-hero",
+      "article": "Pyramid of Djoser",
+      "dest": "media/giza/saqqara.webp",
+      "alt": "薩卡拉的左塞爾階梯金字塔"
+    },
+    {
+      "assetId": "hl-saq-colonnade",
+      "search": "Djoser complex entrance colonnade Saqqara",
+      "dest": "media/highlights/saq-colonnade.webp",
+      "alt": "左塞爾建築群入口的柱廊",
+      "width": 900
+    },
+    {
+      "assetId": "hl-saq-hebsed",
+      "search": "Heb Sed court Djoser Saqqara chapels",
+      "dest": "media/highlights/saq-hebsed.webp",
+      "alt": "賽德節廣場的假禮拜堂",
+      "width": 900
+    },
+    {
+      "assetId": "hl-saq-serdab",
+      "dest": "media/highlights/saq-serdab.webp",
+      "alt": "左塞爾坐像真品",
+      "width": 900,
+      "file": "Cairo, Egyptian Museum, Antiquities, photo 42 of 97 - Archivio fotografico Museo Egizio, Turin Album3 039 (cropped).jpg"
+    },
+    {
+      "assetId": "hl-saq-unas",
+      "article": "Pyramid of Unas",
+      "dest": "media/highlights/saq-unas.webp",
+      "alt": "烏納斯金字塔",
+      "width": 900
+    },
+    {
+      "assetId": "hl-saq-texts",
+      "search": "Pyramid Texts Unas burial chamber",
+      "dest": "media/highlights/saq-texts.webp",
+      "alt": "烏納斯墓室牆上的金字塔銘文",
+      "width": 900
+    },
+    {
+      "assetId": "hl-serapeum",
+      "dest": "media/highlights/serapeum.webp",
+      "alt": "塞拉比尤姆地下墓道的入口",
+      "width": 900,
+      "file": "Serapeum_gate.jpg"
+    },
+    {
+      "assetId": "hl-mereruka",
+      "dest": "media/highlights/mereruka.webp",
+      "alt": "梅雷魯卡墓的捕魚浮雕",
+      "width": 900,
+      "search": "Mereruka mastaba Saqqara relief"
+    },
+    {
+      "assetId": "hl-saq-ti",
+      "dest": "media/highlights/saq-ti.webp",
+      "alt": "提伊墓密室小窗裡的提伊像",
+      "width": 900,
+      "article": "Mastaba of Ti"
+    },
+    {
+      "assetId": "hl-imhotep-museum",
+      "article": "Imhotep Museum",
+      "dest": "media/highlights/imhotep-museum.webp",
+      "alt": "薩卡拉入口的伊姆霍特普博物館",
+      "width": 900
+    },
+    {
+      "assetId": "evo-mastaba",
+      "article": "Mastaba",
+      "dest": "media/photos/evo-mastaba.webp",
+      "alt": "馬斯塔巴墓",
+      "width": 900
+    },
+    {
+      "assetId": "evo-meidum",
+      "article": "Meidum",
+      "dest": "media/photos/evo-meidum.webp",
+      "alt": "美杜姆金字塔，外層崩塌後像一座塔",
+      "width": 900
+    },
+    {
+      "assetId": "evo-bent",
+      "article": "Bent Pyramid",
+      "dest": "media/photos/evo-bent.webp",
+      "alt": "達舒爾的彎曲金字塔",
+      "width": 900
+    },
+    {
+      "assetId": "evo-red",
+      "article": "Red Pyramid",
+      "dest": "media/photos/evo-red.webp",
+      "alt": "達舒爾的紅色金字塔",
+      "width": 900
     }
   ]
 }

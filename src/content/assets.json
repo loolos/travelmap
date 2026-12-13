@@ -2556,5 +2556,145 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mummy_of_Queen_Tiye_of_Egypt.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "saqqara-hero",
+    "path": "media/giza/saqqara.webp",
+    "alt": "薩卡拉的左塞爾階梯金字塔",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-colonnade",
+    "path": "media/highlights/saq-colonnade.webp",
+    "alt": "左塞爾建築群入口的柱廊",
+    "credit": "MusikAnimal",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rear_of_funerary_complex_of_Djoser_Saqqara.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-hebsed",
+    "path": "media/highlights/saq-hebsed.webp",
+    "alt": "賽德節廣場的假禮拜堂",
+    "credit": "Daniel Mayer",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saqqara_-_Pyramid_of_Djoser_complex_-_Heb-sed_Court_-_chapel.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-unas",
+    "path": "media/highlights/saq-unas.webp",
+    "alt": "烏納斯金字塔",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unas-Pyramide_(Sakkara)_08.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-texts",
+    "path": "media/highlights/saq-texts.webp",
+    "alt": "烏納斯墓室牆上的金字塔銘文",
+    "credit": "Vincent Brown",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burial_chamber_in_Unas%27_pyramid.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-imhotep-museum",
+    "path": "media/highlights/imhotep-museum.webp",
+    "alt": "薩卡拉入口的伊姆霍特普博物館",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imhotep-Museum_(Sakkara)_02.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "evo-mastaba",
+    "path": "media/photos/evo-mastaba.webp",
+    "alt": "馬斯塔巴墓",
+    "credit": "Jon Bodsworth",
+    "license": "Copyrighted free use",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastaba-faraoun-3.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "evo-meidum",
+    "path": "media/photos/evo-meidum.webp",
+    "alt": "美杜姆金字塔，外層崩塌後像一座塔",
+    "credit": "Kurohito",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meidoum03.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "evo-bent",
+    "path": "media/photos/evo-bent.webp",
+    "alt": "達舒爾的彎曲金字塔",
+    "credit": "lienyuan lee",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "evo-red",
+    "path": "media/photos/evo-red.webp",
+    "alt": "達舒爾的紅色金字塔",
+    "credit": "Olaf Tausch",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rote_Pyramide_(Dahschur)_04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-mereruka",
+    "path": "media/highlights/mereruka.webp",
+    "alt": "梅雷魯卡墓的捕魚浮雕",
+    "credit": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_03.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-ti",
+    "path": "media/highlights/saq-ti.webp",
+    "alt": "提伊墓密室小窗裡的提伊像",
+    "credit": "Einsamer Schütze",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastaba_of_Ti_10.JPG",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-serdab",
+    "path": "media/highlights/saq-serdab.webp",
+    "alt": "左塞爾坐像真品（現藏開羅埃及博物館，密室裡放的是複製品）",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_42_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_039_(cropped).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-serapeum",
+    "path": "media/highlights/serapeum.webp",
+    "alt": "塞拉比尤姆地下墓道的入口",
+    "credit": "Happa",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serapeum_gate.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
