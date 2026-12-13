@@ -2656,5 +2656,25 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rote_Pyramide_(Dahschur)_04.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "hl-mereruka",
+    "path": "media/highlights/mereruka.webp",
+    "alt": "梅雷魯卡馬斯塔巴墓",
+    "credit": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saqqara,_Mereruka_1999_03.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-saq-ti",
+    "path": "media/highlights/saq-ti.webp",
+    "alt": "提伊馬斯塔巴墓裡的日常生活浮雕",
+    "credit": "Einsamer Schütze",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mastaba_of_Ti_10.JPG",
+    "kind": "photo",
+    "essential": true
   }
 ]
