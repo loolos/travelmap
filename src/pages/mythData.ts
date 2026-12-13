@@ -300,7 +300,7 @@ export const myths: Myth[] = [
   },
   {
     id: 'mariette-serapeum',
-    title: '沙裡露出的人面獅身像',
+    title: '馬里耶特與神牛地下墓',
     icon: '🐂',
     kind: '古代故事',
     question: '一顆露出沙地的石頭頭像，怎麼帶人找到神牛的地下墓？',
