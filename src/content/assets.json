@@ -2696,5 +2696,85 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serapeum_gate.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "art-seated-scribe",
+    "path": "media/museums/seated-scribe.webp",
+    "alt": "開羅的書記官坐像",
+    "credit": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2016-03-29_Schreiberstatue.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-seneb",
+    "path": "media/museums/seneb.webp",
+    "alt": "侏儒塞內布一家",
+    "credit": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Seneb_01.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-tanis-sphinx",
+    "path": "media/museums/tanis-sphinx.webp",
+    "alt": "塔尼斯的獅鬃人面獅身像",
+    "credit": "Wikimedia Commons",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cairo,_Egyptian_Museum,_Antiquities,_photo_81_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_083.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-kawit",
+    "path": "media/museums/kawit.webp",
+    "alt": "卡維特石棺的浮雕",
+    "credit": "Clemens Schmillen",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sarcophagus_of_kauit-3.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-amarna-floor",
+    "path": "media/museums/amarna-floor.webp",
+    "alt": "阿瑪納宮殿的彩繪地板",
+    "credit": "Ovedc",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Egyptian_Museum_(Cairo)_-_180.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-ramesses-hauron",
+    "path": "media/museums/ramesses-hauron.webp",
+    "alt": "鷹神浩倫護著小拉美西斯",
+    "credit": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Ramses_II_Horon_03.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-animal-mummies",
+    "path": "media/museums/animal-mummies.webp",
+    "alt": "動物木乃伊",
+    "credit": "Warren LeMay from Cincinnati, OH, United States",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Animal_Mummies,_Egyptian_Museum,_al-Q%C4%81hirah,_CG,_EGY_(47119516914).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-djoser",
+    "path": "media/museums/djoser.webp",
+    "alt": "左塞爾坐像",
+    "credit": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_of_statue_of_Djoser_from_Step_Pyramid_Complex_at_Saqqara,_2630-2611_BCE;_Egyptian_Museum,_Cairo_(2).jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
