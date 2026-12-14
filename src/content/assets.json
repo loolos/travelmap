@@ -2738,16 +2738,6 @@
     "essential": true
   },
   {
-    "id": "art-amarna-floor",
-    "path": "media/museums/amarna-floor.webp",
-    "alt": "阿瑪納宮殿的彩繪地板",
-    "credit": "Ovedc",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Egyptian_Museum_(Cairo)_-_180.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "art-ramesses-hauron",
     "path": "media/museums/ramesses-hauron.webp",
     "alt": "鷹神浩倫護著小拉美西斯",
