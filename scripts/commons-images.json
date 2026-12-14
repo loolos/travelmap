@@ -1786,7 +1786,7 @@
       "dest": "media/museums/senusret-lisht.webp",
       "alt": "塞努斯瑞特一世坐像",
       "width": 900,
-      "search": "Senusret I Lisht seated statue Egyptian Museum Cairo"
+      "search": "Sesostris I Lischt Sitzstatue Kairo"
     },
     {
       "assetId": "art-tanis-sphinx",
@@ -1807,35 +1807,35 @@
       "dest": "media/museums/ka-hor.webp",
       "alt": "荷爾王的卡像",
       "width": 900,
-      "search": "Ka statue Awibre Hor Egyptian Museum"
+      "search": "Ka statue of Hor Dahshur"
     },
     {
       "assetId": "art-nefertiti-head",
       "dest": "media/museums/nefertiti-head.webp",
       "alt": "未完成的娜芙蒂蒂頭像",
       "width": 900,
-      "search": "unfinished head Nefertiti quartzite Cairo"
+      "search": "Nefertiti unfinished head Egyptian Museum"
     },
     {
       "assetId": "art-amarna-floor",
       "dest": "media/museums/amarna-floor.webp",
       "alt": "阿瑪納宮殿的彩繪地板",
       "width": 900,
-      "search": "Amarna painted floor palace Egyptian Museum Cairo"
+      "search": "painted pavement Amarna palace ducks"
     },
     {
       "assetId": "art-amarna-letters",
       "dest": "media/museums/amarna-letters.webp",
-      "alt": "阿瑪納泥板信",
+      "alt": "阿瑪納泥板信（同一批信件中的一封）",
       "width": 900,
-      "search": "Amarna letter tablet Egyptian Museum Cairo"
+      "article": "Amarna letters"
     },
     {
       "assetId": "art-ramesses-hauron",
       "dest": "media/museums/ramesses-hauron.webp",
       "alt": "鷹神浩倫護著小拉美西斯",
       "width": 900,
-      "file": "Ägyptisches Museum Kairo 2019-11-09 Ramses II Horon 03.jpg"
+      "file": "Ägyptisches Museum Kairo 2019-11-09 Ramses II Horon 01.jpg"
     },
     {
       "assetId": "art-animal-mummies",
