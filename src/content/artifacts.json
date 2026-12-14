@@ -448,7 +448,8 @@
     "sourceIds": [
       "wiki-djoser",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-djoser"
   },
   {
     "id": "khufu-statuette",
@@ -618,7 +619,8 @@
     "sourceIds": [
       "emc-official",
       "cairotourism-tahrir"
-    ]
+    ],
+    "assetId": "art-seated-scribe"
   },
   {
     "id": "seneb-family",
@@ -642,7 +644,8 @@
     "sourceIds": [
       "wiki-seneb",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-seneb"
   },
   {
     "id": "kawit-sarcophagus",
@@ -666,7 +669,8 @@
     "sourceIds": [
       "wiki-kawit",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-kawit"
   },
   {
     "id": "senusret-lisht",
@@ -689,7 +693,8 @@
     "sourceIds": [
       "wiki-senusret1",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-senusret-lisht"
   },
   {
     "id": "tanis-sphinx",
@@ -712,7 +717,8 @@
     "sourceIds": [
       "wiki-amenemhat3",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-tanis-sphinx"
   },
   {
     "id": "ka-statue-hor",
@@ -735,7 +741,8 @@
     "sourceIds": [
       "wiki-awibre-hor",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-ka-hor"
   },
   {
     "id": "akhenaten-colossus",
@@ -804,7 +811,8 @@
     "sourceIds": [
       "wiki-amarna",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-amarna-floor"
   },
   {
     "id": "amarna-letters",
@@ -827,7 +835,8 @@
     "sourceIds": [
       "wiki-amarna-letters",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-amarna-letters"
   },
   {
     "id": "amenhotep-tiye",
@@ -876,7 +885,8 @@
     "sourceIds": [
       "wiki-ramesses2",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-ramesses-hauron"
   },
   {
     "id": "merneptah-stele",
@@ -993,6 +1003,7 @@
     "sourceIds": [
       "wiki-animal-mummy",
       "emc-official"
-    ]
+    ],
+    "assetId": "art-animal-mummies"
   }
 ]

@@ -2770,7 +2770,7 @@
   {
     "id": "art-senusret-lisht",
     "path": "media/museums/senusret-lisht.webp",
-    "alt": "塞努斯瑞特一世坐像",
+    "alt": "塞努斯瑞特一世坐像的王座側面：兩位神一起綁紙莎草和蓮花",
     "credit": "Djehouty",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Sesostris_I_02.jpg",
@@ -2788,16 +2788,6 @@
     "essential": true
   },
   {
-    "id": "art-nefertiti-head",
-    "path": "media/museums/nefertiti-head.webp",
-    "alt": "未完成的娜芙蒂蒂頭像",
-    "credit": "Gary Todd from Xinzheng, China",
-    "license": "CC0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Amarna_Period_Unfinished_Head_of_Nefertiti_(28645245382).jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "art-amarna-floor",
     "path": "media/museums/amarna-floor.webp",
     "alt": "阿瑪納宮殿的彩繪地板",
@@ -2810,7 +2800,7 @@
   {
     "id": "art-amarna-letters",
     "path": "media/museums/amarna-letters.webp",
-    "alt": "阿瑪納泥板信（同一批信件中的一封）",
+    "alt": "大英博物館展出的阿瑪納泥板信（和開羅的是同一批）",
     "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
     "license": "CC BY-SA 4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Amarna_letters_on_display_at_the_British_Museum,_LondonA.jpg",

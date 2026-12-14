@@ -1784,7 +1784,7 @@
     {
       "assetId": "art-senusret-lisht",
       "dest": "media/museums/senusret-lisht.webp",
-      "alt": "塞努斯瑞特一世坐像",
+      "alt": "塞努斯瑞特一世坐像的王座側面：兩位神一起綁紙莎草和蓮花",
       "width": 900,
       "search": "Sesostris I Lischt Sitzstatue Kairo"
     },
@@ -1810,13 +1810,6 @@
       "search": "Ka statue of Hor Dahshur"
     },
     {
-      "assetId": "art-nefertiti-head",
-      "dest": "media/museums/nefertiti-head.webp",
-      "alt": "未完成的娜芙蒂蒂頭像",
-      "width": 900,
-      "search": "Nefertiti unfinished head Egyptian Museum"
-    },
-    {
       "assetId": "art-amarna-floor",
       "dest": "media/museums/amarna-floor.webp",
       "alt": "阿瑪納宮殿的彩繪地板",
@@ -1826,7 +1819,7 @@
     {
       "assetId": "art-amarna-letters",
       "dest": "media/museums/amarna-letters.webp",
-      "alt": "阿瑪納泥板信（同一批信件中的一封）",
+      "alt": "大英博物館展出的阿瑪納泥板信（和開羅的是同一批）",
       "width": 900,
       "article": "Amarna letters"
     },
