@@ -2896,5 +2896,35 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_pulpit_in_the_Hanging_Church_in_Old_Cairo,_7th_century_(13)_(52087189818).jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "coptic-cairo-hero",
+    "path": "media/cairo/coptic-cairo.webp",
+    "alt": "科普特老城區的街道，遠處是聖喬治教堂",
+    "credit": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mari_Gerges_street_-_Saint_George_Church_Coptic_Cairo.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-st-george-coptic",
+    "path": "media/highlights/st-george-coptic.webp",
+    "alt": "聖喬治希臘正教堂的圓形塔樓",
+    "credit": "jokertrekker",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Georges_Church,_Coptic_Cairo_-_panoramio.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-bawit-fresco",
+    "path": "media/museums/bawit-fresco.webp",
+    "alt": "包維特修道院的壁畫",
+    "credit": "Votpuske",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mural_from_Apa_Apollo_in_Bawit.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]
