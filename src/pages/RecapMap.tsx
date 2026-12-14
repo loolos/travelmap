@@ -14,7 +14,7 @@ const MAX_K = 60;
 const extent: GeoPermissibleObjects = {
   type: 'MultiPoint',
   coordinates: [
-    [27.4, 23.7],
+    [27.4, 22.2],
     [34.4, 31.0],
   ],
 };

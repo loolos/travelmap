@@ -9,7 +9,7 @@ import { RecapMap } from './RecapMap';
 import styles from './RecapPage.module.css';
 import pages from './Pages.module.css';
 
-const kmText = (n: number) => `約 ${n >= 100 ? Math.round(n / 10) * 10 : Math.max(1, Math.round(n))} 公里`;
+const kmText = (n: number) => `直線約 ${n >= 100 ? Math.round(n / 10) * 10 : Math.max(1, Math.round(n))} 公里`;
 
 export function RecapPage() {
   const { stopId, placeId } = useParams();
