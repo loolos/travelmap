@@ -2743,7 +2743,7 @@
     "alt": "鷹神浩倫護著小拉美西斯",
     "credit": "Djehouty",
     "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Ramses_II_Horon_03.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Ramses_II_Horon_01.jpg",
     "kind": "photo",
     "essential": true
   },
@@ -2764,6 +2764,56 @@
     "credit": "Richard Mortel",
     "license": "CC BY 2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detail_of_statue_of_Djoser_from_Step_Pyramid_Complex_at_Saqqara,_2630-2611_BCE;_Egyptian_Museum,_Cairo_(2).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-senusret-lisht",
+    "path": "media/museums/senusret-lisht.webp",
+    "alt": "塞努斯瑞特一世坐像",
+    "credit": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%84gyptisches_Museum_Kairo_2019-11-09_Sesostris_I_02.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-ka-hor",
+    "path": "media/museums/ka-hor.webp",
+    "alt": "荷爾王的卡像",
+    "credit": "Richard Mortel",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_the_ka_of_Awibra_Hor_from_Dahshur,_13th_Dynasty,_first_half_of_17th_century_BCE;_Egyptian_Museum,_Cairo_(2).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-nefertiti-head",
+    "path": "media/museums/nefertiti-head.webp",
+    "alt": "未完成的娜芙蒂蒂頭像",
+    "credit": "Gary Todd from Xinzheng, China",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Amarna_Period_Unfinished_Head_of_Nefertiti_(28645245382).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-amarna-floor",
+    "path": "media/museums/amarna-floor.webp",
+    "alt": "阿瑪納宮殿的彩繪地板",
+    "credit": "Ovedc",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Egyptian_Museum_(Cairo)_-_181.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-amarna-letters",
+    "path": "media/museums/amarna-letters.webp",
+    "alt": "阿瑪納泥板信（同一批信件中的一封）",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Amarna_letters_on_display_at_the_British_Museum,_LondonA.jpg",
     "kind": "photo",
     "essential": true
   }
