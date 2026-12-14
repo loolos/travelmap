@@ -104,6 +104,9 @@ export const recapStops: RecapStop[] = [
     placeIds: [
       "egyptian-museum",
       "nmec",
+      "coptic-cairo",
+      "hanging-church",
+      "coptic-museum",
       "citadel",
       "muhammad-ali-mosque",
       "cairo",

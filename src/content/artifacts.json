@@ -1005,5 +1005,83 @@
       "emc-official"
     ],
     "assetId": "art-animal-mummies"
+  },
+  {
+    "id": "nag-hammadi-codices",
+    "placeId": "coptic-museum",
+    "hall": "手抄本",
+    "nameZh": "拿戈瑪第經集",
+    "nameEn": "Nag Hammadi codices",
+    "icon": "📚",
+    "era": "4 世紀",
+    "year": 350,
+    "look": "十幾本用皮革包封面的莎草紙書，字是科普特文。",
+    "story": "1945 年，上埃及拿戈瑪第附近的農夫挖肥料土時，挖到一個封住的陶罐。裡面是 13 本古書，有失傳一千多年的《多馬福音》等文獻，讓學者看到早期基督教有多少不同的想法。",
+    "material": "莎草紙、皮革封面",
+    "found": "1945 年，上埃及拿戈瑪第附近",
+    "more": [
+      "傳說農夫怕罐子裡有妖怪，猶豫了一下才敲開。",
+      "有幾頁一度被拿去當柴火燒掉。"
+    ],
+    "assetId": "art-nag-hammadi",
+    "sourceIds": [
+      "wiki-nag-hammadi",
+      "wiki-coptic-museum"
+    ]
+  },
+  {
+    "id": "mudil-psalter",
+    "placeId": "coptic-museum",
+    "hall": "手抄本",
+    "nameZh": "穆迪爾詩篇",
+    "nameEn": "Mudil Psalter",
+    "icon": "📖",
+    "era": "約 4–5 世紀",
+    "year": 400,
+    "look": "一本巴掌大的皮革封面小書，是最古老的完整科普特文《詩篇》之一。",
+    "story": "1984 年在上埃及穆迪爾的一座古墓裡，考古學家發現一個小女孩，頭下枕著這本書。可能是家人希望經文陪她長眠，一千五百年後書還完整得能翻開。",
+    "material": "羊皮紙、皮革",
+    "found": "1984 年，上埃及穆迪爾的墓地",
+    "sourceIds": [
+      "wiki-mudil-psalter"
+    ]
+  },
+  {
+    "id": "bawit-fresco",
+    "placeId": "coptic-museum",
+    "hall": "修道院壁畫",
+    "nameZh": "包維特修道院壁畫",
+    "nameEn": "Apse painting from the Monastery of Apollo, Bawit",
+    "icon": "🎨",
+    "era": "約 6–7 世紀",
+    "year": 600,
+    "look": "一座壁龕：上層基督坐在寶座上，下層聖母抱著嬰孩，兩旁站著一排使徒。",
+    "story": "包維特修道院在上埃及，是當時很大的修道院。20 世紀初考古學家把整面壁畫切下搬到開羅。人物大眼睛、正面站立、排成一列，看得出古埃及壁畫的影子。",
+    "material": "灰泥上的彩繪",
+    "found": "20 世紀初，上埃及包維特",
+    "assetId": "art-bawit-fresco",
+    "sourceIds": [
+      "wiki-bawit",
+      "wiki-coptic-museum"
+    ]
+  },
+  {
+    "id": "coptic-textile",
+    "placeId": "coptic-museum",
+    "hall": "織品",
+    "nameZh": "科普特織品",
+    "nameEn": "Coptic textiles",
+    "icon": "🧵",
+    "era": "約 3–8 世紀",
+    "year": 500,
+    "look": "亞麻布上織著紅、紫色的人物、鳥獸和葡萄藤。",
+    "story": "這些多半是從墓裡出土的衣服和墊布。埃及沙漠乾燥，一千多年前的布還留著顏色。圖案從希臘神話慢慢換成十字架和聖人，看得到信仰的轉變。",
+    "material": "亞麻、羊毛",
+    "found": "埃及各地的古墓",
+    "assetId": "art-coptic-textile",
+    "sourceIds": [
+      "wiki-coptic-textiles",
+      "wiki-coptic-museum"
+    ]
   }
 ]

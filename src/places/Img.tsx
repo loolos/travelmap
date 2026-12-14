@@ -9,6 +9,7 @@ const kindEmoji: Record<PlaceKind, string> = {
   statue: '🗿',
   temple: '🏛️',
   mosque: '🕌',
+  church: '⛪',
   fortress: '🏰',
   city: '🏙️',
   geology: '🪨',

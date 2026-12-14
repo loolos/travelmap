@@ -698,5 +698,25 @@
       "evo-bent",
       "evo-red"
     ]
+  },
+  {
+    "id": "hanging-church-section",
+    "placeId": "hanging-church",
+    "component": "HotspotDiagram",
+    "title": "懸空教堂剖面",
+    "label": "看剖面",
+    "icon": "⛪",
+    "question": "教堂為什麼會「懸」在半空中？",
+    "durationMin": 2,
+    "sourceIds": [
+      "wiki-hanging-church",
+      "sacred-hanging-church",
+      "wiki-babylon-fortress"
+    ],
+    "photoIds": [
+      "hanging-church-hero",
+      "hl-hanging-iconostasis",
+      "hl-babylon-fortress"
+    ]
   }
 ]

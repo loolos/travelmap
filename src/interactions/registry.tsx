@@ -66,5 +66,6 @@ export const activityComponents: Record<string, ComponentType<{ activityId: stri
   'golden-parade': GoldenParade,
   'treasure-quiz': IdentifyQuiz,
   'narmer-palette': HotspotDiagram,
+  'hanging-church-section': HotspotDiagram,
   'pyramid-evolution': PyramidEvolution,
 };

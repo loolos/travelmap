@@ -10,6 +10,7 @@ import { crocMuseum } from './crocMuseum';
 import { bahariyaWater } from './bahariyaWater';
 import { redSeaRoutes } from './redSeaRoutes';
 import { narmer } from './narmer';
+import { hangingChurch } from './hangingChurch';
 
 /** Activity id -> hotspot diagram. */
 export const hotspotSets: Record<string, HotspotSet> = {
@@ -24,4 +25,5 @@ export const hotspotSets: Record<string, HotspotSet> = {
   'bahariya-water': bahariyaWater,
   'redsea-routes': redSeaRoutes,
   'narmer-palette': narmer,
+  'hanging-church-section': hangingChurch,
 };

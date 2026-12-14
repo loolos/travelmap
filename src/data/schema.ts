@@ -11,6 +11,7 @@ export const placeKinds = [
   'statue',
   'fortress',
   'mosque',
+  'church',
   'country',
 ] as const;
 
