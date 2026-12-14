@@ -1846,9 +1846,9 @@
     },
     {
       "assetId": "coptic-cairo-hero",
-      "article": "Coptic Cairo",
       "dest": "media/cairo/coptic-cairo.webp",
-      "alt": "科普特老城區的巷弄與教堂"
+      "alt": "科普特老城區的街道，遠處是聖喬治教堂",
+      "file": "Mari Gerges street - Saint George Church Coptic Cairo.jpg"
     },
     {
       "assetId": "coptic-museum-hero",
@@ -1885,44 +1885,30 @@
     },
     {
       "assetId": "hl-st-george-coptic",
-      "search": "Church of Saint George Coptic Cairo rotunda",
       "dest": "media/highlights/st-george-coptic.webp",
       "alt": "聖喬治希臘正教堂的圓形塔樓",
-      "width": 900
-    },
-    {
-      "assetId": "hl-amr-mosque",
-      "article": "Mosque of Amr ibn al-As",
-      "dest": "media/highlights/amr-mosque.webp",
-      "alt": "阿慕爾清真寺",
-      "width": 900
+      "width": 900,
+      "file": "St Georges Church, Coptic Cairo - panoramio.jpg"
     },
     {
       "assetId": "art-nag-hammadi",
       "article": "Nag Hammadi library",
       "dest": "media/museums/nag-hammadi.webp",
-      "alt": "拿戈瑪第經集的皮革封面抄本",
+      "alt": "拿戈瑪第經集裡《多馬福音》的書頁",
       "width": 900
     },
     {
       "assetId": "art-bawit-fresco",
-      "search": "Bawit fresco Coptic Museum Cairo Christ enthroned",
       "dest": "media/museums/bawit-fresco.webp",
       "alt": "包維特修道院的壁畫",
-      "width": 900
+      "width": 900,
+      "file": "Mural from Apa Apollo in Bawit.jpg"
     },
     {
       "assetId": "art-coptic-textile",
       "search": "Coptic textile tapestry Coptic Museum Cairo",
       "dest": "media/museums/coptic-textile.webp",
       "alt": "科普特織品",
-      "width": 900
-    },
-    {
-      "assetId": "art-jeremias-pulpit",
-      "search": "Coptic Museum Cairo pulpit Saqqara Apa Jeremiah",
-      "dest": "media/museums/jeremias-pulpit.webp",
-      "alt": "薩卡拉聖耶利米修道院的石頭講道台",
       "width": 900
     },
     {
@@ -1937,13 +1923,6 @@
       "search": "Hanging Church Cairo pulpit marble",
       "dest": "media/highlights/hanging-pulpit.webp",
       "alt": "懸空教堂的大理石講道台",
-      "width": 900
-    },
-    {
-      "assetId": "hl-hanging-roof",
-      "search": "Hanging Church Cairo interior wooden roof",
-      "dest": "media/highlights/hanging-roof.webp",
-      "alt": "懸空教堂像諾亞方舟船底的木頭屋頂",
       "width": 900
     }
   ]

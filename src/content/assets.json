@@ -2808,16 +2808,6 @@
     "essential": true
   },
   {
-    "id": "coptic-cairo-hero",
-    "path": "media/cairo/coptic-cairo.webp",
-    "alt": "科普特老城區的巷弄與教堂",
-    "credit": "Berthold Werner",
-    "license": "CC BY-SA 3.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kairo_Hanging_Church_BW_1.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "coptic-museum-hero",
     "path": "media/cairo/coptic-museum.webp",
     "alt": "科普特博物館",
@@ -2868,19 +2858,9 @@
     "essential": true
   },
   {
-    "id": "hl-amr-mosque",
-    "path": "media/highlights/amr-mosque.webp",
-    "alt": "阿慕爾清真寺",
-    "credit": "Yasseralghol",
-    "license": "CC BY-SA 4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%AC%D8%A7%D9%85%D8%B9_%D8%B9%D9%85%D8%B1%D9%88_%D8%A8%D9%86_%D8%A7%D9%84%D8%B9%D8%A7%D8%B5.jpg",
-    "kind": "photo",
-    "essential": true
-  },
-  {
     "id": "art-nag-hammadi",
     "path": "media/museums/nag-hammadi.webp",
-    "alt": "拿戈瑪第經集的皮革封面抄本",
+    "alt": "拿戈瑪第經集裡《多馬福音》的書頁",
     "credit": "Unknown authorUnknown author",
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Evangelio_de_Tom%C3%A1s-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png",
