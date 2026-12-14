@@ -30,6 +30,10 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
   const progress = useProgress();
   const [tab, setTab] = useState<Tab | null>(null);
   const placeMyths = mythsForPlace(place.id);
+  // Objects dug up here but shown in a museum: link back to them (the collection links here).
+  const foundHere = artifacts.filter(
+    (a) => a.foundPlaceId === place.id && !place.links.some((l) => l.kind === 'artifact' && l.id === a.id),
+  );
 
   useEffect(() => markOpened(place.id), [place.id]);
 
@@ -163,13 +167,18 @@ export function PlacePanel({ place, wide, state, onExpand, onCollapse, onClose }
                 </ol>
                 <Highlights key={`hl-${place.id}`} items={place.highlights} />
                 <Aspects key={place.id} items={place.aspects} />
-                {(place.links.length > 0 || placeMyths.length > 0) && (
+                {(place.links.length > 0 || placeMyths.length > 0 || foundHere.length > 0) && (
                   <div className={styles.related}>
                     <h2>相關</h2>
                     <p>
                       {placeMyths.map((m) => (
                         <Link key={`myth:${m.id}`} to={mythPath(m, place.id)} className={styles.relChip}>
                           📖 {m.title}
+                        </Link>
+                      ))}
+                      {foundHere.map((a) => (
+                        <Link key={`found:${a.id}`} to={`/collection/${a.id}`} className={styles.relChip}>
+                          🏛️ {a.nameZh}
                         </Link>
                       ))}
                       {place.links.map((l) => {

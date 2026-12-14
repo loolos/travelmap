@@ -199,6 +199,15 @@ export const Artifact = z.object({
   look: z.string(),
   /** The story behind it (shown on tap). */
   story: z.string(),
+  /** Quick facts shown as a small row on tap. */
+  material: z.string().optional(),
+  size: z.string().optional(),
+  /** When and where it was dug up. */
+  found: z.string().optional(),
+  /** Itinerary place it came from: links both ways (that place lists it under 相關). */
+  foundPlaceId: z.string().optional(),
+  /** Extra short facts, folded under 再多知道一點. */
+  more: z.array(z.string()).max(4).optional(),
   assetId: z.string().optional(),
   /** Optional related interaction. */
   activityId: z.string().optional(),

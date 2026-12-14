@@ -207,8 +207,12 @@ export function validateContent(raw: RawContent, fileExists?: (publicPath: strin
   });
   for (const a of artifacts) {
     const L = `artifact ${a.id}`;
-    checkText(L, `${a.nameZh}${a.hall}${a.era}${a.look}${a.story}`);
+    checkText(L, `${a.nameZh}${a.hall}${a.era}${a.look}${a.story}${a.material ?? ''}${a.size ?? ''}${a.found ?? ''}${(a.more ?? []).join('')}`);
     if (!placeIds.has(a.placeId)) errors.push(`${L}: unknown place ${a.placeId}`);
+    if (a.foundPlaceId && !placeIds.has(a.foundPlaceId)) errors.push(`${L}: unknown found place ${a.foundPlaceId}`);
+    if (a.foundPlaceId === a.placeId) errors.push(`${L}: foundPlaceId is the museum itself`);
+    (a.more ?? []).forEach((m, i) => charCount(m) > 60 && warnings.push(`${L}: more[${i}] ${charCount(m)} 字 (max ~60)`));
+    if (a.found && charCount(a.found) > 20) warnings.push(`${L}: found ${charCount(a.found)} 字 (max ~20)`);
     if (a.assetId && !assetIds.has(a.assetId)) errors.push(`${L}: unknown asset ${a.assetId}`);
     if (a.activityId && !activityIds.has(a.activityId)) errors.push(`${L}: unknown activity ${a.activityId}`);
     a.sourceIds.forEach((s) => sourceIds.has(s) || errors.push(`${L}: unknown source ${s}`));
