@@ -205,7 +205,7 @@ export function App() {
             }
           />
           <Route
-            path="/recap/:stopId?"
+            path="/recap/:stopId?/:placeId?"
             element={
               <Sheet title="旅程回顧">
                 <RecapPage />
