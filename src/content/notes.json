@@ -1511,5 +1511,45 @@
     "icon": "🐂",
     "title": "阿匹斯神牛",
     "body": "祭司在全埃及找身上有特殊斑紋的黑牛，帶回孟菲斯當成普塔神的化身供奉。神牛死後做成木乃伊，隆重地葬進薩卡拉的塞拉比尤姆，再去找下一頭。"
+  },
+  {
+    "id": "coptic-cairo-tips",
+    "regionId": "cairo",
+    "icon": "⛪",
+    "title": "科普特老城區怎麼逛",
+    "body": "搭地鐵到馬里吉爾吉斯站最方便。老城區免費進入，入口有安檢。衣著遮住肩膀和膝蓋，週五、週日早上有禮拜，人比較多。"
+  },
+  {
+    "id": "coptic-museum-tips",
+    "regionId": "cairo",
+    "icon": "📜",
+    "title": "科普特博物館",
+    "body": "館不大，1 到 1.5 小時看得完，可以和懸空教堂排同一個上午。售票到下午 4 點，禁用閃光燈。",
+    "price": {
+      "lowTwd": 180,
+      "highTwd": 200,
+      "lowUsd": 6,
+      "highUsd": 6,
+      "unit": "外國成人票",
+      "note": "約 280 埃鎊；學生票約半價，票價常調整",
+      "asOf": "2026-12",
+      "sourceIds": [
+        "egymonuments-coptic"
+      ]
+    }
+  },
+  {
+    "id": "hanging-church-tips",
+    "regionId": "cairo",
+    "icon": "🕯️",
+    "title": "參觀懸空教堂",
+    "body": "免費入內，可隨意奉獻。進門前收起帽子，禮拜進行時別走到前面拍照。階梯陡，雨天石頭滑。"
+  },
+  {
+    "id": "hist-copt-name",
+    "regionId": "history",
+    "icon": "✝️",
+    "title": "「科普特」就是「埃及人」",
+    "body": "孟菲斯普塔神殿古名「胡特卡普塔」，希臘人聽成 Aigyptos，成了「埃及」。阿拉伯人把 Aigyptios 唸成 qibṭ，後來專指信基督教的埃及人。"
   }
 ]

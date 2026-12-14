@@ -421,5 +421,315 @@
       "treasure-quiz",
       "narmer-palette"
     ]
+  },
+  {
+    "id": "coptic-cairo",
+    "nameZh": "科普特老城區",
+    "nameEn": "Coptic Cairo",
+    "shortName": "科普特老城",
+    "aliases": [
+      "老開羅",
+      "科普特區",
+      "基督教區",
+      "Old Cairo",
+      "巴比倫要塞",
+      "Babylon Fortress",
+      "馬里吉爾吉斯"
+    ],
+    "regionId": "cairo",
+    "kind": "city",
+    "coordinates": {
+      "lat": 30.006,
+      "lon": 31.2312
+    },
+    "onItinerary": true,
+    "status": "ready",
+    "question": "為什麼一座羅馬要塞裡，擠滿了教堂？",
+    "era": "羅馬巴比倫要塞約 300 年建成",
+    "intro": "開羅最古老的角落：羅馬要塞的城牆裡，教堂、猶太會堂和清真寺擠在幾條窄巷中。",
+    "facts": [
+      "這裡原是羅馬皇帝戴克里先蓋的巴比倫要塞，守著尼羅河渡口和通往紅海的運河口。",
+      "要塞裡後來蓋滿教堂，成了埃及基督徒（科普特人）的中心，[懸空教堂](place:hanging-church)和[科普特博物館](place:coptic-museum)都在城牆邊。",
+      "640 年阿拉伯軍隊圍城約七個月才攻下，就在北邊蓋起第一座清真寺，開羅的歷史從這裡開始。"
+    ],
+    "aspects": [
+      {
+        "kind": "geo",
+        "text": "古時尼羅河就從要塞西牆外流過，後來河道慢慢西移，現在離河岸有一段路。"
+      },
+      {
+        "kind": "today",
+        "text": "地鐵一號線「馬里吉爾吉斯」站就在門口；巷子裡有賣聖像、十字架和蠟燭的小店。"
+      }
+    ],
+    "findItems": [
+      {
+        "id": "coptic-round-tower",
+        "text": "地鐵站旁，羅馬要塞留下的圓形石塔",
+        "hint": "出站就看得到紅磚和石頭交錯的圓塔，其中一座塔頂後來蓋成了聖喬治教堂。",
+        "assetId": "hl-babylon-fortress"
+      },
+      {
+        "id": "coptic-crypt",
+        "text": "聖塞爾吉烏斯教堂地下，聖家族躲藏的地窖",
+        "hint": "祭壇下方的小地窖。相傳嬰孩耶穌一家逃到埃及時在這裡住過；地下水高時會關閉。"
+      }
+    ],
+    "highlights": [
+      {
+        "id": "cc-babylon",
+        "name": "巴比倫要塞",
+        "icon": "🧱",
+        "text": "約 300 年羅馬人蓋的要塞，城牆一層石頭、幾層紅磚交錯。運河從兩座大圓塔中間流進城裡，現在挖開的遺跡低於街面好幾公尺。",
+        "assetId": "hl-babylon-fortress"
+      },
+      {
+        "id": "cc-abu-serga",
+        "name": "聖塞爾吉烏斯教堂",
+        "icon": "⛪",
+        "text": "科普特人叫它「阿布・塞爾加」，是開羅最古老的教堂之一。地下室相傳是聖家族避難的地方，每年 6 月 1 日教會紀念聖家族來到埃及。",
+        "assetId": "hl-abu-serga"
+      },
+      {
+        "id": "cc-ben-ezra",
+        "name": "本以斯拉會堂",
+        "icon": "✡️",
+        "text": "老城裡的猶太會堂。19 世紀末在它的儲藏室找到數十萬張中世紀文書殘片，稱為「開羅藏經庫」，從購物清單到情書都有。",
+        "assetId": "hl-ben-ezra"
+      },
+      {
+        "id": "cc-st-george",
+        "name": "聖喬治教堂",
+        "icon": "🔔",
+        "text": "蓋在羅馬要塞一座圓塔上的希臘正教教堂，圓形的外觀從地鐵站就看得到，裡面是金色木雕的聖像屏。",
+        "assetId": "hl-st-george-coptic"
+      },
+      {
+        "id": "cc-amr",
+        "name": "阿慕爾清真寺",
+        "icon": "🕌",
+        "text": "往北走約 10 分鐘。641 年攻下要塞的阿拉伯將軍阿慕爾在這裡蓋了埃及第一座清真寺，現在的建築是後來多次重建的。",
+        "assetId": "amr-mosque-photo"
+      }
+    ],
+    "noteIds": [
+      "coptic-cairo-tips"
+    ],
+    "builtYear": 300,
+    "sourceIds": [
+      "wiki-coptic-cairo",
+      "wiki-babylon-fortress",
+      "wiki-abu-serga",
+      "wiki-ben-ezra",
+      "wiki-cairo-geniza"
+    ],
+    "heroAssetId": "coptic-cairo-hero",
+    "readIds": [
+      "hist-copt-name",
+      "cu-copts",
+      "hist-rome",
+      "hist-arab",
+      "wr-coptic"
+    ]
+  },
+  {
+    "id": "coptic-museum",
+    "nameZh": "科普特博物館",
+    "nameEn": "Coptic Museum",
+    "shortName": "科普特博物館",
+    "aliases": [
+      "Coptic Museum",
+      "科普特美術館"
+    ],
+    "parentId": "coptic-cairo",
+    "regionId": "cairo",
+    "kind": "museum",
+    "coordinates": {
+      "lat": 30.0061,
+      "lon": 31.23
+    },
+    "onItinerary": true,
+    "status": "ready",
+    "question": "古埃及的生命符號，怎麼變成了十字架？",
+    "era": "1910 年開館",
+    "intro": "羅馬要塞城牆邊的博物館，收藏全世界最多的科普特文物：手抄本、壁畫、織品和木雕。",
+    "facts": [
+      "1910 年由科普特人馬庫斯・希麥卡創辦，他從整修中的老教堂搶救下木門、窗格和壁畫。",
+      "最有名的收藏是 1945 年上埃及農夫挖到的拿戈瑪第經集，裡面有失傳一千多年的《多馬福音》。",
+      "館裡可以看到法老、希臘、羅馬的圖案混在一起：古埃及的生命之符 ☥，慢慢變成了圓頂的十字架。"
+    ],
+    "aspects": [
+      {
+        "kind": "geo",
+        "text": "蓋在巴比倫要塞的範圍裡，從館內花園可以看到羅馬城牆和懸空教堂。"
+      },
+      {
+        "kind": "today",
+        "text": "建築本身也是展品：木雕格窗和彩繪木頭天花板，是從開羅老房子拆下來重新裝上的。"
+      }
+    ],
+    "findItems": [
+      {
+        "id": "cm-nag-hammadi",
+        "text": "拿戈瑪第經集的皮革封面抄本",
+        "hint": "手抄本展廳的玻璃櫃。真跡多半收在庫房，通常只展出一兩冊。",
+        "assetId": "art-nag-hammadi"
+      },
+      {
+        "id": "cm-ankh-cross",
+        "text": "上面是圓圈的十字架，像古埃及的 ☥",
+        "hint": "石雕和織品上都找得到，叫「帶柄十字」，是從生命之符演變來的。"
+      }
+    ],
+    "highlights": [
+      {
+        "id": "cm-manuscripts",
+        "name": "手抄本展廳",
+        "icon": "📜",
+        "text": "用科普特文寫的經書和聖詩，最古老的有一千六百多年。科普特文用希臘字母拼埃及話，是商博良解讀象形文字的鑰匙。",
+        "assetId": "art-nag-hammadi"
+      },
+      {
+        "id": "cm-frescoes",
+        "name": "修道院壁畫",
+        "icon": "🎨",
+        "text": "從上埃及包維特、薩卡拉等地的修道院整面搬來的壁畫和石雕，大眼睛、正面站立的聖人，看得出和法老時代的畫法一脈相承。",
+        "assetId": "art-bawit-fresco"
+      },
+      {
+        "id": "cm-textiles",
+        "name": "織品展廳",
+        "icon": "🧵",
+        "text": "埃及乾燥，一千多年前的衣服和掛毯還保留著顏色。圖案有魚、鳥、葡萄藤，也有希臘神話人物。",
+        "assetId": "art-coptic-textile"
+      },
+      {
+        "id": "cm-woodwork",
+        "name": "木雕格窗",
+        "icon": "🪟",
+        "text": "整座博物館的窗戶和天花板都是老木雕，正門仿 12 世紀的阿克瑪清真寺。逛展品時也抬頭看看。",
+        "assetId": "coptic-museum-hero"
+      }
+    ],
+    "noteIds": [
+      "coptic-museum-tips"
+    ],
+    "builtYear": 1910,
+    "links": [
+      {
+        "kind": "glyph",
+        "id": "ankh"
+      }
+    ],
+    "sourceIds": [
+      "wiki-coptic-museum",
+      "egymonuments-coptic",
+      "wiki-nag-hammadi"
+    ],
+    "heroAssetId": "coptic-museum-hero",
+    "readIds": [
+      "wr-coptic",
+      "hist-copt-name",
+      "hist-rome"
+    ]
+  },
+  {
+    "id": "hanging-church",
+    "nameZh": "懸空教堂",
+    "nameEn": "The Hanging Church (al-Muallaqa)",
+    "shortName": "懸空教堂",
+    "aliases": [
+      "聖母教堂",
+      "懸掛教堂",
+      "El Muallaqa",
+      "Hanging Church",
+      "穆阿拉卡教堂"
+    ],
+    "parentId": "coptic-cairo",
+    "regionId": "cairo",
+    "kind": "church",
+    "coordinates": {
+      "lat": 30.0053,
+      "lon": 31.2301
+    },
+    "onItinerary": true,
+    "status": "ready",
+    "question": "教堂為什麼會「懸」在半空中？",
+    "era": "約 7 世紀末興建，10 世紀重修",
+    "intro": "架在羅馬要塞城門塔樓上的聖母教堂，中殿底下是空的通道，所以叫「懸空」。",
+    "facts": [
+      "阿拉伯文名字 al-Muallaqa 就是「懸掛的」；要爬 29 級階梯才進得了門。",
+      "11 世紀起，科普特教宗住在這裡好幾百年，新教宗也在這裡選出。",
+      "牆上掛著一百多幅聖像，最古老的約 8 世紀，大多畫於 18 世紀。"
+    ],
+    "aspects": [
+      {
+        "kind": "geo",
+        "text": "教堂架在巴比倫要塞南門的兩座塔樓上，門口小院就是古城門的位置。"
+      },
+      {
+        "kind": "today",
+        "text": "仍是使用中的科普特正教會教堂，2011 年整修完成；禮拜時保持安靜，不用閃光燈。"
+      }
+    ],
+    "findItems": [
+      {
+        "id": "hc-glass-floor",
+        "text": "地板上的玻璃窗，往下看羅馬城門",
+        "hint": "中殿地上有幾處透明玻璃，蹲下來看底下的石牆和空間；有時被地毯蓋住。"
+      },
+      {
+        "id": "hc-black-pillar",
+        "text": "講道台下那根黑色的柱子",
+        "hint": "大理石講道台架在一排細柱上，導遊常說代表耶穌和門徒，黑柱是出賣耶穌的猶大。",
+        "assetId": "hl-hanging-pulpit"
+      },
+      {
+        "id": "hc-ark-roof",
+        "text": "像諾亞方舟船底的木頭屋頂",
+        "hint": "抬頭看中殿的木頭拱頂，像一艘倒過來的船。",
+        "assetId": "hl-hanging-iconostasis"
+      }
+    ],
+    "highlights": [
+      {
+        "id": "hc-steps",
+        "name": "雙塔正面",
+        "icon": "⛪",
+        "text": "從街上穿過拱門、走過小院，爬 29 級階梯到兩座白色鐘樓之間。正面是 19 世紀加蓋的，後面的教堂老得多。",
+        "assetId": "hanging-church-hero"
+      },
+      {
+        "id": "hc-iconostasis",
+        "name": "聖像屏",
+        "icon": "🖼️",
+        "text": "隔開祭壇的木屏，用烏木鑲象牙做出細密的十字花紋，約 12–13 世紀；中間是寶座上的基督，兩旁是聖母和使徒。",
+        "assetId": "hl-hanging-iconostasis"
+      },
+      {
+        "id": "hc-pulpit",
+        "name": "大理石講道台",
+        "icon": "🏛️",
+        "text": "約 11 世紀的白色大理石講道台，架在一排細長的柱子上，側面有小階梯，柱身刻著花紋。",
+        "assetId": "hl-hanging-pulpit"
+      }
+    ],
+    "noteIds": [
+      "hanging-church-tips"
+    ],
+    "builtYear": 690,
+    "sourceIds": [
+      "wiki-hanging-church",
+      "egymonuments-hanging-church",
+      "sacred-hanging-church"
+    ],
+    "heroAssetId": "hanging-church-hero",
+    "readIds": [
+      "cu-copts",
+      "hist-copt-name"
+    ],
+    "activityIds": [
+      "hanging-church-section"
+    ]
   }
 ]

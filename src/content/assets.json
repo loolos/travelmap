@@ -2806,5 +2806,125 @@
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Five_Amarna_letters_on_display_at_the_British_Museum,_LondonA.jpg",
     "kind": "photo",
     "essential": true
+  },
+  {
+    "id": "coptic-museum-hero",
+    "path": "media/cairo/coptic-museum.webp",
+    "alt": "科普特博物館",
+    "credit": "Djehouty",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kairo_-_Altkairo_05.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hanging-church-hero",
+    "path": "media/cairo/hanging-church.webp",
+    "alt": "懸空教堂正面的雙塔與階梯",
+    "credit": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kairo_Hanging_Church_BW_1.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-babylon-fortress",
+    "path": "media/highlights/babylon-fortress.webp",
+    "alt": "羅馬巴比倫要塞的圓塔遺跡",
+    "credit": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fortress_of_Babylon,_built_by_Diocletian_300_CE;_Old_Cairo_(4)_(52086142797).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-abu-serga",
+    "path": "media/highlights/abu-serga.webp",
+    "alt": "聖塞爾吉烏斯教堂",
+    "credit": "Middle East Minorities",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Church_of_Saints_Sergius_and_Bacchus_(Abu_Serga),_Cairo,_2020.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-ben-ezra",
+    "path": "media/highlights/ben-ezra.webp",
+    "alt": "本以斯拉猶太會堂",
+    "credit": "Faris knight",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ben_Ezra_Synagogue-1.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-nag-hammadi",
+    "path": "media/museums/nag-hammadi.webp",
+    "alt": "拿戈瑪第經集裡《多馬福音》的書頁",
+    "credit": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Evangelio_de_Tom%C3%A1s-Gospel_of_Thomas-_Codex_II_Manuscritos_de_Nag_Hammadi-The_Nag_Hammadi_manuscripts.png",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-coptic-textile",
+    "path": "media/museums/coptic-textile.webp",
+    "alt": "科普特織品",
+    "credit": "EgyArt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coptic_Museum_04.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-hanging-iconostasis",
+    "path": "media/highlights/hanging-iconostasis.webp",
+    "alt": "懸空教堂鑲象牙的聖像屏",
+    "credit": "Middle East Minorities",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nave_and_iconostasis_of_the_Hanging_Church,_Old_Cairo,_2020.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-hanging-pulpit",
+    "path": "media/highlights/hanging-pulpit.webp",
+    "alt": "懸空教堂的大理石講道台",
+    "credit": "Richard Mortel from Riyadh, Saudi Arabia",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_pulpit_in_the_Hanging_Church_in_Old_Cairo,_7th_century_(13)_(52087189818).jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "coptic-cairo-hero",
+    "path": "media/cairo/coptic-cairo.webp",
+    "alt": "科普特老城區的街道，遠處是聖喬治教堂",
+    "credit": "Radosław Botev",
+    "license": "CC BY 3.0 pl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mari_Gerges_street_-_Saint_George_Church_Coptic_Cairo.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "hl-st-george-coptic",
+    "path": "media/highlights/st-george-coptic.webp",
+    "alt": "聖喬治希臘正教堂內部的聖像屏",
+    "credit": "jokertrekker",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:St_Georges_Church,_Coptic_Cairo_-_panoramio.jpg",
+    "kind": "photo",
+    "essential": true
+  },
+  {
+    "id": "art-bawit-fresco",
+    "path": "media/museums/bawit-fresco.webp",
+    "alt": "包維特修道院的壁畫",
+    "credit": "Votpuske",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mural_from_Apa_Apollo_in_Bawit.jpg",
+    "kind": "photo",
+    "essential": true
   }
 ]

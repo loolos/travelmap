@@ -1843,6 +1843,87 @@
       "alt": "左塞爾坐像",
       "width": 900,
       "search": "Statue of Djoser Egyptian Museum Cairo"
+    },
+    {
+      "assetId": "coptic-cairo-hero",
+      "dest": "media/cairo/coptic-cairo.webp",
+      "alt": "科普特老城區的街道，遠處是聖喬治教堂",
+      "file": "Mari Gerges street - Saint George Church Coptic Cairo.jpg"
+    },
+    {
+      "assetId": "coptic-museum-hero",
+      "article": "Coptic Museum",
+      "dest": "media/cairo/coptic-museum.webp",
+      "alt": "科普特博物館"
+    },
+    {
+      "assetId": "hanging-church-hero",
+      "article": "Hanging Church",
+      "dest": "media/cairo/hanging-church.webp",
+      "alt": "懸空教堂正面的雙塔與階梯"
+    },
+    {
+      "assetId": "hl-babylon-fortress",
+      "article": "Babylon Fortress",
+      "dest": "media/highlights/babylon-fortress.webp",
+      "alt": "羅馬巴比倫要塞的圓塔遺跡",
+      "width": 900
+    },
+    {
+      "assetId": "hl-abu-serga",
+      "search": "Abu Serga church Coptic Cairo",
+      "dest": "media/highlights/abu-serga.webp",
+      "alt": "聖塞爾吉烏斯教堂",
+      "width": 900
+    },
+    {
+      "assetId": "hl-ben-ezra",
+      "article": "Ben Ezra Synagogue",
+      "dest": "media/highlights/ben-ezra.webp",
+      "alt": "本以斯拉猶太會堂",
+      "width": 900
+    },
+    {
+      "assetId": "hl-st-george-coptic",
+      "dest": "media/highlights/st-george-coptic.webp",
+      "alt": "聖喬治希臘正教堂內部的聖像屏",
+      "width": 900,
+      "file": "St Georges Church, Coptic Cairo - panoramio.jpg"
+    },
+    {
+      "assetId": "art-nag-hammadi",
+      "article": "Nag Hammadi library",
+      "dest": "media/museums/nag-hammadi.webp",
+      "alt": "拿戈瑪第經集裡《多馬福音》的書頁",
+      "width": 900
+    },
+    {
+      "assetId": "art-bawit-fresco",
+      "dest": "media/museums/bawit-fresco.webp",
+      "alt": "包維特修道院的壁畫",
+      "width": 900,
+      "file": "Mural from Apa Apollo in Bawit.jpg"
+    },
+    {
+      "assetId": "art-coptic-textile",
+      "search": "Coptic textile tapestry Coptic Museum Cairo",
+      "dest": "media/museums/coptic-textile.webp",
+      "alt": "科普特織品",
+      "width": 900
+    },
+    {
+      "assetId": "hl-hanging-iconostasis",
+      "search": "Hanging Church Cairo iconostasis",
+      "dest": "media/highlights/hanging-iconostasis.webp",
+      "alt": "懸空教堂鑲象牙的聖像屏",
+      "width": 900
+    },
+    {
+      "assetId": "hl-hanging-pulpit",
+      "search": "Hanging Church Cairo pulpit marble",
+      "dest": "media/highlights/hanging-pulpit.webp",
+      "alt": "懸空教堂的大理石講道台",
+      "width": 900
     }
   ]
 }

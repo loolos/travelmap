@@ -9,6 +9,7 @@ export const kindStyle: Record<PlaceKind, { shape: Shape; color: string; label: 
   statue: { shape: 'triangle', color: '#9C6B3C', label: '雕像' },
   temple: { shape: 'square', color: '#8A4F3D', label: '神殿' },
   mosque: { shape: 'square', color: '#2E7D5B', label: '清真寺' },
+  church: { shape: 'square', color: '#6B4A7A', label: '教堂' },
   fortress: { shape: 'square', color: '#5C5148', label: '城堡' },
   city: { shape: 'ring', color: '#292720', label: '城市' },
   geology: { shape: 'diamond', color: '#7A6A4F', label: '地質' },
