@@ -55,6 +55,7 @@ export function CollectionPage() {
         const era = open?.year !== undefined ? eraForYear(eras, open.year) : undefined;
         const photo = open?.assetId ? assetById.get(open.assetId) : undefined;
         const act = open?.activityId ? activityById.get(open.activityId) : undefined;
+        const fromPlace = open?.foundPlaceId ? placeById.get(open.foundPlaceId) : undefined;
         return (
           <section key={hall}>
             <h2 className={pages.h2}>{hall}</h2>
@@ -88,11 +89,38 @@ export function CollectionPage() {
                 <p className={styles.era}>
                   {era ? <Link to={`/timeline/${era.id}`}>📜 {open.era}</Link> : open.era}
                 </p>
+                {(open.material || open.size || open.found) && (
+                  <ul className={styles.facts}>
+                    {open.material && <li>🪨 {open.material}</li>}
+                    {open.size && <li>📏 {open.size}</li>}
+                    {open.found && (
+                      <li>
+                        ⛏️ {open.found}
+                        {fromPlace && (
+                          <>
+                            {' '}
+                            <Link to={`/place/${fromPlace.id}`}>📍 {fromPlace.shortName ?? fromPlace.nameZh}</Link>
+                          </>
+                        )}
+                      </li>
+                    )}
+                  </ul>
+                )}
                 <p>
                   <strong>看什麼：</strong>
                   {open.look}
                 </p>
                 <p>{open.story}</p>
+                {open.more && open.more.length > 0 && (
+                  <details className={styles.more}>
+                    <summary>💡 再多知道一點</summary>
+                    <ul>
+                      {open.more.map((m, i) => (
+                        <li key={i}>{m}</li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
                 {act && (
                   <p>
                     <Link to={`/place/${act.placeId}/${act.id}`}>

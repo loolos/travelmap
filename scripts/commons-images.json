@@ -1766,6 +1766,90 @@
       "dest": "media/photos/evo-red.webp",
       "alt": "達舒爾的紅色金字塔",
       "width": 900
+    },
+    {
+      "assetId": "art-seated-scribe",
+      "dest": "media/museums/seated-scribe.webp",
+      "alt": "開羅的書記官坐像",
+      "width": 900,
+      "search": "Ägyptisches Museum Kairo Schreiber Sakkara"
+    },
+    {
+      "assetId": "art-seneb",
+      "dest": "media/museums/seneb.webp",
+      "alt": "侏儒塞內布一家",
+      "width": 900,
+      "file": "Ägyptisches Museum Kairo 2019-11-09 Seneb 01.jpg"
+    },
+    {
+      "assetId": "art-senusret-lisht",
+      "dest": "media/museums/senusret-lisht.webp",
+      "alt": "塞努斯瑞特一世坐像",
+      "width": 900,
+      "search": "Senusret I Lisht seated statue Egyptian Museum Cairo"
+    },
+    {
+      "assetId": "art-tanis-sphinx",
+      "dest": "media/museums/tanis-sphinx.webp",
+      "alt": "塔尼斯的獅鬃人面獅身像",
+      "width": 900,
+      "search": "Amenemhat III sphinx Tanis Egyptian Museum Cairo"
+    },
+    {
+      "assetId": "art-kawit",
+      "dest": "media/museums/kawit.webp",
+      "alt": "卡維特石棺的浮雕",
+      "width": 900,
+      "search": "Kawit sarcophagus"
+    },
+    {
+      "assetId": "art-ka-hor",
+      "dest": "media/museums/ka-hor.webp",
+      "alt": "荷爾王的卡像",
+      "width": 900,
+      "search": "Ka statue Awibre Hor Egyptian Museum"
+    },
+    {
+      "assetId": "art-nefertiti-head",
+      "dest": "media/museums/nefertiti-head.webp",
+      "alt": "未完成的娜芙蒂蒂頭像",
+      "width": 900,
+      "search": "unfinished head Nefertiti quartzite Cairo"
+    },
+    {
+      "assetId": "art-amarna-floor",
+      "dest": "media/museums/amarna-floor.webp",
+      "alt": "阿瑪納宮殿的彩繪地板",
+      "width": 900,
+      "search": "Amarna painted floor palace Egyptian Museum Cairo"
+    },
+    {
+      "assetId": "art-amarna-letters",
+      "dest": "media/museums/amarna-letters.webp",
+      "alt": "阿瑪納泥板信",
+      "width": 900,
+      "search": "Amarna letter tablet Egyptian Museum Cairo"
+    },
+    {
+      "assetId": "art-ramesses-hauron",
+      "dest": "media/museums/ramesses-hauron.webp",
+      "alt": "鷹神浩倫護著小拉美西斯",
+      "width": 900,
+      "file": "Ägyptisches Museum Kairo 2019-11-09 Ramses II Horon 03.jpg"
+    },
+    {
+      "assetId": "art-animal-mummies",
+      "dest": "media/museums/animal-mummies.webp",
+      "alt": "動物木乃伊",
+      "width": 900,
+      "search": "animal mummies Egyptian Museum Cairo"
+    },
+    {
+      "assetId": "art-djoser",
+      "dest": "media/museums/djoser.webp",
+      "alt": "左塞爾坐像",
+      "width": 900,
+      "search": "Statue of Djoser Egyptian Museum Cairo"
     }
   ]
 }
